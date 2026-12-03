@@ -727,14 +727,41 @@ def countdown_due(day):
     return left in (30, 14, 7, 3, 1) if k == "ramadanBegins" else left == 1
 
 
+# ---------------------------------------------------------------- animated story reels (from 2026-12-04)
+# The feed now carries one animated story reel every 2 days (anim/schedule.json, rendered by the imsakiye-anim
+# workflow into reels/anim/). The old daily rotation (kissa/hadis/ayet/dua/cuma) stopped; occasion cards, the
+# 14-day app ad and Ramadan/kandil countdowns still go out on their own days.
+ANIM = HERE / "anim"
+ANIM_START = dt.date(2026, 12, 4)
+
+
+def anim_for(day):
+    try:
+        sched = json.loads((ANIM / "schedule.json").read_text())
+    except (OSError, ValueError):
+        return None
+    e = next((x for x in sched if x["date"] == day.isoformat()), None)
+    if not e:
+        return None
+    if not (SITE / "reels" / "anim" / f"{e['id']}.mp4").exists():
+        print(f"anim: {e['id']} is scheduled for {day} but not rendered")
+        return None
+    meta = json.loads((ANIM / "stories" / e["id"] / "meta.json").read_text())
+    return f"{BASE_URL}/reels/anim/{e['id']}.mp4", meta["caption"]
+
+
 def pick(day):
-    """What goes to the feed on `day`: occasion | ad | countdown | cuma | kissa | hadis | ayet | dua."""
+    """What goes to the feed on `day`: occasion | anim | ad | countdown | (before ANIM_START) cuma | kissa | hadis | ayet | dua | None."""
     if any(k in GREETINGS for k, _ in religious.on(day)):
         return "occasion"
+    if day >= ANIM_START and anim_for(day):
+        return "anim"
     if is_ad_day(day):
         return "ad"
     if countdown_due(day):
         return "countdown"
+    if day >= ANIM_START:
+        return None
     return ROTATION[day.weekday()]
 
 
@@ -798,12 +825,16 @@ def main():
         "ayet": ("reel", ayet_reel),
         "dua": ("reel", dua_reel),
         "hadis": ("image", hadis_post),
+        "anim": ("reel", anim_for),
     }
-    kind, fn = choices[what]
-    print(f"main: {what}" + (f" #{SEQ[what]}" if what in SEQ else ""))
-    if not add("main", kind, fn):
-        SEQ["hadis"] = seq_of(day, "hadis")
-        add("main", "image", hadis_post)                       # fallback so the morning slot is never empty
+    if what is None:
+        print("main: nothing today (animated reels go out every 2 days)")
+    else:
+        kind, fn = choices[what]
+        print(f"main: {what}" + (f" #{SEQ[what]}" if what in SEQ else ""))
+        if not add("main", kind, fn) and day < ANIM_START:
+            SEQ["hadis"] = seq_of(day, "hadis")
+            add("main", "image", hadis_post)                   # fallback so the morning slot is never empty
     out = SITE / "daily" / f"{day.isoformat()}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
