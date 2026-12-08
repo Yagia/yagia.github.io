@@ -139,7 +139,7 @@ function arm(sx, sy, side, a1, a2, col, len1 = 50, len2 = 46, w = 16) {
 }
 function figure(o) {
   const { x = 0, y = 0, s = 1, dir = 1, robe = P.robes[0], wrap = P.cream, beard = true, beardCol = '#5A4632',
-    pose = 'stand', t = 0, walk = 0, sit = false, op = 1, holding = null, child = false, elder = false, bob = 0, shadow = true, hair = null } = o;
+    pose = 'stand', t = 0, walk = 0, sit = false, op = 1, holding = null, child = false, elder = false, bob = 0, shadow = true, hair = null, scarf = null } = o;
   const pz = POSES[pose] || POSES.stand;
   // which physical side gets the "R" (active) arm: the side the figure faces
   let L = pz.L.slice(), R = pz.R.slice();
@@ -165,10 +165,11 @@ function figure(o) {
   const aL = arm(27 * sideL, shY, sideL, L[0], L[1], sleeve);
   const aR = arm(27 * sideR, shY, sideR, R[0], R[1], sleeve);
   const hr = 29, headY = by - 33, hx = dir * 3;
-  let head = circ(hx, headY, hr, P.skin) + path(`M${hx - hr} ${headY} Q${hx - hr} ${headY + hr} ${hx} ${headY + hr} Q${hx - hr * .55} ${headY + hr * .6} ${hx - hr} ${headY}Z`, P.skin2, 'opacity=".55"');
-  if (beard) head += path(`M${hx - hr * .86} ${headY + 2} Q${hx - hr * .7} ${headY + hr * 1.75} ${hx} ${headY + hr * 1.78} Q${hx + hr * .7} ${headY + hr * 1.75} ${hx + hr * .86} ${headY + 2} Q${hx + hr * .5} ${headY + hr * .5} ${hx} ${headY + hr * .62} Q${hx - hr * .5} ${headY + hr * .5} ${hx - hr * .86} ${headY + 2}Z`, elder ? '#ECE7DE' : beardCol);
+  let head = (scarf ? path(`M${hx - hr - 9} ${headY + hr + 26} Q${hx - hr - 14} ${headY - hr - 16} ${hx} ${headY - hr - 14} Q${hx + hr + 14} ${headY - hr - 16} ${hx + hr + 9} ${headY + hr + 26} Q${hx} ${headY + hr + 40} ${hx - hr - 9} ${headY + hr + 26}Z`, scarf) : '') + circ(hx, headY, hr, P.skin) + path(`M${hx - hr} ${headY} Q${hx - hr} ${headY + hr} ${hx} ${headY + hr} Q${hx - hr * .55} ${headY + hr * .6} ${hx - hr} ${headY}Z`, P.skin2, 'opacity=".55"');
+  if (scarf) head += path(`M${hx - hr - 2} ${headY + 6} Q${hx - hr} ${headY - hr - 6} ${hx} ${headY - hr - 6} Q${hx + hr} ${headY - hr - 6} ${hx + hr + 2} ${headY + 6} Q${hx + hr * .7} ${headY - hr * .55} ${hx} ${headY - hr * .62} Q${hx - hr * .7} ${headY - hr * .55} ${hx - hr - 2} ${headY + 6}Z`, scarf) + path(`M${hx - hr * .8} ${headY + hr * .7} Q${hx} ${headY + hr * 1.25} ${hx + hr * .8} ${headY + hr * .7}`, 'none', `stroke="${shade(scarf, -25)}" stroke-width="4" opacity=".6"`);
+  if (beard && !scarf) head += path(`M${hx - hr * .86} ${headY + 2} Q${hx - hr * .7} ${headY + hr * 1.75} ${hx} ${headY + hr * 1.78} Q${hx + hr * .7} ${headY + hr * 1.75} ${hx + hr * .86} ${headY + 2} Q${hx + hr * .5} ${headY + hr * .5} ${hx} ${headY + hr * .62} Q${hx - hr * .5} ${headY + hr * .5} ${hx - hr * .86} ${headY + 2}Z`, elder ? '#ECE7DE' : beardCol);
   if (hair) head += path(`M${hx - hr - 1} ${headY + 4} Q${hx - hr - 2} ${headY - hr - 6} ${hx} ${headY - hr - 5} Q${hx + hr + 2} ${headY - hr - 6} ${hx + hr + 1} ${headY + 4} Q${hx} ${headY - hr * .55} ${hx - hr - 1} ${headY + 4}Z`, hair);
-  if (wrap) head += path(`M${hx - hr - 4} ${headY - 4} Q${hx - hr - 2} ${headY - hr - 16} ${hx} ${headY - hr - 15} Q${hx + hr + 2} ${headY - hr - 16} ${hx + hr + 4} ${headY - 4} Q${hx} ${headY - hr * .62} ${hx - hr - 4} ${headY - 4}Z`, wrap) +
+  if (wrap && !scarf) head += path(`M${hx - hr - 4} ${headY - 4} Q${hx - hr - 2} ${headY - hr - 16} ${hx} ${headY - hr - 15} Q${hx + hr + 2} ${headY - hr - 16} ${hx + hr + 4} ${headY - 4} Q${hx} ${headY - hr * .62} ${hx - hr - 4} ${headY - 4}Z`, wrap) +
     path(`M${hx - hr} ${headY - 12} Q${hx} ${headY - hr * .95} ${hx + hr} ${headY - 12}`, 'none', `stroke="${shade(wrap, -30)}" stroke-width="3" opacity=".55"`) +
     path(`M${hx + dir * (hr - 2)} ${headY - 8} q${dir * 14} 6 ${dir * 10} 30`, 'none', `stroke="${wrap}" stroke-width="9" stroke-linecap="round"`);
   let held = '';
