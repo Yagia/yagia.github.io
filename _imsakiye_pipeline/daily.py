@@ -728,7 +728,7 @@ def countdown_due(day):
 
 
 # ---------------------------------------------------------------- animated story reels (from 2026-12-04)
-# The feed now carries one animated story reel every 2 days (anim/schedule.json, rendered by the imsakiye-anim
+# The feed now carries one animated story reel every morning at 07:30 (anim/schedule.json, rendered by the imsakiye-anim
 # workflow into reels/anim/). The old daily rotation (kissa/hadis/ayet/dua/cuma) stopped; occasion cards, the
 # 14-day app ad and Ramadan/kandil countdowns still go out on their own days.
 ANIM = HERE / "anim"
@@ -754,10 +754,10 @@ def pick(day):
     """What goes to the feed on `day`: occasion | anim | ad | countdown | (before ANIM_START) cuma | kissa | hadis | ayet | dua | None."""
     if any(k in GREETINGS for k, _ in religious.on(day)):
         return "occasion"
-    if day >= ANIM_START and anim_for(day):
-        return "anim"
     if is_ad_day(day):
         return "ad"
+    if day >= ANIM_START and anim_for(day):
+        return "anim"
     if countdown_due(day):
         return "countdown"
     if day >= ANIM_START:
@@ -828,7 +828,7 @@ def main():
         "anim": ("reel", anim_for),
     }
     if what is None:
-        print("main: nothing today (animated reels go out every 2 days)")
+        print("main: nothing scheduled today (no animated reel in anim/schedule.json)")
     else:
         kind, fn = choices[what]
         print(f"main: {what}" + (f" #{SEQ[what]}" if what in SEQ else ""))

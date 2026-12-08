@@ -1,8 +1,8 @@
 # Animated story reels (@imsakiye.social)
 
-One animated story reel goes to the Instagram/Facebook feed **every 2 days** at **20:30 Istanbul**
+One animated story reel goes to the Instagram/Facebook feed **every morning** at **07:30 Istanbul**
 (Supabase cron `imsakiye-morning-reel`, slot `main`). Everything else in the feed (occasion cards, the 14-day app
-ad, Ramadan/kandil countdowns) only goes out on its own days; the old daily rotation is off since 2026-12-04.
+ad) takes the slot on its own days; Ramadan/kandil countdowns only go out when no reel is scheduled. The old daily rotation is off since 2026-12-04.
 
 ## How a reel gets made
 
@@ -30,7 +30,7 @@ ad, Ramadan/kandil countdowns) only goes out on its own days; the old daily rota
 
 ## Content rules
 - Ideas: the weekly research note (`research/<date>.md`) first, then `topics.md` (mark used topics ✅).
-- Keep `schedule.json` at least 6 days ahead at all times (two scheduled tasks top it up; see below).
+- Keep `schedule.json` at least 7 days ahead at all times (two scheduled tasks top it up; see below).
 - Every story needs a sound source (Kur'an âyeti, Buhârî/Müslim etc. with book + number, or a well-known
   menkıbe labelled as such). Put it in `source` (shown on screen) and in the caption.
 - Topics: dürüstlük, kul hakkı, adalet, merhamet, sabır, anne-baba, tevekkül, şükür, practical duas with their hadith.
@@ -38,5 +38,5 @@ ad, Ramadan/kandil countdowns) only goes out on its own days; the old daily rota
 
 ## Who keeps the queue full
 - **Weekly (Friday 11:41, on the user's Mac):** Instagram niche research in the built-in browser + 4-5 new reels.
-- **Backup (Tuesday and Saturday 05:23, cloud):** if fewer than 3 reels are scheduled from today on, it makes
+- **Backup (Tuesday and Saturday 05:23, cloud):** if fewer than 5 reels are scheduled from today on, it makes
   enough reels from `topics.md` / the latest research note to cover the next 10 days. Otherwise it stops at once.
