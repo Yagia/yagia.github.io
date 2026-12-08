@@ -1,0 +1,41 @@
+# Topic backlog for animated reels
+
+Pick from here when the weekly Instagram research is not available. Mark a topic `✅ <story id>` once used.
+Verify every source with a web search before writing (book + number / sure + ayet). Prophets are never drawn as
+figures (use light / an orb); sahabe and other people are faceless figures.
+
+## Used
+- ✅ magara-uc-adam — Mağarada mahsur kalan üç adam (Buhârî, Edeb 5; Müslim, Zikir 100)
+- ✅ yunus-duasi — Hz. Yûnus'un duası (Enbiyâ 87-88; Tirmizî, Deavât 81)
+- ✅ sutcu-kiz — Hz. Ömer ve süt satan kız (menkıbe, İbnü'l-Cevzî, Sıfatü's-Safve II, 203)
+- ✅ susuz-kopek — Susuz köpeğe su veren adam (Buhârî, Müsâkât 9; Müslim, Selâm 153)
+
+## Practical dua + hadith (top format)
+- Ağrıyan yere el koyup okunan dua — Osman b. Ebi'l-Âs (Müslim, Selâm 67) — already viral at @bir_kissa, use a different angle
+- Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
+- Seyyidü'l-istiğfâr: sabah okuyan o gün ölürse cennetlik (Buhârî, Deavât 2)
+- Yatmadan önce Âyetü'l-kürsî: sabaha kadar koruyucu (Buhârî, Vekâlet 10) — Ebû Hüreyre ve hırsız kıssası
+- Kederde okunan dua "Allâhümme innî abdük…" (Ahmed b. Hanbel, Müsned I, 391)
+- Hasbünallah ve ni'mel vekîl — Hz. İbrâhim ateşe atılırken (Buhârî, Tefsîr, Âl-i İmrân 13) — prophet as light only
+
+## Hadith / Qur'an kıssa
+- 100 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-47) — tövbe, ümit
+- Bin dinarı denize emanet eden adam (Buhârî, Kefâle 1) — dürüstlük, tevekkül
+- Kediye eziyet eden kadın (Buhârî, Müsâkât 9; Müslim, Selâm 151) — merhamet (pair with susuz köpek)
+- Ashâb-ı Kehf (Kehf 9-26) — sabır, iman
+- Hz. Yûsuf ve kardeşleri: "Bugün size kınama yok" (Yûsuf 92) — affetmek
+- Karun'un hazineleri (Kasas 76-82) — kibir, şükür
+- Bahçe sahipleri (Kalem 17-33) — cimrilik, kul hakkı
+- İki bahçe sahibi (Kehf 32-44) — şükür
+- Lokman'ın oğluna öğütleri (Lokmân 13-19) — anne-baba, tevazu
+
+## İbretlik / menkıbe (label as menkıbe)
+- Hz. Ömer ve kazanda taş kaynatan anne (menkıbe, Taberî, Târîh) — adalet
+- Hz. Ali ve kalkanını çalan Yahudi: kadı Şüreyh'in adaleti (menkıbe) — adalet
+- Ebû Hanîfe ve kusurlu kumaş (menkıbe) — ticarette dürüstlük
+- Sultan ve dürüst çoban (halk hikâyesi — "Allah görüyor") — label as hikâye
+
+## "Neden?" (curiosity)
+- Namazda neden Fâtiha okuruz? Kudsî hadis: "Namazı kulumla aramda ikiye böldüm" (Müslim, Salât 38)
+- Ezan neden okunur, ilk ezan nasıl başladı? (Ebû Dâvûd, Salât 28) — Abdullah b. Zeyd'in rüyası
+- Neden "Elhamdülillah" deriz? Hamd ve şükür (Müslim, Tahâret 1: "Elhamdülillah mîzanı doldurur")

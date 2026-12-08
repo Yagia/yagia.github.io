@@ -12,7 +12,8 @@ ad, Ramadan/kandil countdowns) only goes out on its own days; the old daily rota
    settings in `engine/kit.js` (`nightExterior`, `caveMountain`, `caveInterior`, `warmRoom`, `ground`, `wt()`).
    `frame: 'arch'` shows a scene inside the gold mihrab arch (use it for flashbacks / memories).
    `wt(idx, 'word')` = when that word is spoken in segment idx → sync actions to the narration.
-   The Prophet (s.a.v.) and the sahabe's faces are never drawn: no figure for the Prophet (use light/text only).
+   No prophet (Hz. Muhammed s.a.v., Hz. Yûnus, Hz. İbrâhim…) is ever drawn as a figure: show them as a light (`orb()`).
+   Sahabe and everyone else are faceless figures; women wear a scarf (`figure({ scarf: '#hex', beard: false, wrap: null })`).
 2. **Narration** — ElevenLabs through the Supabase `eltts` function, voice `mF7tIc9VLrznhGooGjaT`, model
    `eleven_v3`, settings `{stability: 0.5, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true}`.
    Text = the segment texts joined with blank lines. Name it `anim-<id>`:
@@ -28,7 +29,14 @@ ad, Ramadan/kandil countdowns) only goes out on its own days; the old daily rota
    commits `imsakiye/reels/anim/<id>.mp4`. Reels are pruned from the site 7 days after they went out.
 
 ## Content rules
+- Ideas: the weekly research note (`research/<date>.md`) first, then `topics.md` (mark used topics ✅).
+- Keep `schedule.json` at least 6 days ahead at all times (two scheduled tasks top it up; see below).
 - Every story needs a sound source (Kur'an âyeti, Buhârî/Müslim etc. with book + number, or a well-known
   menkıbe labelled as such). Put it in `source` (shown on screen) and in the caption.
 - Topics: dürüstlük, kul hakkı, adalet, merhamet, sabır, anne-baba, tevekkül, şükür, practical duas with their hadith.
 - Hook in the first 2 s: the title is on screen from frame 0 (it is the cover).
+
+## Who keeps the queue full
+- **Weekly (Friday 11:41, on the user's Mac):** Instagram niche research in the built-in browser + 4-5 new reels.
+- **Backup (Tuesday and Saturday 05:23, cloud):** if fewer than 3 reels are scheduled from today on, it makes
+  enough reels from `topics.md` / the latest research note to cover the next 10 days. Otherwise it stops at once.
