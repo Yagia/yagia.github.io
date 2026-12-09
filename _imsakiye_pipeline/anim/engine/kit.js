@@ -223,3 +223,27 @@ function nightMarks(cx, y, n, on, t) {
   for (let i = 0; i < n; i++) { const x = cx + (i - (n - 1) / 2) * 90, lit = i < on; s += g(circ(0, 0, 26, lit ? P.gold2 : '#2A3E36') + circ(11, -6, 23, lit ? '#0A271F' : '#0E241D') + (lit ? circ(0, 0, 60, 'url(#glowSoft)') : ''), { x, y }); }
   return s;
 }
+function bell(x, y, s = 1, col = '#B08A4A') {
+  return g(path('M-34 0 Q-36 -50 0 -62 Q36 -50 34 0 L44 10 L-44 10 Z', col, `stroke="${shade(col, -40)}" stroke-width="3"`) + circ(0, 16, 9, shade(col, -30)) + rect(-6, -76, 12, 16, shade(col, -30), 4), { x, y, s });
+}
+function horn(x, y, s = 1, col = '#C9B07A') {
+  return g(path('M-60 -6 Q0 -16 50 -40 L60 10 Q0 0 -60 6 Z', col, `stroke="${shade(col, -40)}" stroke-width="3"`) + `<ellipse cx="55" cy="-15" rx="10" ry="26" fill="${shade(col, -30)}"/>`, { x, y, s });
+}
+// expanding arcs (a voice / the adhan) from (x,y) towards dir (1 right, -1 left, 0 both)
+function soundWaves(x, y, t, o = 1, { dir = 0, n = 4, col = P.gold2, maxR = 360 } = {}) {
+  if (o <= 0) return '';
+  let s = '';
+  for (let i = 0; i < n; i++) {
+    const ph = (t * .6 + i / n) % 1, r = 40 + ph * (maxR - 40), a = f(clamp(1 - ph) * .7 * o * 100) / 100;
+    const arc = (sgn) => `<path d="M${f(x + sgn * r * .5)} ${f(y - r * .87)} A${f(r)} ${f(r)} 0 0 ${sgn > 0 ? 1 : 0} ${f(x + sgn * r * .5)} ${f(y + r * .87)}" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" opacity="${a}"/>`;
+    if (dir >= 0) s += arc(1);
+    if (dir <= 0) s += arc(-1);
+  }
+  return s;
+}
+// gold X over something (rejected idea)
+function crossOut(x, y, k, size = 70) {
+  if (k <= 0) return '';
+  const d = size * k;
+  return line(x - size, y - size, x - size + 2 * d, y - size + 2 * d, P.gold2, 9) + (k > .5 ? line(x + size, y - size, x + size - 2 * size * (k - .5) * 2, y - size + 2 * size * (k - .5) * 2, P.gold2, 9) : '');
+}

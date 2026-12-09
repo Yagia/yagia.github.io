@@ -13,10 +13,12 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ fatiha-cevap — Fâtiha'da her âyete cevap: kudsî hadis (Müslim, Salât 38)
 - ✅ bin-dinar — Bin dinarı denize emanet eden adam (Buhârî, Kefâle 1)
 - ✅ omer-kazan — Hz. Ömer ve kazanda su kaynatan anne (menkıbe, Taberî, Târîh IV, 205-206)
+- ✅ evden-cikarken — Evden çıkarken okunan dua (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
+- ✅ ezan-ruya — Ezan nasıl başladı: Abdullah b. Zeyd'in rüyası (Ebû Dâvûd, Salât 28)
 
 ## Practical dua + hadith (top format)
 - Ağrıyan yere el koyup okunan dua — Osman b. Ebi'l-Âs (Müslim, Selâm 67) — already viral at @bir_kissa, use a different angle
-- Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
+- ✅ evden-cikarken — Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
 - Seyyidü'l-istiğfâr: sabah okuyan o gün ölürse cennetlik (Buhârî, Deavât 2)
 - ✅ ayetel-kursi — Yatmadan önce Âyetü'l-kürsî: sabaha kadar koruyucu (Buhârî, Vekâlet 10) — Ebû Hüreyre ve hırsız kıssası
 - Kederde okunan dua "Allâhümme innî abdük…" (Ahmed b. Hanbel, Müsned I, 391)
@@ -41,5 +43,5 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 
 ## "Neden?" (curiosity)
 - ✅ fatiha-cevap — Namazda neden Fâtiha okuruz? Kudsî hadis: "Namazı kulumla aramda ikiye böldüm" (Müslim, Salât 38)
-- Ezan neden okunur, ilk ezan nasıl başladı? (Ebû Dâvûd, Salât 28) — Abdullah b. Zeyd'in rüyası
+- ✅ ezan-ruya — Ezan neden okunur, ilk ezan nasıl başladı? (Ebû Dâvûd, Salât 28) — Abdullah b. Zeyd'in rüyası
 - Neden "Elhamdülillah" deriz? Hamd ve şükür (Müslim, Tahâret 1: "Elhamdülillah mîzanı doldurur")
