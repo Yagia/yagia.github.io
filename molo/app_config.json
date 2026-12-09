@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "min_supported_version": "0.1.0",
+  "recommended_version": "0.1.0",
+  "maintenance_mode": false,
+  "degrade_level": "L0",
+  "feature_flags": {
+    "spotify_enabled": false,
+    "selfie_enabled": false,
+    "b2b_rooms_enabled": false,
+    "web_purchase_enabled": false,
+    "stream_phase_push": false
+  },
+  "break_beacon": {
+    "minutes": [
+      25,
+      55
+    ],
+    "window_minutes": 5,
+    "min_lead_minutes": 10
+  },
+  "launch_themes": {
+    "tr": [
+      "night_coders"
+    ],
+    "en": [
+      "night_coders"
+    ]
+  },
+  "event_banner": null,
+  "store_urls": {
+    "ios": "https://apps.apple.com/app/id6844954301",
+    "android": "https://play.google.com/store/apps/details?id=com.yagia.molo"
+  }
+}
