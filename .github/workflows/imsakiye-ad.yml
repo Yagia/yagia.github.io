@@ -1,0 +1,56 @@
+name: imsakiye ad (Remotion)
+
+# Renders the app ad (_imsakiye_pipeline/ad, Remotion + three.js) with its ElevenLabs narration
+# into imsakiye/reels/reklam5.mp4. The daily content job posts it every 14 days.
+on:
+  push:
+    branches: [main]
+    paths: ["_imsakiye_pipeline/ad/**", ".github/workflows/imsakiye-ad.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imsakiye-ad
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: _imsakiye_pipeline/ad
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm ci --no-audit --no-fund
+      - name: Narration
+        run: |
+          # Supabase publishable (anon) key — public by design; `vopull` only serves finished narration audio.
+          curl -sf -o public/vo.mp3 -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZoZmF0bGpoaWRoam16cmdncmpsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjY2NTE3MTgsImV4cCI6MjA4MjIyNzcxOH0.z9j9LGJSxmFAFebYougVG0kpW8RNhyTtenDO0k2XnI4" \
+            "https://vhfatljhidhjmzrggrjl.supabase.co/functions/v1/vopull?name=ad-v5"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 public/vo.mp3
+      - name: Render
+        env:
+          REMOTION_AUDIO: "1"
+        run: |
+          npx remotion render src/index.ts Ad out/reklam5.mp4 --gl=swangle --codec=h264 --crf=20 --concurrency=4 --log=info
+          ffprobe -v error -show_entries format=duration:stream=codec_type -of compact out/reklam5.mp4
+          cp out/reklam5.mp4 ../../imsakiye/reels/reklam5.mp4
+      - name: Publish
+        working-directory: .
+        run: |
+          git config user.name "imsakiye-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imsakiye/reels/reklam5.mp4
+          git diff --cached --quiet && exit 0
+          git commit -m "imsakiye: ad (reklam5) rendered"
+          git pull --rebase -X theirs -q origin main
+          git push -q origin HEAD:main
