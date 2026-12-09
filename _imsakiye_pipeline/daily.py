@@ -704,12 +704,12 @@ def overrides(day):
 # (every 14 days) > the day before a kandil / Ramadan milestones countdown > Friday card > weekly rotation.
 ROT_EPOCH = dt.date(2026, 11, 5)
 AD_EPOCH, AD_EVERY = dt.date(2026, 11, 5), 14
-AD_URL = f"{BASE_URL}/reels/reklam4.mp4"
-AD_CAPTION = ("Namaz vaktini son anda fark etmeye son 🕌\n\n"
-              "İmsakiye ile sıradaki vakte kalan süre tek bakışta: 30 günlük imsakiye, kıble pusulası, meal, tefsir ve sesli dinlemeyle "
-              "Kur'an-ı Kerim, hatim planı ve namaz takibi tek uygulamada.\n\n"
-              "📲 App Store'da ücretsiz. Profildeki bağlantıdan indir.\n\n"
-              "#imsakiye #namazvakitleri #kuranıkerim #kıble #hatim #namaz #ramazan")
+AD_URL = f"{BASE_URL}/reels/reklam5.mp4"          # story-driven ad, Remotion + three.js (_imsakiye_pipeline/ad)
+AD_CAPTION = ("Namazı hep son dakikaya mı bırakıyorsun? ⏳\n\n"
+              "Sorun vaktin olmaması değil, vakti fark etmemek. Telefonunu her açtığında sıradaki namaza ne kadar kaldığını gör.\n\n"
+              "📲 İmsakiye App Store'da ücretsiz: namaz vakitleri, 30 günlük imsakiye, kıble, Kur'an-ı Kerim ve namaz takibi. "
+              "Profildeki bağlantıdan indir.\n\n"
+              "#namaz #namazvakitleri #imsakiye #ezan #kıble #kuranıkerim #müslüman")
 ROTATION = {0: "kissa", 1: "hadis", 2: "ayet", 3: "kissa", 4: "cuma", 5: "dua", 6: "hadis"}     # Monday = 0
 SEQ_START = {"kissa": 21, "hadis": 25, "ayet": 31, "dua": 11}    # continue each series where daily posting left it
 
