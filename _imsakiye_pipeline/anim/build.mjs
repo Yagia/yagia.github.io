@@ -1,7 +1,8 @@
 // Workflow driver: renders every scheduled story reel that is due soon and not rendered yet, then prunes old ones.
 //   node build.mjs            (run from anywhere; paths are relative to this file)
 // schedule.json: [{ "date": "YYYY-MM-DD", "id": "<story id>" }]   — one animated reel goes out on each listed date.
-// Narration (ElevenLabs, made by the `eltts` Supabase function) is downloaded through the read-only `vopull` function.
+// Narration (ElevenLabs via `eltts`, or Google Gemini TTS via `gtts` when the ElevenLabs quota is out) is downloaded
+// through the read-only `vopull` function. Gemini narration has no word timings: align.py makes words.txt here.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -21,7 +22,7 @@ const outro = '/tmp/anim-outro.mp3';
 { const r = await fetch(`${SUPA}?name=anim-outro`, { headers: { Authorization: `Bearer ${ANON}` } });
   if (r.ok) { fs.writeFileSync(outro, Buffer.from(await r.arrayBuffer())); process.env.OUTRO_MP3 = outro; } else console.error('outro clip missing: HTTP', r.status); }
 const schedule = JSON.parse(fs.readFileSync(path.join(here, 'schedule.json'), 'utf8'));
-let failed = 0;
+let failed = 0, aligner = false;
 for (const e of schedule) {
   const mp4 = path.join(site, `${e.id}.mp4`);
   const ver = mp4 + '.ver';
@@ -33,6 +34,14 @@ for (const e of schedule) {
     if (!r.ok) throw new Error(`narration ${meta.narration}: HTTP ${r.status}`);
     const mp3 = `/tmp/${e.id}.mp3`;
     fs.writeFileSync(mp3, Buffer.from(await r.arrayBuffer()));
+    // Google/Gemini TTS fallback comes without word timings: recover them with speech recognition
+    const wordsTxt = path.join(here, 'stories', e.id, 'words.txt');
+    if (!fs.existsSync(wordsTxt)) {
+      if (!meta.text) throw new Error('no words.txt and no meta.text to align');
+      if (!aligner) { execFileSync('pip', ['install', '-q', '--break-system-packages', 'faster-whisper'], { stdio: 'inherit' }); aligner = true; }
+      fs.writeFileSync('/tmp/script.txt', meta.text);
+      execFileSync('python3', [path.join(here, 'align.py'), mp3, '/tmp/script.txt', wordsTxt], { stdio: 'inherit' });
+    }
     const tmp = `/tmp/${e.id}.mp4`;
     execFileSync('node', [path.join(here, 'render.mjs'), e.id, 'video', tmp, mp3], { stdio: 'inherit' });
     // sanity: must have an audio stream and the expected length
