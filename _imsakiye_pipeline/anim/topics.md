@@ -11,6 +11,8 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ susuz-kopek — Susuz köpeğe su veren adam (Buhârî, Müsâkât 9; Müslim, Selâm 153)
 - ✅ ayetel-kursi — Yatmadan önce Âyetü'l-kürsî, Ebû Hüreyre ve hırsız (Buhârî, Vekâlet 10)
 - ✅ fatiha-cevap — Fâtiha'da her âyete cevap: kudsî hadis (Müslim, Salât 38)
+- ✅ bin-dinar — Bin dinarı denize emanet eden adam (Buhârî, Kefâle 1)
+- ✅ omer-kazan — Hz. Ömer ve kazanda su kaynatan anne (menkıbe, Taberî, Târîh IV, 205-206)
 
 ## Practical dua + hadith (top format)
 - Ağrıyan yere el koyup okunan dua — Osman b. Ebi'l-Âs (Müslim, Selâm 67) — already viral at @bir_kissa, use a different angle
@@ -22,7 +24,7 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 
 ## Hadith / Qur'an kıssa
 - 100 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-47) — tövbe, ümit
-- Bin dinarı denize emanet eden adam (Buhârî, Kefâle 1) — dürüstlük, tevekkül
+- ✅ bin-dinar — Bin dinarı denize emanet eden adam (Buhârî, Kefâle 1) — dürüstlük, tevekkül
 - Kediye eziyet eden kadın (Buhârî, Müsâkât 9; Müslim, Selâm 151) — merhamet (pair with susuz köpek)
 - Ashâb-ı Kehf (Kehf 9-26) — sabır, iman
 - Hz. Yûsuf ve kardeşleri: "Bugün size kınama yok" (Yûsuf 92) — affetmek
@@ -32,7 +34,7 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - Lokman'ın oğluna öğütleri (Lokmân 13-19) — anne-baba, tevazu
 
 ## İbretlik / menkıbe (label as menkıbe)
-- Hz. Ömer ve kazanda taş kaynatan anne (menkıbe, Taberî, Târîh) — adalet
+- ✅ omer-kazan — Hz. Ömer ve kazanda su kaynatan anne (menkıbe, Taberî, Târîh IV, 205-206; Taberî'de kazanda su var, taş değil) — adalet
 - Hz. Ali ve kalkanını çalan Yahudi: kadı Şüreyh'in adaleti (menkıbe) — adalet
 - Ebû Hanîfe ve kusurlu kumaş (menkıbe) — ticarette dürüstlük
 - Sultan ve dürüst çoban (halk hikâyesi — "Allah görüyor") — label as hikâye

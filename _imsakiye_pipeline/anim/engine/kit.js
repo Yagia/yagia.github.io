@@ -170,11 +170,12 @@ function fire(x, y, s = 1, t = 0, o = 1) {
     path(`M-34 0 Q-40 -50 ${-10 + fl(1)} -96 Q0 -60 8 -80 Q${30 + fl(2)} -120 22 -60 Q44 -40 34 0Z`, '#F08A3A') +
     path(`M-18 0 Q-20 -36 ${-2 + fl(3)} -64 Q14 -40 18 0Z`, '#FFD27A'), { x, y, s, o });
 }
-function pot(x, y, s = 1, t = 0, steam = 1) {
+// cauldron hanging on a tripod; lift raises the pot so a fire() under it stays visible
+function pot(x, y, s = 1, t = 0, steam = 1, lift = 70) {
   let st = '';
-  for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1; st += circ(-20 + i * 20 + Math.sin(t * 2 + i) * 8, -110 - ph * 120, 14 + ph * 18, P.cream2, `opacity="${f(steam * (1 - ph) * .35 * 100) / 100}"`); }
-  return g(st + line(-80, -150, -70, 10, '#3A2A1E', 6) + line(80, -150, 70, 10, '#3A2A1E', 6) + line(-84, -150, 84, -150, '#3A2A1E', 6) + line(0, -150, 0, -96, '#2A1E14', 3) +
-    path('M-58 -96 L58 -96 Q66 -40 30 -20 L-30 -20 Q-66 -40 -58 -96Z', '#2E2A26', 'stroke="#1A1614" stroke-width="3"') + rect(-64, -102, 128, 10, '#45403A', 4), { x, y, s });
+  for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1; st += circ(-20 + i * 20 + Math.sin(t * 2 + i) * 8, -110 - lift - ph * 120, 14 + ph * 18, P.cream2, `opacity="${f(steam * (1 - ph) * .35 * 100) / 100}"`); }
+  return g(st + line(-80 - lift * .1, -150 - lift, -84, 6, '#3A2A1E', 6) + line(80 + lift * .1, -150 - lift, 84, 6, '#3A2A1E', 6) + line(-84, -150 - lift, 84, -150 - lift, '#3A2A1E', 6) + line(0, -150 - lift, 0, -96 - lift, '#2A1E14', 3) +
+    g(path('M-58 -96 L58 -96 Q66 -40 30 -20 L-30 -20 Q-66 -40 -58 -96Z', '#2E2A26', 'stroke="#1A1614" stroke-width="3"') + rect(-64, -102, 128, 10, '#45403A', 4), { y: -lift }), { x, y, s });
 }
 function tent(x, y, s = 1, col = '#6E5A44', glow = 0) {
   return g((glow ? circ(0, -120, 200, 'url(#glowWarm)', `opacity="${f(glow * .6 * 100) / 100}"`) : '') +
@@ -203,11 +204,11 @@ function shieldDome(cx, by, rx, ry, t, o = 1) {
   return s;
 }
 // dark smoke puffs rising from (x,y); k 0..1 = dissolve progress
-function smoke(x, y, t, k = 1, { col = '#0A0F0E', n = 14, seed = 23, spread = 120 } = {}) {
+function smoke(x, y, t, k = 1, { col = '#0A0F0E', n = 14, seed = 23, spread = 120, o = 1, blur = 'url(#blur8)' } = {}) {
   if (k <= 0) return '';
   const R = rnd(seed); let s = '';
-  for (let i = 0; i < n; i++) { const dx = (R() - .5) * spread, ph = R(), up = k * (160 + R() * 260); s += circ(x + dx + Math.sin(t * 1.5 + i) * 20 * k, y - R() * 220 - up, 30 + R() * 40 + k * 40, col, `opacity="${f(clamp(.75 * (1 - k * .9) - ph * .2) * 100) / 100}"`); }
-  return g(s, { filter: 'url(#blur8)' });
+  for (let i = 0; i < n; i++) { const dx = (R() - .5) * spread, ph = R(), up = k * (160 + R() * 260); s += circ(x + dx + Math.sin(t * 1.5 + i) * 20 * k, y - R() * 220 - up, 30 + R() * 40 + k * 40, col, `opacity="${f(clamp(.75 * (1 - k * .9) - ph * .2) * o * 100) / 100}"`); }
+  return g(s, { filter: blur });
 }
 // shadowy hooded figure (a thief / a devil in human form) — faceless, dark
 function shadowFigure(o) {
