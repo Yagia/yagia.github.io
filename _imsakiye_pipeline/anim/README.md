@@ -67,3 +67,18 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
 `peygamber-dualari` (01-02): stories, captions and meta (with `text`) are ready;
 voice them with `gtts` once `GEMINI_API_KEY` is set, or with `eltts` after the ElevenLabs quota resets (~12-16).
 For `eltts`, drop `text`/`gemini` from meta.json and add `words.txt` as usual.
+
+## English versions (TikTok) — `stories/<id>/en.js`
+The user posts English versions on a separate TikTok page (different name), so the English end card only says
+"For more content like this · FOLLOW" and "Want the app? Send us a DM for the link" — no handle, no store badges, and
+the @handle footer is hidden. Nothing is posted automatically: outputs go to `imsakiye/reels/en/<id>.mp4` with the
+TikTok caption in `<id>.txt`.
+
+- `en.js` calls `applyEN({label, source, caption, segments: [{title, text}], wt, str})`. Segment count must match.
+  `wt` maps the Turkish sync words used in story.js to English words of the same segment
+  (`'ısırdı': 'bit'`, `'kulum#1': ['my', 1]`, per segment `'2:miğfer': 'helmet'`); `str` translates on-screen words
+  shown through `loc('…')` in the scenes. Arabic stays Arabic; transliterate duas without apostrophes so TTS reads them.
+- Workflow `imsakiye-anim-en.yml` (5 parallel shards): Kokoro-82M TTS (`tts_en.py`, voice am_michael) → loudnorm →
+  `align.py … en` (Whisper) → `words.en.txt` → `REEL_LANG=en render.mjs`. Bump `EN_VERSION` in build_en.mjs to
+  re-render everything.
+- Check a story's English sync words before pushing: every `wt()` word must exist in the English text of its segment.
