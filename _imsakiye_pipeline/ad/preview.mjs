@@ -3,10 +3,10 @@ import { bundle } from '@remotion/bundler';
 import { renderStill, selectComposition } from '@remotion/renderer';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
-const [out, times] = process.argv.slice(2);
+const [out, times, compId = 'Ad'] = process.argv.slice(2);
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') });
 const opts = { serveUrl, browserExecutable: process.env.CHROME_PATH || '/usr/bin/google-chrome', chromiumOptions: { gl: 'swangle' } };
-const comp = await selectComposition({ ...opts, id: 'Ad' });
+const comp = await selectComposition({ ...opts, id: compId });
 console.error('duration', (comp.durationInFrames / comp.fps).toFixed(2) + 's');
 const files = [];
 for (const t of times.split(',').map(Number)) {

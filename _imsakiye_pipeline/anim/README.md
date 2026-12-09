@@ -28,6 +28,12 @@ ad) takes the slot on its own days; Ramadan/kandil countdowns only go out when n
 7. **Push** — the `imsakiye-anim` workflow downloads the narration (`vopull`), renders, checks the audio stream and
    commits `imsakiye/reels/anim/<id>.mp4`. Reels are pruned from the site 7 days after they went out.
 
+## Ending
+Every reel ends with the end card (follow + "Uygulamamız profil linkinde · App Store / Google Play") while the narrator
+says the shared outro clip `anim-outro` ("Bu tarz içeriklerin devamı için takip etmeyi unutmayın. Uygulamamız iOS ve
+Android'de, link profilde."). Do NOT repeat this in the story text. `build.mjs` mixes the clip in after the narration;
+bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-posted reels are rendered again.
+
 ## Content rules
 - Ideas: the weekly research note (`research/<date>.md`) first, then `topics.md` (mark used topics ✅).
 - Keep `schedule.json` at least 7 days ahead at all times (two scheduled tasks top it up; see below).

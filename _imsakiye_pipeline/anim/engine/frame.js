@@ -9,7 +9,7 @@ function estimateTiming(story) {
     ws.forEach(w => { const d = 0.13 + 0.052 * w.length; words.push({ w, s: t, e: t + d, seg: i }); t += d + (/[.!?…]$/.test(w) ? 0.42 : /[,;:]$/.test(w) ? 0.22 : 0.03); });
     segs.push({ s: s0, e: t }); t += 0.25;
   });
-  return { dur: t + 2.8, words, segs, estimated: true };
+  return { dur: t + (window.OUTRO_DUR ?? 5.2) + 1.2, words, segs, estimated: true };
 }
 
 function buildCards(words) {
@@ -111,20 +111,30 @@ function overlays(t, T) {
     }).join(' ');
   } else { subs.innerHTML = ''; }
   // source + CTA
-  const cta = document.getElementById('cta'), src = document.getElementById('src');
+  const cta = document.getElementById('cta'), src = document.getElementById('src'), end = document.getElementById('endcard');
   const ctaOn = t > narrEnd + 0.3;
   src.textContent = STORY.source; src.style.opacity = ctaOn ? 0 : 1;
+  cta.innerHTML = '';
+  // end card: follow + app (iOS / Android) — the narrator says it (outro clip, see render.mjs)
   if (ctaOn) {
-    const ck = clamp((t - narrEnd - 0.3) / 0.5);
-    cta.style.opacity = ease.out(ck); cta.style.top = (1290 - 20 * ease.out(ck)) + 'px';
-    cta.innerHTML = '<span class="p">Kaydet</span><span>Gönder</span><span>Takip et</span>';
-  } else cta.innerHTML = '';
+    const ck = ease.out(clamp((t - narrEnd - 0.3) / 0.6));
+    const pulse = 1 + 0.04 * Math.sin((t - narrEnd) * 5);
+    end.style.opacity = ck;
+    end.innerHTML = `<div class="ec-bg"></div><div class="ec" style="transform:translateY(${f((1 - ck) * 30)}px)">
+      <img class="ec-icon" src="icon.png">
+      <div class="ec-t1">Bu tarz içeriklerin devamı için</div>
+      <div class="ec-t2">TAKİP ET</div>
+      <div class="ec-follow" style="transform:scale(${f(pulse * 100) / 100})">+ Takip et · @imsakiye.social</div>
+      <div class="ec-t3">Uygulamamız profil linkinde</div>
+      <div class="ec-stores"><span> App Store</span><span>▶ Google Play</span></div>
+    </div>`;
+  } else { end.style.opacity = 0; end.innerHTML = ''; }
 }
 window.renderFrame = renderFrame;
 window.estimateTiming = estimateTiming;
 
 // words.txt = "word|start|end word|start|end ..." from the ElevenLabs alignment; tempo = audio speed-up applied when muxing
-function buildTiming(wordsTxt, tempo = 1, tail = 2.6) {
+function buildTiming(wordsTxt, tempo = 1, tail = (window.OUTRO_DUR ?? 5.2) + 1.2) {
   const raw = wordsTxt.trim().split(/\s+/).map(x => { const [w, s, e] = x.split('|'); return { w, s: +s / tempo, e: +e / tempo }; });
   const counts = STORY.segments.map(sg => sg.text.split(/\s+/).filter(Boolean).length);
   const total = counts.reduce((a, b) => a + b, 0);
