@@ -1,7 +1,24 @@
 // Scene kit shared by all stories: timing helpers + reusable settings (night exterior, cave, warm room, pasture).
-const norm = s => s.toLocaleLowerCase('tr').replace(/[^\p{L}\p{N}']/gu, '');
+const norm = s => s.toLocaleLowerCase(window.LANG === 'en' ? 'en' : 'tr').replace(/[^\p{L}\p{N}']/gu, '');
 // global time when `word` (prefix match) is spoken inside segment idx (nth occurrence)
+// ---- language: page.html?lang=en loads stories/<id>/en.js, which calls applyEN({...}) ----
+window.LANG = window.LANG || (typeof location !== 'undefined' && new URLSearchParams(location.search).get('lang')) || 'tr';
+// on-screen words inside scenes: loc('HARAM') -> STORY.en.str['HARAM'] in English
+function loc(s) { const m = window.STORY && window.STORY.en && window.STORY.en.str; return (window.LANG === 'en' && m && m[s] != null) ? m[s] : s; }
+function applyEN(EN) {
+  if (window.LANG !== 'en') return;
+  const S = window.STORY; S.en = EN;
+  for (const k of ['label', 'source', 'caption']) if (EN[k]) S[k] = EN[k];
+  EN.segments.forEach((e, i) => { if (e.title) S.segments[i].title = e.title; S.segments[i].text = e.text; });
+}
 function wt(idx, word, nth = 0) {
+  const m = window.LANG === 'en' && window.STORY && window.STORY.en && window.STORY.en.wt;
+  // STORY.en.wt maps the Turkish sync word to the English one: { 'ısırdı': 'bit', 'ertesi#1': ['next', 1] }
+  if (m) {
+    const exact = m[`${word}#${nth}`], plain = m[word];
+    if (exact != null) { [word, nth] = Array.isArray(exact) ? [exact[0], exact[1] ?? 0] : [exact, 0]; }
+    else if (plain != null) { if (Array.isArray(plain)) [word, nth] = [plain[0], plain[1] ?? nth]; else word = plain; }
+  }
   const T = window.TIMING; let c = 0;
   for (const w of T.words) if (w.seg === idx && norm(w.w).startsWith(norm(word))) { if (c === nth) return w.s; c++; }
   return T.segs[idx] ? T.segs[idx].s : 0;
@@ -298,7 +315,7 @@ function roofTops(t, { y = 900 } = {}) {
 function goldWord(str, x, y, { size = 110, o = 1, sub = '', subSize = 40 } = {}) {
   if (o <= 0) return '';
   return g(circ(0, -size * .3, size * 2.2, 'url(#glowSoft)') + `<text x="0" y="0" text-anchor="middle" font-family="Amiri" font-weight="700" font-size="${size}" fill="${P.gold2}" direction="rtl">${str}</text>` +
-    (sub ? svgText(sub, 0, size * .75, { size: subSize, col: P.cream, weight: 800 }) : ''), { x, y, o, s: .9 + .1 * o });
+    (sub ? svgText(loc(sub), 0, size * .75, { size: subSize, col: P.cream, weight: 800 }) : ''), { x, y, o, s: .9 + .1 * o });
 }
 // numbered-list format ("Uyumadan önce 4 sünnet"): gold medallion with the item number, k = appear progress
 function listBadge(n, total, x = 540, y = 470, k = 1, t = 0) {

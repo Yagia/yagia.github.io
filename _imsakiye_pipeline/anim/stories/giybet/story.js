@@ -55,7 +55,7 @@ const STORY = {
     ifvar(lt, len, t, seg) {
       const tG = wt(seg.idx, 'gıybet') - (t - lt), tI = wt(seg.idx, 'iftira') - (t - lt);
       let s = rect(0, 0, W, GROUND_Y, '#081F19') + stars(t, { n: 40, y0: 380, y1: 900, seed: 29, o: .5 });
-      const card = (x, label, sub, col, a) => a > 0 ? g(rect(-200, -120, 400, 240, '#0F3328', 24, `stroke="${col}" stroke-width="4"`) + svgText(sub, 0, -40, { size: 34, col: P.cream2, weight: 700 }) + svgText(label, 0, 40, { size: 60, col, weight: 900 }), { x, y: 820, s: a }) : '';
+      const card = (x, label, sub, col, a) => a > 0 ? g(rect(-200, -120, 400, 240, '#0F3328', 24, `stroke="${col}" stroke-width="4"`) + svgText(loc(sub), 0, -40, { size: 34, col: P.cream2, weight: 700 }) + svgText(loc(label), 0, 40, { size: 60, col, weight: 900 }), { x, y: 820, s: a }) : '';
       s += card(290, 'GIYBET', 'Onda varsa', P.gold2, prog(lt, tG - .3, tG + .3, ease.back));
       s += card(790, 'İFTİRA', 'Onda yoksa', '#E0624E', prog(lt, tI - .3, tI + .3, ease.back));
       return s;

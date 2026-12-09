@@ -70,7 +70,7 @@ const STORY = {
       s += figure({ x: 940, y: FLOOR, s: 1.1, dir: -1, t: t + 1, sit: true, pose: 'hold', ...MEN[0] });
       const up = prog(lt, tU - .3, tU + .5);
       s += figure({ x: 740, y: FLOOR, s: 1.25, dir: -1, t, sit: up < .5, pose: up > .5 ? 'point' : 'hold', ...USAME });
-      if (up > .5) s += svgText('YALAN', 740, 640, { size: 54, col: '#E0624E', o: prog(lt, tU + .8, tU + 1.4), weight: 900 });
+      if (up > .5) s += svgText(loc('YALAN'), 740, 640, { size: 54, col: '#E0624E', o: prog(lt, tU + .8, tU + 1.4), weight: 900 });
       return s;
     },
     dua(lt, len, t) {

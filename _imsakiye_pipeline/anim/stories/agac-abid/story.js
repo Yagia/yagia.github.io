@@ -77,7 +77,7 @@ const STORY = {
       let s = warmRoom(t, 0, { window: true, dawnAt: 2 });
       s += g(rect(-170, -30, 340, 40, '#6E4A2E', 10) + rect(-150, -70, 120, 46, '#E6D6B4', 18), { x: 540, y: FLOOR });
       if (day > 0 && day < 3) s += coins(470, FLOOR - 70, 2, t);
-      if (day === 3) s += svgText('BOŞ', 470, FLOOR - 110, { size: 50, col: '#E0624E', weight: 900, o: prog(lt, days[2], days[2] + .5) });
+      if (day === 3) s += svgText(loc('BOŞ'), 470, FLOOR - 110, { size: 50, col: '#E0624E', weight: 900, o: prog(lt, days[2], days[2] + .5) });
       s += nightMarks(540, 560, 3, day, t);
       return s;
     },
@@ -87,8 +87,8 @@ const STORY = {
       if (lt < tG) s += figure({ x: 380, y: FLOOR, s: 1.25, dir: 1, t, pose: 'hold', ...ABID }) + axe(420, FLOOR - 170, 1.2, -20) + shadowFigure({ x: 720, y: FLOOR, s: 1.3, dir: -1, t, pose: 'stand' });
       else s += wrestle(540, t, 'seytan', prog(lt, tG + .6, tG + 2.2));
       const tA = wt(seg.idx, 'allah') - (t - lt), tL = wt(seg.idx, 'altın') - (t - lt);
-      if (lt > tA) s += svgText('ALLAH İÇİN', 300, 620, { size: 44, col: P.gold2, weight: 900, o: prog(lt, tA, tA + .4) });
-      if (lt > tL) s += svgText('ALTIN İÇİN', 780, 620, { size: 44, col: '#E0624E', weight: 900, o: prog(lt, tL, tL + .4) });
+      if (lt > tA) s += svgText(loc('ALLAH İÇİN'), 300, 620, { size: 44, col: P.gold2, weight: 900, o: prog(lt, tA, tA + .4) });
+      if (lt > tL) s += svgText(loc('ALTIN İÇİN'), 780, 620, { size: 44, col: '#E0624E', weight: 900, o: prog(lt, tL, tL + .4) });
       return s;
     },
     outro(lt, len, t) {

@@ -6,7 +6,7 @@ function bird(x, y, t, s = 1, ph = 0) {
 }
 function nameCard(ar, tr, mean, x, y, o, t) {
   if (o <= 0) return '';
-  return g(goldWord(ar, 0, 0, { size: 120, o: 1 }) + svgText(tr, 0, 90, { size: 52, col: P.gold2, weight: 900 }) + svgText(mean, 0, 146, { size: 36, col: P.cream, weight: 700 }), { x, y, o, s: .9 + .1 * o });
+  return g(goldWord(ar, 0, 0, { size: 120, o: 1 }) + svgText(loc(tr), 0, 90, { size: 52, col: P.gold2, weight: 900 }) + svgText(loc(mean), 0, 146, { size: 36, col: P.cream, weight: 700 }), { x, y, o, s: .9 + .1 * o });
 }
 function nightSky(t, seed) { return rect(0, 0, W, GROUND_Y, '#061A15') + stars(t, { n: 70, y0: 360, y1: 1150, seed, o: .9 }); }
 
@@ -40,7 +40,7 @@ const STORY = {
       const tC = wt(seg.idx, 'cennete') - (t - lt);
       let s = nightSky(t, 82) + rays(540, 760, t, prog(lt, tC - .3, tC + 1.2), 18, 900, '#FFE6AE');
       s += g(path(archPath(0, 0, 300, 420), '#0C2A20') + archFrame(0, 0, 300, 420, { glow: 1 }) + g(path(archPath(0, 0, 300, 420), 'url(#glowWarm)'), { o: prog(lt, tC - .3, tC + 1) }), { x: 540, y: FLOOR });
-      ['ezberlemek', 'kavramak', 'yaşamak'].forEach((w, i) => { const tw = wt(seg.idx, w) - (t - lt); const a = prog(lt, tw - .1, tw + .4, ease.back); if (a > 0) s += g(rect(-150, -40, 300, 70, '#0F3328', 16, `stroke="${P.gold}" stroke-width="3"`) + svgText(['EZBERLE', 'ANLA', 'YAŞA'][i], 0, 12, { size: 38, col: P.cream, weight: 900 }), { x: 200 + i * 340, y: 520, s: a }); });
+      ['ezberlemek', 'kavramak', 'yaşamak'].forEach((w, i) => { const tw = wt(seg.idx, w) - (t - lt); const a = prog(lt, tw - .1, tw + .4, ease.back); if (a > 0) s += g(rect(-150, -40, 300, 70, '#0F3328', 16, `stroke="${P.gold}" stroke-width="3"`) + svgText(loc(['EZBERLE', 'ANLA', 'YAŞA'][i]), 0, 12, { size: 38, col: P.cream, weight: 900 }), { x: 200 + i * 340, y: 520, s: a }); });
       return s;
     },
     rezzak(lt, len, t, seg) {

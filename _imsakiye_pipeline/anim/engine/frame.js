@@ -112,6 +112,7 @@ function overlays(t, T) {
   } else { subs.innerHTML = ''; }
   // source + CTA
   const cta = document.getElementById('cta'), src = document.getElementById('src'), end = document.getElementById('endcard');
+  if (window.LANG === 'en') { const ft = document.getElementById('foot'); if (ft) ft.style.display = 'none'; }
   const ctaOn = t > narrEnd + 0.3;
   src.textContent = STORY.source; src.style.opacity = ctaOn ? 0 : 1;
   cta.innerHTML = '';
@@ -120,7 +121,17 @@ function overlays(t, T) {
     const ck = ease.out(clamp((t - narrEnd - 0.3) / 0.6));
     const pulse = 1 + 0.04 * Math.sin((t - narrEnd) * 5);
     end.style.opacity = ck;
-    end.innerHTML = `<div class="ec-bg"></div><div class="ec" style="transform:translateY(${f((1 - ck) * 30)}px)">
+    end.innerHTML = window.LANG === 'en'
+      // English (TikTok): different page name, so no handle and no store badges; the app link goes out by DM
+      ? `<div class="ec-bg"></div><div class="ec" style="transform:translateY(${f((1 - ck) * 30)}px)">
+      <img class="ec-icon" src="icon.png">
+      <div class="ec-t1">For more content like this</div>
+      <div class="ec-t2">FOLLOW</div>
+      <div class="ec-follow" style="transform:scale(${f(pulse * 100) / 100})">+ Follow</div>
+      <div class="ec-t3">Want the app?</div>
+      <div class="ec-stores"><span>Send us a DM for the link</span></div>
+    </div>`
+      : `<div class="ec-bg"></div><div class="ec" style="transform:translateY(${f((1 - ck) * 30)}px)">
       <img class="ec-icon" src="icon.png">
       <div class="ec-t1">Bu tarz içeriklerin devamı için</div>
       <div class="ec-t2">TAKİP ET</div>

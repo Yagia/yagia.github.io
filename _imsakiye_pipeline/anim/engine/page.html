@@ -48,5 +48,6 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#06191A
 <script src="lib.js"></script>
 <script src="kit.js"></script>
 <script>document.write('<script src="../stories/' + new URLSearchParams(location.search).get("story") + '/story.js"><\/script>')</script>
+<script>if (new URLSearchParams(location.search).get("lang") === "en") document.write('<script src="../stories/' + new URLSearchParams(location.search).get("story") + '/en.js"><\/script>')</script>
 <script src="frame.js"></script>
 </body></html>

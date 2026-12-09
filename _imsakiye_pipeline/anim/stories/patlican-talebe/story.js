@@ -43,8 +43,8 @@ const STORY = {
       let s = rect(0, 0, W, GROUND_Y, '#081F19') + stars(t, { n: 40, y0: 380, y1: 900, seed: 6, o: .6 }) + mihrabGlow(t, 540, FLOOR + 10, 520, 760, .9);
       const k = prog(lt, len * .45, len * .85);
       s += eggplant(540, 760, 2.6, { bite: 1, glow: .3 + .5 * k, r: -12 + Math.sin(t) * 3 });
-      s += svgText('HARAM', 300, 520, { size: 46, col: '#E0624E', o: 1 - k, weight: 900 }) + crossOut(300, 505, prog(lt, 1, 1.8), 80);
-      s += svgText('HELAL', 780, 520, { size: 46, col: P.gold2, o: k, weight: 900 });
+      s += svgText(loc('HARAM'), 300, 520, { size: 46, col: '#E0624E', o: 1 - k, weight: 900 }) + crossOut(300, 505, prog(lt, 1, 1.8), 80);
+      s += svgText(loc('HELAL'), 780, 520, { size: 46, col: P.gold2, o: k, weight: 900 });
       return s;
     },
     mosque(lt, len, t, seg) {
@@ -52,7 +52,7 @@ const STORY = {
       let s = mosqueHall(t);
       s += figure({ x: 540, y: FLOOR, s: 1.35, dir: 1, t, sit: true, pose: lt > tA ? 'hug' : 'hold', ...TALEBE });
       s += g(path('M-40 0 Q0 26 40 0Z', '#8A6A44') + rect(-42, -5, 84, 7, '#A07A4E', 3), { x: 700, y: FLOOR - 4 });
-      if (lt > tA) s += svgText('2 GÜN', 540, 760, { size: 54, col: P.gold2, o: prog(lt, tA, tA + .6), weight: 900 }) + nightMarks(540, 820, 2, 2, t);
+      if (lt > tA) s += svgText(loc('2 GÜN'), 540, 760, { size: 54, col: P.gold2, o: prog(lt, tA, tA + .6), weight: 900 }) + nightMarks(540, 820, 2, 2, t);
       return s;
     },
     roof(lt, len, t, seg) {
@@ -100,7 +100,7 @@ const STORY = {
       s += stuffedPot(420, FLOOR, t, { bitten: 1, glow: prog(lt, tP - 1.5, tP) * .8 });
       s += figure({ x: 700, y: FLOOR, s: 1.3, dir: -1, t, pose: lt > tP ? 'dua' : lt > tO ? 'stop' : 'stand', ...TALEBE });
       s += figure({ x: 900, y: FLOOR, s: 1.15, dir: -1, t: t + .7, pose: 'stand', ...HANIM });
-      if (lt > tO) s += svgText('O EV!', 420, 640, { size: 58, col: P.gold2, o: vis(lt, tO, tP - .4, .3), weight: 900 });
+      if (lt > tO) s += svgText(loc('O EV!'), 420, 640, { size: 58, col: P.gold2, o: vis(lt, tO, tP - .4, .3), weight: 900 });
       return s;
     },
     outro(lt, len, t) {

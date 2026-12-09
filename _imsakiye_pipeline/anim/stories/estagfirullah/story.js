@@ -42,7 +42,7 @@ const STORY = {
       const tM = wt(seg.idx, 'miğfer') - (t - lt);
       let s = rect(0, 0, W, GROUND_Y, '#081F19') + stars(t, { n: 40, y0: 380, y1: 900, seed: 37, o: .5 });
       s += goldWord('غ ف ر', 540, 640, { size: 120, o: prog(lt, .3, 1.2), sub: 'G · F · R  =  ÖRTMEK' });
-      s += helmet(540, 1000, 1.3, prog(lt, tM - .2, tM + .6), t) + svgText('MİĞFER', 540, 1120, { size: 40, col: P.gold2, weight: 900, o: prog(lt, tM, tM + .6) });
+      s += helmet(540, 1000, 1.3, prog(lt, tM - .2, tM + .6), t) + svgText(loc('MİĞFER'), 540, 1120, { size: 40, col: P.gold2, weight: 900, o: prog(lt, tM, tM + .6) });
       return s;
     },
     cover(lt, len, t, seg) {

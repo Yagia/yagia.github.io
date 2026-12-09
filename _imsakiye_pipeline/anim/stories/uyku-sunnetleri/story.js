@@ -51,7 +51,7 @@ const STORY = {
     right(lt, len, t) {
       let s = nightRoom(t) + listBadge(2, 4, 540, 520, prog(lt, 0, .5), t);
       s += bedSide(540, FLOOR, t, { s: 1.25 });
-      s += g(path('M0 0 L-60 0 M-60 0 L-36 -20 M-60 0 L-36 20', 'none', `stroke="${P.gold2}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"`) + svgText('SAĞ', 40, 14, { size: 40, col: P.gold2, weight: 900 }), { x: 380, y: 720, o: prog(lt, .8, 1.4) });
+      s += g(path('M0 0 L-60 0 M-60 0 L-36 -20 M-60 0 L-36 20', 'none', `stroke="${P.gold2}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"`) + svgText(loc('SAĞ'), 40, 14, { size: 40, col: P.gold2, weight: 900 }), { x: 380, y: 720, o: prog(lt, .8, 1.4) });
       return s;
     },
     qul(lt, len, t, seg) {

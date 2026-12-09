@@ -21,7 +21,7 @@ function reply(lt, tR, t, txt, y = 760, size = 50) {
   const k = prog(lt, tR - .15, tR + .7);
   if (k <= 0) return '';
   return path(`M480 380 L600 380 L680 ${FLOOR} L400 ${FLOOR}Z`, P.gold2, `opacity="${f(k * .12 * 100) / 100}"`) + rays(540, 380, t, k * .7, 10, 700) +
-    g(svgText(txt, 0, 0, { size, font: 'Playfair Display', weight: 700, col: P.gold2 }), { x: 540, y, o: k });
+    g(svgText(loc(txt), 0, 0, { size, font: 'Playfair Display', weight: 700, col: P.gold2 }), { x: 540, y, o: k });
 }
 function verse(ar, lt, tV, y = 600, size = 60) { return arabicLines([ar], 540, y, { size, o: prog(lt, tV - .3, tV + .8) }); }
 
@@ -61,7 +61,7 @@ const STORY = {
       s += circ(540, cy, 320, 'url(#glowGold)', 'opacity=".45"');
       s += g(path(`M0 ${-r} A${r} ${r} 0 0 0 0 ${r} Z`, P.gold2, 'opacity=".9"'), { x: 540 - sp, y: cy }) + g(path(`M0 ${-r} A${r} ${r} 0 0 1 0 ${r} Z`, P.gold, 'opacity=".9"'), { x: 540 + sp, y: cy });
       const lk = prog(lt, tB + .6, tB + 1.4);
-      s += svgText('HAMD · ÖVGÜ', 540 - sp - 70, cy + r + 70, { size: 34, col: P.cream, o: lk, ls: 2 }) + svgText('DUA · İSTEK', 540 + sp + 70, cy + r + 70, { size: 34, col: P.cream, o: lk, ls: 2 });
+      s += svgText(loc('HAMD · ÖVGÜ'), 540 - sp - 70, cy + r + 70, { size: 34, col: P.cream, o: lk, ls: 2 }) + svgText(loc('DUA · İSTEK'), 540 + sp + 70, cy + r + 70, { size: 34, col: P.cream, o: lk, ls: 2 });
       return s + g(worshipper(t, 540, .8), { o: .9 }) + (lt > tI ? rays(540, cy, t, prog(lt, tI, tI + 1), 12, 600) : '');
     },
     v1(lt, len, t, seg) {
@@ -79,7 +79,7 @@ const STORY = {
     v3(lt, len, t, seg) {
       const base = t - lt, tR = wt(seg.idx, 'bu,') - base, tK = wt(seg.idx, 'kuluma') - base;
       let s = prayerHall(t, .7) + verse(V.iyyake, lt, .2, 570, 54) + worshipper(t) + reply(lt, tR, t, 'Bu, kulumla benim aramdadır.', 740, 42);
-      s += g(svgText('Kuluma istediği verilecektir.', 0, 0, { size: 40, font: 'Playfair Display', weight: 700, col: P.cream }), { x: 540, y: 810, o: prog(lt, tK - .1, tK + .6) });
+      s += g(svgText(loc('Kuluma istediği verilecektir.'), 0, 0, { size: 40, font: 'Playfair Display', weight: 700, col: P.cream }), { x: 540, y: 810, o: prog(lt, tK - .1, tK + .6) });
       return s;
     },
     v4(lt, len, t, seg) {
@@ -88,7 +88,7 @@ const STORY = {
       // the path: a gold road rising towards the arch
       const pk = prog(lt, .5, 2.5);
       s += path(`M470 ${FLOOR} L610 ${FLOOR} L${f(560 + 10 * pk)} ${f(FLOOR - 300 * pk)} L${f(520 - 10 * pk)} ${f(FLOOR - 300 * pk)}Z`, P.gold2, `opacity="${f(pk * .25 * 100) / 100}"`);
-      s += reply(lt, tR, t, 'Bu, kulumundur.', 740) + g(svgText('Kuluma istediği verilecektir.', 0, 0, { size: 40, font: 'Playfair Display', weight: 700, col: P.cream }), { x: 540, y: 810, o: prog(lt, tK - .1, tK + .6) });
+      s += reply(lt, tR, t, 'Bu, kulumundur.', 740) + g(svgText(loc('Kuluma istediği verilecektir.'), 0, 0, { size: 40, font: 'Playfair Display', weight: 700, col: P.cream }), { x: 540, y: 810, o: prog(lt, tK - .1, tK + .6) });
       return s;
     },
     outro(lt, len, t) {

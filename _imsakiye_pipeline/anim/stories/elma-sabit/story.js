@@ -61,13 +61,13 @@ const STORY = {
       let s = orchardDay(t) + appleTree(160, 1000, 1.1, t) + appleTree(930, 1000, 1, t) + fence(1010, { x0: 0, x1: 260 });
       s += figure({ x: 380, y: 1010, s: 1.2, dir: 1, t, pose: 'offer', ...SABIT });
       s += figure({ x: 700, y: 1010, s: 1.25, dir: -1, t, pose: lt > tS ? 'point' : 'stand', holding: 'staff', ...BAHCIVAN });
-      if (lt > tS) s += svgText('ŞART', 700, 660, { size: 54, col: P.gold2, o: prog(lt, tS, tS + .5), weight: 900 });
+      if (lt > tS) s += svgText(loc('ŞART'), 700, 660, { size: 54, col: P.gold2, o: prog(lt, tS, tS + .5), weight: 900 });
       return s;
     },
     terms(lt, len, t, seg) {
       let s = rect(0, 0, W, GROUND_Y, '#081F19') + stars(t, { n: 40, y0: 380, y1: 900, seed: 14, o: .6 });
       const words = ['kör', 'sağır', 'dilsiz', 'kötürümdür'], labels = ['KÖR', 'SAĞIR', 'DİLSİZ', 'KÖTÜRÜM'];
-      words.forEach((w, i) => { const tw = wt(seg.idx, w) - (t - lt); const a = prog(lt, tw - .1, tw + .4, ease.back); if (a > 0) s += g(rect(-170, -50, 340, 90, '#0F3328', 18, `stroke="${P.gold}" stroke-width="3"`) + svgText(labels[i], 0, 14, { size: 44, col: P.cream, weight: 900 }), { x: i % 2 ? 760 : 320, y: 560 + Math.floor(i / 2) * 140, s: a }); });
+      words.forEach((w, i) => { const tw = wt(seg.idx, w) - (t - lt); const a = prog(lt, tw - .1, tw + .4, ease.back); if (a > 0) s += g(rect(-170, -50, 340, 90, '#0F3328', 18, `stroke="${P.gold}" stroke-width="3"`) + svgText(loc(labels[i]), 0, 14, { size: 44, col: P.cream, weight: 900 }), { x: i % 2 ? 760 : 320, y: 560 + Math.floor(i / 2) * 140, s: a }); });
       const tK = wt(seg.idx, 'kabul') - (t - lt);
       s += figure({ x: 540, y: FLOOR, s: 1.3, dir: 1, t, pose: lt > tK ? 'dua' : 'stand', ...SABIT });
       return s;

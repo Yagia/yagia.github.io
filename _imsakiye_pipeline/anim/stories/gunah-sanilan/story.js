@@ -4,7 +4,7 @@
 const KISI = { robe: '#3F6E5C', wrap: P.cream, beardCol: '#2A211A' };
 function stamp(x, y, k, label = 'GÜNAH DEĞİL', col = P.gold2) {
   if (k <= 0) return '';
-  return g(rect(-190, -50, 380, 92, 'none', 14, `stroke="${col}" stroke-width="7"`) + svgText(label, 0, 16, { size: 50, col, weight: 900 }), { x, y, r: -8, s: 1.6 - .6 * ease.out(clamp(k)), o: clamp(k * 2) });
+  return g(rect(-190, -50, 380, 92, 'none', 14, `stroke="${col}" stroke-width="7"`) + svgText(loc(label), 0, 16, { size: 50, col, weight: 900 }), { x, y, r: -8, s: 1.6 - .6 * ease.out(clamp(k)), o: clamp(k * 2) });
 }
 function thought(x, y, t, o = 1, inner = '') {
   return g(circ(0, 0, 90, '#0F3328', `stroke="${P.cream2}" stroke-width="3"`) + circ(-70, 90, 16, '#0F3328', `stroke="${P.cream2}" stroke-width="3"`) + circ(-96, 126, 9, '#0F3328', `stroke="${P.cream2}" stroke-width="3"`) + inner, { x, y, o });

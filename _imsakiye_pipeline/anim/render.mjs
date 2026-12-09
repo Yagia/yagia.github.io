@@ -11,8 +11,11 @@ const [id, mode, out, extra] = process.argv.slice(2);
 const here = path.dirname(new URL(import.meta.url).pathname);
 const dir = path.join(here, 'stories', id);
 const meta = fs.existsSync(path.join(dir, 'meta.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')) : {};
-const tempo = meta.tempo ?? 1;
-const words = fs.existsSync(path.join(dir, 'words.txt')) ? fs.readFileSync(path.join(dir, 'words.txt'), 'utf8') : null;
+// REEL_LANG=en renders the English (TikTok) version: stories/<id>/en.js + words.en.txt
+const LANG = process.env.REEL_LANG === 'en' ? 'en' : 'tr';
+const tempo = LANG === 'en' ? (meta.tempo_en ?? 1) : (meta.tempo ?? 1);
+const wordsFile = path.join(dir, LANG === 'en' ? 'words.en.txt' : 'words.txt');
+const words = fs.existsSync(wordsFile) ? fs.readFileSync(wordsFile, 'utf8') : null;
 const chrome = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium'].find(p => fs.existsSync(p));
 
 const run = (cmd, args, opts = {}) => new Promise((res, rej) => { const p = spawn(cmd, args, { stdio: ['pipe', 'inherit', 'inherit'], ...opts }); p.on('close', c => c ? rej(new Error(`${cmd} exited ${c}`)) : res()); });
@@ -22,7 +25,7 @@ const page = await browser.newPage();
 await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
 let pageErr = null;
 page.on('pageerror', e => { pageErr = e; console.error('PAGE ERROR', e.message); });
-await page.goto('file://' + path.join(here, 'engine/page.html') + '?story=' + encodeURIComponent(id));
+await page.goto('file://' + path.join(here, 'engine/page.html') + '?story=' + encodeURIComponent(id) + (LANG === 'en' ? '&lang=en' : ''));
 const outroMp3 = process.env.OUTRO_MP3 && fs.existsSync(process.env.OUTRO_MP3) ? process.env.OUTRO_MP3 : null;
 const outroDur = outroMp3 ? +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', outroMp3]).toString().trim() : 5.2;
 const dur = await page.evaluate(async (words, tempo, outroDur) => {

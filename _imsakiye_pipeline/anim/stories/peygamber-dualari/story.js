@@ -43,7 +43,7 @@ const STORY = {
     d2(lt, len, t) { return duaScene(t, lt, 2, D2, heart(540, 880, 1.2, t, prog(lt, 1.5, 2.2))); },
     d3(lt, len, t) { return duaScene(t, lt, 3, D3, shieldDome(540, FLOOR, 300, 300, t, prog(lt, 1.5, 2.5))); },
     d4(lt, len, t) { return duaScene(t, lt, 4, D4, smoke(540, 980, t, prog(lt, 1, len), { col: '#1A2A24', n: 10, spread: 200 })); },
-    outro(lt, len, t) { return outroNight(t, { seed: 104, prop: svgText('ÂMİN', 540, 900, { size: 80, col: P.gold2, weight: 900, font: 'Playfair Display' }) }); },
+    outro(lt, len, t) { return outroNight(t, { seed: 104, prop: svgText(loc('ÂMİN'), 540, 900, { size: 80, col: P.gold2, weight: 900, font: 'Playfair Display' }) }); },
   },
 };
 STORY.segments.forEach((s, i) => s.idx = i);

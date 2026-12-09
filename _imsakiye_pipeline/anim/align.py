@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Word timings for a narration that came without them (Google/Gemini TTS fallback).
 
-    python3 align.py <audio> <script.txt> <words.txt>
+    python3 align.py <audio> <script.txt> <words.txt> [lang=tr]
 
 Runs faster-whisper with word timestamps, then maps the recognised words back onto the exact script
 words (difflib on normalised spellings). Script words the recogniser missed get times interpolated
@@ -24,14 +24,14 @@ def norm(w: str) -> str:
     return re.sub(r"[^a-z0-9]", "", w)
 
 
-def main(audio: str, script_path: str, out_path: str) -> None:
+def main(audio: str, script_path: str, out_path: str, lang: str = "tr") -> None:
     script = open(script_path, encoding="utf-8").read().split()
     # decode with ffmpeg ourselves (faster-whisper's PyAV path breaks with newer PyAV releases)
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
                          check=True, capture_output=True).stdout
     wav = np.frombuffer(pcm, dtype=np.float32).copy()
     model = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, info = model.transcribe(wav, language="tr", word_timestamps=True,
+    segs, info = model.transcribe(wav, language=lang, word_timestamps=True,
                                   initial_prompt=" ".join(script)[:600], vad_filter=False, beam_size=5)
     hyp = [(w.word.strip(), float(w.start), float(w.end)) for s in segs for w in (s.words or []) if w.word.strip()]
     total = len(wav) / 16000.0
@@ -90,4 +90,4 @@ def main(audio: str, script_path: str, out_path: str) -> None:
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

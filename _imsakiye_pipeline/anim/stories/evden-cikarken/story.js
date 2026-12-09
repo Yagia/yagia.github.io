@@ -14,7 +14,7 @@ function homeFront(t, open = 0) {
 function badge(x, y, label, k, t) {
   if (k <= 0) return '';
   return g(circ(0, 0, 70, 'url(#glowGold)', 'opacity=".7"') + circ(0, 0, 44, '#0C2A20', `stroke="${P.gold}" stroke-width="4"`) +
-    path('M0 -22 L6 -7 L22 -6 L10 4 L14 20 L0 11 L-14 20 L-10 4 L-22 -6 L-6 -7Z', P.gold2) + svgText(label, 0, 82, { size: 30, col: P.cream, ls: 2 }), { x, y, s: 1.3 * ease.back(k), o: clamp(k * 2) });
+    path('M0 -22 L6 -7 L22 -6 L10 4 L14 20 L0 11 L-14 20 L-10 4 L-22 -6 L-6 -7Z', P.gold2) + svgText(loc(label), 0, 82, { size: 30, col: P.cream, ls: 2 }), { x, y, s: 1.3 * ease.back(k), o: clamp(k * 2) });
 }
 const walker = (lt, len, t, x0, x1, extra = {}) => figure({ x: lerp(x0, x1, prog(lt, 0, len + .4, ease.lin)), y: FLOOR, s: 1.2, dir: 1, t, walk: 1, ...MAN, ...extra });
 
@@ -59,7 +59,7 @@ const STORY = {
       s += rect(0, 0, W, GROUND_Y, '#03110D', `opacity="${f(.55 * prog(lt, 0, .8) * 100) / 100}"`);
       s += circ(540, 560, 420, 'url(#glowGold)', `opacity="${f(.35 * prog(lt, tB, tB + 1.5) * 100) / 100}"`);
       s += arabicLines(DUA_AR, 540, 520, { size: 58, gap: 92, o: prog(lt, tB - .2, tB + 1) });
-      s += g(svgText('Bismillâhi tevekkeltü alallah,', 0, 0, { size: 34, o: .85 }) + svgText('lâ havle ve lâ kuvvete illâ billâh', 0, 48, { size: 34, o: .85 }), { x: 540, y: 720, o: prog(lt, tB + 1, tB + 2) * (1 - .5 * prog(lt, tM - .2, tM + .4)) });
+      s += g(svgText(loc('Bismillâhi tevekkeltü alallah,'), 0, 0, { size: 34, o: .85 }) + svgText(loc('lâ havle ve lâ kuvvete illâ billâh'), 0, 48, { size: 34, o: .85 }), { x: 540, y: 720, o: prog(lt, tB + 1, tB + 2) * (1 - .5 * prog(lt, tM - .2, tM + .4)) });
       s += figure({ x: 450, y: FLOOR, s: 1.2, dir: 1, t, pose: 'dua', ...MAN });
       return s + shieldDome(450, FLOOR + 6, 160, 300, t, prog(lt, tM, tM + 1.5));
     },
