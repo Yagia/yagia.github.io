@@ -31,7 +31,9 @@ const Arm: React.FC<{ side: 1 | -1; a: ArmPose; sleeve: string; skin: string; cu
   const hx = ex + Math.sin(r2) * L2 * side, hy = ey + Math.cos(r2) * L2;
   return (
     <g>
+      <path d={`M${sx} ${sy} L${ex} ${ey} L${hx} ${hy}`} stroke="rgba(10,20,16,.42)" strokeWidth={62} strokeLinecap="round" strokeLinejoin="round" fill="none" />
       <path d={`M${sx} ${sy} L${ex} ${ey} L${hx} ${hy}`} stroke={sleeve} strokeWidth={54} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <path d={`M${sx + 10 * side} ${sy + 8} L${ex + 8 * side} ${ey}`} stroke="rgba(255,255,255,.10)" strokeWidth={14} strokeLinecap="round" fill="none" />
       {cuff && <circle cx={hx - Math.sin(r2) * 22 * side} cy={hy - Math.cos(r2) * 22} r={26} fill={cuff} />}
       <g transform={`translate(${hx} ${hy}) rotate(${-(a[0] + a[1]) * side})`}>
         <ellipse cx={0} cy={18} rx={25} ry={30} fill={skin} />

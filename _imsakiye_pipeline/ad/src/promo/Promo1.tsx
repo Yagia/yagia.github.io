@@ -151,11 +151,11 @@ export const Promo1: React.FC = () => {
       {shot === 'leave' && <ClockChip text="🕓 16:05" k={k01(t, T.d1, T.d1 + 0.3)} />}
 
       {/* dialogue captions (above the speaker) */}
-      <Caption t={t} line={l1} x={360} y={420} hi={['toplantı', 'uzayacak']} />
-      <Caption t={t} line={l2} x={640} y={420} />
+      <Caption t={t} line={l1} x={360} y={290} hi={['toplantı', 'uzayacak']} />
+      <Caption t={t} line={l2} x={640} y={290} />
       <Caption t={t} line={l3} x={540} y={460} hi={['ikindi', 'kaçtı']} />
-      <Caption t={t} line={l4} x={600} y={420} hi={['on']} />
-      <Caption t={t} line={l5} x={380} y={420} />
+      <Caption t={t} line={l4} x={600} y={290} hi={['on']} />
+      <Caption t={t} line={l5} x={380} y={290} />
       <Caption t={t} line={l6} x={540} y={140} hi={['kaçmıyor', 'imsakiye', 'ios', 'android', 'takip']} />
 
       {shot === 'pitch' && (() => { const k = ez(k01(t, l6.at + 1.7, l6.at + 2.3)); return (
