@@ -150,3 +150,75 @@ function desertDay(t, { heat = 1 } = {}) {
   if (heat) for (let i = 0; i < 5; i++) s += path(`M${120 + i * 200} ${980 - Math.sin(t * 2 + i) * 6} q20 -14 40 0 t40 0 t40 0`, 'none', `stroke="#FFF2D0" stroke-width="3" opacity="${f(.25 * heat * 100) / 100}"`);
   return s;
 }
+
+// ---------------- generic props (sacks, fire & pot, tent, log, protection dome, smoke, text) ----------------
+function sack(x, y, s = 1, col = '#B99A6A') {
+  return g(path('M-46 0 Q-62 -60 -34 -104 L-20 -118 Q0 -128 20 -118 L34 -104 Q62 -60 46 0 Z', col, `stroke="${shade(col, -30)}" stroke-width="3"`) +
+    path('M-22 -112 Q0 -100 22 -112', 'none', `stroke="${shade(col, -45)}" stroke-width="6" stroke-linecap="round"`) +
+    path('M-14 -122 L-24 -140 M14 -122 L24 -140', 'none', `stroke="${shade(col, -20)}" stroke-width="7" stroke-linecap="round"`) +
+    path('M-30 -60 Q0 -48 30 -60', 'none', `stroke="${shade(col, 20)}" stroke-width="4" opacity=".5"`), { x, y, s });
+}
+function datesBasket(x, y, s = 1) {
+  let d = ''; const R = rnd(17);
+  for (let i = 0; i < 14; i++) d += `<ellipse cx="${f(-50 + R() * 100)}" cy="${f(-44 - R() * 26)}" rx="11" ry="7" fill="${['#6A3A1E', '#7E4824', '#5A3018'][i % 3]}"/>`;
+  return g(d + path('M-64 -46 L64 -46 L50 0 L-50 0 Z', '#A07A48', `stroke="#6A4A2C" stroke-width="3"`) + path('M-58 -30 L58 -30 M-54 -15 L54 -15', 'none', 'stroke="#6A4A2C" stroke-width="3" opacity=".6"'), { x, y, s });
+}
+function fire(x, y, s = 1, t = 0, o = 1) {
+  const fl = k => Math.sin(t * 9 + k) * 6;
+  return g(circ(0, -40, 170, 'url(#glowWarm)', `opacity="${f((.75 + .15 * Math.sin(t * 7)) * 100) / 100}"`) +
+    rect(-60, -10, 120, 16, '#4A3020', 6, 'transform="rotate(12)"') + rect(-60, -10, 120, 16, '#5A3A24', 6, 'transform="rotate(-12)"') +
+    path(`M-34 0 Q-40 -50 ${-10 + fl(1)} -96 Q0 -60 8 -80 Q${30 + fl(2)} -120 22 -60 Q44 -40 34 0Z`, '#F08A3A') +
+    path(`M-18 0 Q-20 -36 ${-2 + fl(3)} -64 Q14 -40 18 0Z`, '#FFD27A'), { x, y, s, o });
+}
+function pot(x, y, s = 1, t = 0, steam = 1) {
+  let st = '';
+  for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1; st += circ(-20 + i * 20 + Math.sin(t * 2 + i) * 8, -110 - ph * 120, 14 + ph * 18, P.cream2, `opacity="${f(steam * (1 - ph) * .35 * 100) / 100}"`); }
+  return g(st + line(-80, -150, -70, 10, '#3A2A1E', 6) + line(80, -150, 70, 10, '#3A2A1E', 6) + line(-84, -150, 84, -150, '#3A2A1E', 6) + line(0, -150, 0, -96, '#2A1E14', 3) +
+    path('M-58 -96 L58 -96 Q66 -40 30 -20 L-30 -20 Q-66 -40 -58 -96Z', '#2E2A26', 'stroke="#1A1614" stroke-width="3"') + rect(-64, -102, 128, 10, '#45403A', 4), { x, y, s });
+}
+function tent(x, y, s = 1, col = '#6E5A44', glow = 0) {
+  return g((glow ? circ(0, -120, 200, 'url(#glowWarm)', `opacity="${f(glow * .6 * 100) / 100}"`) : '') +
+    path('M-220 0 L-150 -170 Q0 -230 150 -170 L220 0 Z', col, `stroke="${shade(col, -30)}" stroke-width="3"`) +
+    path('M-40 0 L0 -150 L40 0 Z', '#140E08') + line(-150, -170, -150, 0, shade(col, -40), 6) + line(150, -170, 150, 0, shade(col, -40), 6) +
+    path('M-150 -170 Q0 -200 150 -170', 'none', `stroke="${shade(col, 25)}" stroke-width="4" opacity=".6"`), { x, y, s });
+}
+// floating / cut wooden log; open 0..1 splits it, showing coins
+function logWood(x, y, { s = 1, r = 0, open = 0, t = 0, glow = 0 } = {}) {
+  const sp = open * 40;
+  const half = (dy, top) => path(top ? 'M-150 0 L150 0 Q160 -30 150 -44 L-150 -44 Q-160 -30 -150 0Z' : 'M-150 0 L150 0 Q160 30 150 44 L-150 44 Q-160 30 -150 0Z', '#7A5230', `stroke="#4A3020" stroke-width="3" transform="translate(0 ${dy})"`);
+  let s2 = half(-sp, true) + half(sp, false) + `<ellipse cx="-150" cy="0" rx="14" ry="${f(44 + sp)}" fill="#A07A48" opacity="${open > 0 ? 0 : 1}"/>` + path('M-110 -24 L60 -24 M-80 20 L120 20', 'none', 'stroke="#5A3A20" stroke-width="3" opacity=".5"');
+  if (open > 0) s2 += g(coins(0, 0, 6, t, 1) + `<rect x="34" y="-24" width="54" height="36" rx="3" fill="#F1E6CC" transform="rotate(-8)"/>`, { y: 10, o: clamp(open * 2) });
+  if (glow > 0) s2 = circ(0, 0, 200, 'url(#glowGold)', `opacity="${f(glow * 100) / 100}"`) + s2;
+  return g(s2, { x, y, s, r });
+}
+// translucent gold dome over a sleeper / person (protection)
+function shieldDome(cx, by, rx, ry, t, o = 1) {
+  if (o <= 0) return '';
+  const p = .85 + .15 * Math.sin(t * 2.2);
+  const d = `M${cx - rx} ${by} A${rx} ${ry} 0 0 1 ${cx + rx} ${by} Z`;
+  let s = `<path d="${d}" fill="${P.gold2}" opacity="${f(.10 * p * o * 100) / 100}"/>` +
+    `<path d="M${cx - rx} ${by} A${rx} ${ry} 0 0 1 ${cx + rx} ${by}" fill="none" stroke="${P.gold2}" stroke-width="4" opacity="${f(.75 * o * 100) / 100}"/>` +
+    `<path d="M${cx - rx} ${by} A${rx} ${ry} 0 0 1 ${cx + rx} ${by}" fill="none" stroke="${P.gold2}" stroke-width="18" opacity="${f(.22 * o * 100) / 100}" filter="url(#blur8)"/>`;
+  for (let i = 0; i < 5; i++) { const a = Math.PI * (.15 + .7 * ((t * .12 + i / 5) % 1)); s += circ(cx - Math.cos(a) * rx, by - Math.sin(a) * ry, 5, '#FFF1C8', `opacity="${f(.8 * o * 100) / 100}"`); }
+  return s;
+}
+// dark smoke puffs rising from (x,y); k 0..1 = dissolve progress
+function smoke(x, y, t, k = 1, { col = '#0A0F0E', n = 14, seed = 23, spread = 120 } = {}) {
+  if (k <= 0) return '';
+  const R = rnd(seed); let s = '';
+  for (let i = 0; i < n; i++) { const dx = (R() - .5) * spread, ph = R(), up = k * (160 + R() * 260); s += circ(x + dx + Math.sin(t * 1.5 + i) * 20 * k, y - R() * 220 - up, 30 + R() * 40 + k * 40, col, `opacity="${f(clamp(.75 * (1 - k * .9) - ph * .2) * 100) / 100}"`); }
+  return g(s, { filter: 'url(#blur8)' });
+}
+// shadowy hooded figure (a thief / a devil in human form) — faceless, dark
+function shadowFigure(o) {
+  return figure({ robe: '#1E2427', wrap: '#2A3236', beard: false, beardCol: '#1E2427', ...o });
+}
+function svgText(str, x, y, { size = 34, col = P.cream, o = 1, weight = 800, font = 'Nunito', anchor = 'middle', ls = 0 } = {}) {
+  return `<text x="${f(x)}" y="${f(y)}" text-anchor="${anchor}" font-family="${font}" font-weight="${weight}" font-size="${size}" fill="${col}" letter-spacing="${ls}" opacity="${f(o * 100) / 100}">${str}</text>`;
+}
+// small row of n night markers (crescents), the first `on` lit
+function nightMarks(cx, y, n, on, t) {
+  let s = '';
+  for (let i = 0; i < n; i++) { const x = cx + (i - (n - 1) / 2) * 90, lit = i < on; s += g(circ(0, 0, 26, lit ? P.gold2 : '#2A3E36') + circ(11, -6, 23, lit ? '#0A271F' : '#0E241D') + (lit ? circ(0, 0, 60, 'url(#glowSoft)') : ''), { x, y }); }
+  return s;
+}

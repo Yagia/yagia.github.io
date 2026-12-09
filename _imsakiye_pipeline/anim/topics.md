@@ -9,12 +9,14 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ yunus-duasi — Hz. Yûnus'un duası (Enbiyâ 87-88; Tirmizî, Deavât 81)
 - ✅ sutcu-kiz — Hz. Ömer ve süt satan kız (menkıbe, İbnü'l-Cevzî, Sıfatü's-Safve II, 203)
 - ✅ susuz-kopek — Susuz köpeğe su veren adam (Buhârî, Müsâkât 9; Müslim, Selâm 153)
+- ✅ ayetel-kursi — Yatmadan önce Âyetü'l-kürsî, Ebû Hüreyre ve hırsız (Buhârî, Vekâlet 10)
+- ✅ fatiha-cevap — Fâtiha'da her âyete cevap: kudsî hadis (Müslim, Salât 38)
 
 ## Practical dua + hadith (top format)
 - Ağrıyan yere el koyup okunan dua — Osman b. Ebi'l-Âs (Müslim, Selâm 67) — already viral at @bir_kissa, use a different angle
 - Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
 - Seyyidü'l-istiğfâr: sabah okuyan o gün ölürse cennetlik (Buhârî, Deavât 2)
-- Yatmadan önce Âyetü'l-kürsî: sabaha kadar koruyucu (Buhârî, Vekâlet 10) — Ebû Hüreyre ve hırsız kıssası
+- ✅ ayetel-kursi — Yatmadan önce Âyetü'l-kürsî: sabaha kadar koruyucu (Buhârî, Vekâlet 10) — Ebû Hüreyre ve hırsız kıssası
 - Kederde okunan dua "Allâhümme innî abdük…" (Ahmed b. Hanbel, Müsned I, 391)
 - Hasbünallah ve ni'mel vekîl — Hz. İbrâhim ateşe atılırken (Buhârî, Tefsîr, Âl-i İmrân 13) — prophet as light only
 
@@ -36,6 +38,6 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - Sultan ve dürüst çoban (halk hikâyesi — "Allah görüyor") — label as hikâye
 
 ## "Neden?" (curiosity)
-- Namazda neden Fâtiha okuruz? Kudsî hadis: "Namazı kulumla aramda ikiye böldüm" (Müslim, Salât 38)
+- ✅ fatiha-cevap — Namazda neden Fâtiha okuruz? Kudsî hadis: "Namazı kulumla aramda ikiye böldüm" (Müslim, Salât 38)
 - Ezan neden okunur, ilk ezan nasıl başladı? (Ebû Dâvûd, Salât 28) — Abdullah b. Zeyd'in rüyası
 - Neden "Elhamdülillah" deriz? Hamd ve şükür (Müslim, Tahâret 1: "Elhamdülillah mîzanı doldurur")
