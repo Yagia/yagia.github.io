@@ -10,9 +10,11 @@ from their neighbours, so the output always has one entry per script word, in th
 """
 import difflib
 import re
+import subprocess
 import sys
 import unicodedata
 
+import numpy as np
 from faster_whisper import WhisperModel
 
 
@@ -24,11 +26,15 @@ def norm(w: str) -> str:
 
 def main(audio: str, script_path: str, out_path: str) -> None:
     script = open(script_path, encoding="utf-8").read().split()
+    # decode with ffmpeg ourselves (faster-whisper's PyAV path breaks with newer PyAV releases)
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         check=True, capture_output=True).stdout
+    wav = np.frombuffer(pcm, dtype=np.float32).copy()
     model = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, info = model.transcribe(audio, language="tr", word_timestamps=True,
+    segs, info = model.transcribe(wav, language="tr", word_timestamps=True,
                                   initial_prompt=" ".join(script)[:600], vad_filter=False, beam_size=5)
     hyp = [(w.word.strip(), float(w.start), float(w.end)) for s in segs for w in (s.words or []) if w.word.strip()]
-    total = float(info.duration)
+    total = len(wav) / 16000.0
     if not hyp:
         raise SystemExit("recogniser returned no words")
 
