@@ -9,7 +9,7 @@
     "selfie_enabled": false,
     "b2b_rooms_enabled": false,
     "web_purchase_enabled": false,
-    "stream_phase_push": false
+    "stream_phase_push": true
   },
   "break_beacon": {
     "minutes": [
