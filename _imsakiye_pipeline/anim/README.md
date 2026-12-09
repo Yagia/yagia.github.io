@@ -1,7 +1,7 @@
 # Animated story reels (@imsakiye.social)
 
-One animated story reel goes to the Instagram/Facebook feed **every morning** at **07:30 Istanbul**
-(Supabase cron `imsakiye-morning-reel`, slot `main`). Everything else in the feed (occasion cards, the 14-day app
+One animated story reel goes to the Instagram/Facebook feed **every morning**: **07:30 Istanbul on weekdays, 09:30 on
+weekends** (Supabase crons `imsakiye-morning-reel` / `imsakiye-weekend-reel`, slot `main`). Everything else in the feed (occasion cards, the 14-day app
 ad) takes the slot on its own days; Ramadan/kandil countdowns only go out when no reel is scheduled. The old daily rotation is off since 2026-12-04.
 
 ## How a reel gets made
@@ -18,6 +18,12 @@ ad) takes the slot on its own days; Ramadan/kandil countdowns only go out when n
    `eleven_v3`, settings `{stability: 0.5, similarity_boost: 0.8, style: 0.35, use_speaker_boost: true}`.
    Text = the segment texts joined with blank lines. Name it `anim-<id>`:
    `select public.call_fn('eltts', jsonb_build_object('name','anim-<id>','voice_id','mF7tIc9VLrznhGooGjaT','model','eleven_v3','settings',…,'text',$q$…$q$), 140000);`
+   Check the quota first: `call_fn('eltts','{"action":"me"}')` → `character_limit - character_count` (10 000/month,
+   resets mid-month). **When the ElevenLabs quota is out, use Google Gemini TTS instead** (the user asked for this):
+   `select public.call_fn('gtts', jsonb_build_object('name','anim-<id>','voice','Charon','text',$q$…$q$), 180000);`
+   (needs the `GEMINI_API_KEY` Supabase secret). Gemini gives no word timings: skip step 3, and put the exact narration
+   text in `meta.json` as `"text"`, plus `"voice": "gemini:Charon"`. The workflow then makes `words.txt` itself with
+   `align.py` (faster-whisper) and commits it. Don't mix voices inside one reel.
 3. **Word timings** — once `anim-<id>.json` exists in `social_audio`, run the SQL in `words.sql` (replace the name)
    and save its single output string as `stories/<id>/words.txt` (`word|start|end word|start|end …`).
    The number of words must equal the words of the segment texts (render fails loudly otherwise).
@@ -25,6 +31,7 @@ ad) takes the slot on its own days; Ramadan/kandil countdowns only go out when n
    `tempo` (1.0–1.08) speeds the narration up when muxing; keep the reel at 30–90 s.
 5. **Preview** (no audio needed): `node render.mjs <id> stills /tmp/x.png 0,10,30,60` → contact sheet.
 6. **Schedule** — `python3 slots.py N` prints the next N free posting dates; add `{date, id}` to `schedule.json`.
+   A reel whose narration is not made yet is skipped quietly until 2 days before its date, then the build fails loudly.
 7. **Push** — the `imsakiye-anim` workflow downloads the narration (`vopull`), renders, checks the audio stream and
    commits `imsakiye/reels/anim/<id>.mp4`. Reels are pruned from the site 7 days after they went out.
 
@@ -36,6 +43,9 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
 
 ## Content rules
 - Ideas: the weekly research note (`research/<date>.md`) first, then `topics.md` (mark used topics ✅).
+  What works best (user, Dec 2026): remakes of the **most-viewed / most-liked reels** of the reference channels
+  (duatutkum, tarihvekuran, isiklipencere, bir_kissa) told our way — practical duas with their hadith, short ibretlik
+  kıssalar with a twist, "the secret meaning of a word/dua we say every day". Check view/like counts, not just recency.
 - Keep `schedule.json` at least 7 days ahead at all times (two scheduled tasks top it up; see below).
 - Every story needs a sound source (Kur'an âyeti, Buhârî/Müslim etc. with book + number, or a well-known
   menkıbe labelled as such). Put it in `source` (shown on screen) and in the caption.
@@ -46,3 +56,8 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
 - **Weekly (Friday 11:41, on the user's Mac):** Instagram niche research in the built-in browser + 4-5 new reels.
 - **Backup (Tuesday and Saturday 05:23, cloud):** if fewer than 5 reels are scheduled from today on, it makes
   enough reels from `topics.md` / the latest research note to cover the next 10 days. Otherwise it stops at once.
+
+## Narration still to make (as of 2026-12-09)
+`giybet` (12-26), `estagfirullah` (12-28), `rabbena-dualari` (12-29): stories, captions and meta (with `text`) are ready;
+voice them with `gtts` once `GEMINI_API_KEY` is set, or with `eltts` after the ElevenLabs quota resets (~12-16).
+For `eltts`, drop `text`/`gemini` from meta.json and add `words.txt` as usual.

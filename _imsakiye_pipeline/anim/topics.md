@@ -15,9 +15,18 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ omer-kazan — Hz. Ömer ve kazanda su kaynatan anne (menkıbe, Taberî, Târîh IV, 205-206)
 - ✅ evden-cikarken — Evden çıkarken okunan dua (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
 - ✅ ezan-ruya — Ezan nasıl başladı: Abdullah b. Zeyd'in rüyası (Ebû Dâvûd, Salât 28)
+- ✅ agri-duasi — Ağrıyan yere el koyup okunan dua (Müslim, Selâm 67; Ebû Dâvûd, Tıb 19) — remake of @bir_kissa's top reel
+- ✅ patlican-talebe — Şam'daki talebe ve patlıcan (Ali et-Tantâvî, Zikrayât) — @isiklipencere top reel
+- ✅ hz-meryem — Kur'an'da adı geçen tek kadın, mihraptaki rızık (Âl-i İmrân 35-39) — @bir_kissa
+- ✅ esmaul-husna — Allah'ın 99 ismi (Buhârî, Tevhîd 12; A'râf 180; Tirmizî, Zühd 33) — @bir_kissa
+- ✅ sad-duasi — Sa'd b. Ebî Vakkâs'a iftira eden adam (Buhârî, Ezân 95; Müslim, Salât 158) — @isiklipencere
+- ✅ elma-sabit — Bir ısırık elma, Ebû Hanîfe'nin babası (menkıbe) — @isiklipencere
+- ✅ agac-abid — Ağacı kesmeye giden âbid ve şeytan (Gazâlî, İhyâ) — @isiklipencere
+- ✅ giybet — Ölü kardeşinin eti (Hucurât 12; Müslim, Birr 70; Ebû Dâvûd, Edeb 35) — @tarihvekuran
+- ✅ estagfirullah — Kelimenin kökü gafr / miğfer (Nûh 10-12; Buhârî, Deavât 3) — @duatutkum
+- ✅ rabbena-dualari — Namazın sonundaki Rabbenâ duaları Hz. İbrâhim'in (İbrâhîm 37-41; Bakara 201) — @duatutkum
 
 ## Practical dua + hadith (top format)
-- Ağrıyan yere el koyup okunan dua — Osman b. Ebi'l-Âs (Müslim, Selâm 67) — already viral at @bir_kissa, use a different angle
 - ✅ evden-cikarken — Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
 - Seyyidü'l-istiğfâr: sabah okuyan o gün ölürse cennetlik (Buhârî, Deavât 2)
 - ✅ ayetel-kursi — Yatmadan önce Âyetü'l-kürsî: sabaha kadar koruyucu (Buhârî, Vekâlet 10) — Ebû Hüreyre ve hırsız kıssası
@@ -45,3 +54,10 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ fatiha-cevap — Namazda neden Fâtiha okuruz? Kudsî hadis: "Namazı kulumla aramda ikiye böldüm" (Müslim, Salât 38)
 - ✅ ezan-ruya — Ezan neden okunur, ilk ezan nasıl başladı? (Ebû Dâvûd, Salât 28) — Abdullah b. Zeyd'in rüyası
 - Neden "Elhamdülillah" deriz? Hamd ve şükür (Müslim, Tahâret 1: "Elhamdülillah mîzanı doldurur")
+
+## Still-unused top topics from the reference channels (Dec 2026)
+- Namazda selam vermeden önce okunan dualar / zammı sure kuralları (@duatutkum) — educational, needs a story angle
+- Esneyince ağzını kapat (Müslim, Zühd 57) (@bir_kissa)
+- Kabirde üç soru (@bir_kissa)
+- Hz. Meryem'in doğumu ve hurma ağacı (Meryem 22-26) — sequel to hz-meryem
+- Seher vakti: Allah her gece son üçte birde (Buhârî, Teheccüd 14) — ties to the imsak time
