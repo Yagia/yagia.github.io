@@ -9,34 +9,74 @@
  },
  {
   "date": "2026-12-11",
-  "id": "sutcu-kiz"
+  "id": "agri-duasi"
  },
  {
   "date": "2026-12-12",
-  "id": "susuz-kopek"
+  "id": "sutcu-kiz"
  },
  {
   "date": "2026-12-13",
-  "id": "ayetel-kursi"
+  "id": "patlican-talebe"
  },
  {
   "date": "2026-12-14",
-  "id": "fatiha-cevap"
+  "id": "susuz-kopek"
  },
  {
   "date": "2026-12-15",
-  "id": "bin-dinar"
+  "id": "hz-meryem"
  },
  {
   "date": "2026-12-16",
-  "id": "omer-kazan"
+  "id": "ayetel-kursi"
  },
  {
   "date": "2026-12-18",
-  "id": "evden-cikarken"
+  "id": "esmaul-husna"
  },
  {
   "date": "2026-12-19",
+  "id": "fatiha-cevap"
+ },
+ {
+  "date": "2026-12-20",
+  "id": "sad-duasi"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "bin-dinar"
+ },
+ {
+  "date": "2026-12-22",
+  "id": "elma-sabit"
+ },
+ {
+  "date": "2026-12-23",
+  "id": "omer-kazan"
+ },
+ {
+  "date": "2026-12-24",
+  "id": "agac-abid"
+ },
+ {
+  "date": "2026-12-25",
+  "id": "evden-cikarken"
+ },
+ {
+  "date": "2026-12-26",
+  "id": "giybet"
+ },
+ {
+  "date": "2026-12-27",
   "id": "ezan-ruya"
+ },
+ {
+  "date": "2026-12-28",
+  "id": "estagfirullah"
+ },
+ {
+  "date": "2026-12-29",
+  "id": "rabbena-dualari"
  }
 ]

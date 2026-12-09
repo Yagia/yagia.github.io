@@ -247,3 +247,56 @@ function crossOut(x, y, k, size = 70) {
   const d = size * k;
   return line(x - size, y - size, x - size + 2 * d, y - size + 2 * d, P.gold2, 9) + (k > .5 ? line(x + size, y - size, x + size - 2 * size * (k - .5) * 2, y - size + 2 * size * (k - .5) * 2, P.gold2, 9) : '');
 }
+
+// ---------------- shared additions (Dec 2026 batch): outro, river & orchard, mosque hall, roofs, mihrab room ----------------
+// standard closing backdrop: night, lanterns, glowing mihrab, an optional prop in the arch
+function outroNight(t, { seed = 41, prop = '' } = {}) {
+  let s = rect(0, 0, W, GROUND_Y, '#061A15') + stars(t, { n: 50, y0: 380, y1: 1100, seed, o: .8 }) + rays(540, 760, t, .8, 16, 900);
+  s += lantern(150, 520, 1, t, 0) + lantern(930, 560, 1, t, 1.3) + lantern(300, 440, .7, t, 2.1) + lantern(780, 430, .7, t, .7);
+  return s + mihrabGlow(t, 540, FLOOR + 10, 440, 640) + prop;
+}
+// flowing river band across the scene
+function river(t, { y = 1040, h = 110, col = '#1D5A52', col2 = '#2E7A6E', day = 1 } = {}) {
+  let s = rect(0, y, W, h, col);
+  for (let i = 0; i < 9; i++) { const x = ((i * 160 + t * 70) % (W + 200)) - 100; s += path(`M${f(x)} ${y + 22 + (i % 3) * 30} q30 -10 60 0 t60 0`, 'none', `stroke="${col2}" stroke-width="5" stroke-linecap="round" opacity="${day ? .8 : .5}"`); }
+  return s;
+}
+function apple(x, y, s = 1, { bite = 0, r = 0 } = {}) {
+  let a = circ(0, 0, 26, '#C8463A') + circ(-8, -8, 8, '#E87A6A', 'opacity=".6"') + path('M0 -24 Q2 -38 8 -42', 'none', 'stroke="#4A3424" stroke-width="4" stroke-linecap="round"') + path('M4 -32 Q22 -44 26 -30 Q12 -24 4 -32Z', '#5E8A4A');
+  if (bite) a += circ(22, -4, 14 * bite, '#F4E9D2') + circ(24, 10, 11 * bite, '#F4E9D2');
+  return g(a, { x, y, s, r });
+}
+function appleTree(x, y, s = 1, t = 0, { fruit = 6, col = '#3E6E4A' } = {}) {
+  let ap = ''; const R = rnd(77 + Math.round(x));
+  for (let i = 0; i < fruit; i++) ap += apple(-90 + R() * 180, -250 + R() * 120, .75);
+  return g(tree(0, 0, 1, col) + ap, { x, y, s, r: Math.sin(t * .8 + x) * .6 });
+}
+function fence(y, { x0 = 0, x1 = W, col = '#6A4A2C' } = {}) {
+  let s = rect(x0, y - 70, x1 - x0, 10, col, 4) + rect(x0, y - 36, x1 - x0, 10, col, 4);
+  for (let x = x0 + 20; x < x1; x += 70) s += rect(x, y - 96, 14, 96, shade(col, -10), 4);
+  return s;
+}
+// columned prayer hall interior (Şam, Medine mescidi)
+function mosqueHall(t, { lamp = 1, warm = 1 } = {}) {
+  let s = rect(0, 0, W, GROUND_Y, warm ? '#1C2A20' : '#0E2019');
+  for (let i = 0; i < 4; i++) { const cx = 135 + i * 270; s += path(archPath(cx, 900, 230, 420), '#13211A') + archFrame(cx, 900, 230, 420, { o: .5, glow: .2 }); }
+  for (let i = 0; i < 5; i++) s += rect(i * 270 - 22, 470, 44, 700, '#2A3A2E') + rect(i * 270 - 30, 450, 60, 26, '#34483A', 4);
+  if (lamp) for (let i = 0; i < 3; i++) s += lantern(270 + i * 270, 400, .7, t, i);
+  s += rect(0, FLOOR - 6, W, GROUND_Y - FLOOR + 6, '#5A2E26');
+  for (let x = 0; x < W; x += 120) s += path(archPath(x + 60, FLOOR + 30, 90, 46), 'none', `stroke="${P.gold}" stroke-width="2" opacity=".35"`);
+  return s;
+}
+// flat roofs of a town seen from above the skyline, at night
+function roofTops(t, { y = 900 } = {}) {
+  let s = rect(0, 0, W, GROUND_Y, 'url(#skyNight)') + stars(t, { n: 50, y0: 360, y1: 760, seed: 18 }) + moon(840, 480, 38);
+  s += g(path('M60 0 L60 -260 Q120 -340 180 -260 L180 0Z', '#18302A') + rect(108, -330, 24, 70, '#18302A') + circ(120, -340, 14, P.gold), { x: 40, y });
+  const R = rnd(5);
+  for (let x = -20; x < W; x += 230) { const h = 60 + R() * 90; s += rect(x, y - h, 220, GROUND_Y - y + h, '#21392F') + rect(x - 6, y - h - 12, 232, 14, '#2C4A3D'); }
+  return s;
+}
+// golden calligraphic word with a soft halo
+function goldWord(str, x, y, { size = 110, o = 1, sub = '', subSize = 40 } = {}) {
+  if (o <= 0) return '';
+  return g(circ(0, -size * .3, size * 2.2, 'url(#glowSoft)') + `<text x="0" y="0" text-anchor="middle" font-family="Amiri" font-weight="700" font-size="${size}" fill="${P.gold2}" direction="rtl">${str}</text>` +
+    (sub ? svgText(sub, 0, size * .75, { size: subSize, col: P.cream, weight: 800 }) : ''), { x, y, o, s: .9 + .1 * o });
+}

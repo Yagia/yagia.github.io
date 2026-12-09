@@ -31,6 +31,8 @@ for (const e of schedule) {
   const meta = JSON.parse(fs.readFileSync(path.join(here, 'stories', e.id, 'meta.json'), 'utf8'));
   try {
     const r = await fetch(`${SUPA}?name=${encodeURIComponent(meta.narration)}`, { headers: { Authorization: `Bearer ${ANON}` } });
+    // narration not made yet: only an error once the post is 2 days away (gives the weekly task time to voice it)
+    if (r.status === 404 && e.date > addDays(today, 2)) { console.warn(`waiting for narration ${meta.narration} (${e.date})`); continue; }
     if (!r.ok) throw new Error(`narration ${meta.narration}: HTTP ${r.status}`);
     const mp3 = `/tmp/${e.id}.mp3`;
     fs.writeFileSync(mp3, Buffer.from(await r.arrayBuffer()));
