@@ -15,7 +15,8 @@ function wt(idx, word, nth = 0) {
   const m = window.LANG === 'en' && window.STORY && window.STORY.en && window.STORY.en.wt;
   // STORY.en.wt maps the Turkish sync word to the English one: { 'ısırdı': 'bit', 'ertesi#1': ['next', 1] }
   if (m) {
-    const exact = m[`${word}#${nth}`], plain = m[word];
+    // keys: 'word', 'word#nth', or per segment '3:word' / '3:word#nth' (most specific wins)
+    const exact = m[`${idx}:${word}#${nth}`] ?? m[`${word}#${nth}`], plain = m[`${idx}:${word}`] ?? m[word];
     if (exact != null) { [word, nth] = Array.isArray(exact) ? [exact[0], exact[1] ?? 0] : [exact, 0]; }
     else if (plain != null) { if (Array.isArray(plain)) [word, nth] = [plain[0], plain[1] ?? nth]; else word = plain; }
   }
