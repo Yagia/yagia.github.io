@@ -300,3 +300,19 @@ function goldWord(str, x, y, { size = 110, o = 1, sub = '', subSize = 40 } = {})
   return g(circ(0, -size * .3, size * 2.2, 'url(#glowSoft)') + `<text x="0" y="0" text-anchor="middle" font-family="Amiri" font-weight="700" font-size="${size}" fill="${P.gold2}" direction="rtl">${str}</text>` +
     (sub ? svgText(sub, 0, size * .75, { size: subSize, col: P.cream, weight: 800 }) : ''), { x, y, o, s: .9 + .1 * o });
 }
+// numbered-list format ("Uyumadan önce 4 sünnet"): gold medallion with the item number, k = appear progress
+function listBadge(n, total, x = 540, y = 470, k = 1, t = 0) {
+  if (k <= 0) return '';
+  let dots = '';
+  for (let i = 1; i <= total; i++) dots += circ((i - (total + 1) / 2) * 30, 96, 8, i <= n ? P.gold2 : '#2A4A3E');
+  return g(circ(0, 0, 120, 'url(#glowGold)', 'opacity=".55"') + circ(0, 0, 64, '#0F3328', `stroke="${P.gold}" stroke-width="5"`) +
+    circ(0, 0, 52, 'none', `stroke="${P.gold2}" stroke-width="1.5" opacity=".6"`) +
+    svgText(String(n), 0, 26, { size: 78, col: P.gold2, weight: 900, font: 'Playfair Display' }) + dots, { x, y, s: .6 + .4 * ease.back(clamp(k)), o: clamp(k * 2) });
+}
+// bed with a person lying on the right side (faceless), facing the viewer's left
+function bedSide(x, y, t, { s = 1, robe = '#4E6878', blanket = '#3F6E5C' } = {}) {
+  const br = Math.sin(t * 1.4) * 2;
+  return g(rect(-200, -40, 400, 40, '#6E4A2E', 10) + rect(-210, -90, 26, 90, '#5A3A22', 8) + rect(184, -70, 26, 70, '#5A3A22', 8) +
+    rect(-180, -70, 120, 34, '#E6D6B4', 16) + path(`M-120 -44 Q-90 ${-100 - br} 40 ${-96 - br} Q170 -90 178 -40 Z`, blanket) +
+    circ(-128, -76, 30, P.skin) + path('M-158 -76 Q-140 -118 -104 -100 Q-120 -84 -158 -76Z', P.cream), { x, y, s });
+}

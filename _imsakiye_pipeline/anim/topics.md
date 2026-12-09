@@ -61,3 +61,7 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - Kabirde üç soru (@bir_kissa)
 - Hz. Meryem'in doğumu ve hurma ağacı (Meryem 22-26) — sequel to hz-meryem
 - Seher vakti: Allah her gece son üçte birde (Buhârî, Teheccüd 14) — ties to the imsak time
+- ✅ uyku-sunnetleri — Uyumadan önce 4 sünnet (Buhârî, Vudû 75; Fezâilü'l-Kur'ân 14; Deavât 7) — @pencereden_nur 39K
+- ✅ gunah-sanilan — Günah sandığımız 5 şey (Buhârî/Müslim, sources in caption) — @pencereden_nur 15K
+- ✅ peygamber-dualari — Peygamberimizin en çok yaptığı 4 dua (Buhârî, Deavât 55; Tirmizî, Deavât 89; Ebû Dâvûd, Edeb 101) — @pencereden_nur 13K
+- Cuma'nın önemi / Cuma sünnetleri (@pencereden_nur) — list format idea

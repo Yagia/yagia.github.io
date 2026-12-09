@@ -35,6 +35,11 @@ ad) takes the slot on its own days; Ramadan/kandil countdowns only go out when n
 7. **Push** — the `imsakiye-anim` workflow downloads the narration (`vopull`), renders, checks the audio stream and
    commits `imsakiye/reels/anim/<id>.mp4`. Reels are pruned from the site 7 days after they went out.
 
+## List format (from @pencereden_nur, Dec 2026)
+Numbered "X things" reels do very well there ("Uyumadan önce 4 sünnet" 39K likes, "Günah sandığımız 5 şey" 15K).
+Same engine: one segment per item, title `['1 · ABDEST AL', '']`, `listBadge(n, total, …)` from kit.js for the gold
+number medallion, `stamp()`-style verdicts; see `stories/uyku-sunnetleri` and `stories/gunah-sanilan`.
+
 ## Ending
 Every reel ends with the end card (follow + "Uygulamamız profil linkinde · App Store / Google Play") while the narrator
 says the shared outro clip `anim-outro` ("Bu tarz içeriklerin devamı için takip etmeyi unutmayın. Uygulamamız iOS ve
@@ -44,7 +49,7 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
 ## Content rules
 - Ideas: the weekly research note (`research/<date>.md`) first, then `topics.md` (mark used topics ✅).
   What works best (user, Dec 2026): remakes of the **most-viewed / most-liked reels** of the reference channels
-  (duatutkum, tarihvekuran, isiklipencere, bir_kissa) told our way — practical duas with their hadith, short ibretlik
+  (duatutkum, tarihvekuran, isiklipencere, bir_kissa, pencereden_nur) told our way — practical duas with their hadith, short ibretlik
   kıssalar with a twist, "the secret meaning of a word/dua we say every day". Check view/like counts, not just recency.
 - Keep `schedule.json` at least 7 days ahead at all times (two scheduled tasks top it up; see below).
 - Every story needs a sound source (Kur'an âyeti, Buhârî/Müslim etc. with book + number, or a well-known
@@ -58,6 +63,7 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
   enough reels from `topics.md` / the latest research note to cover the next 10 days. Otherwise it stops at once.
 
 ## Narration still to make (as of 2026-12-09)
-`giybet` (12-26), `estagfirullah` (12-28), `rabbena-dualari` (12-29): stories, captions and meta (with `text`) are ready;
+`giybet` (12-26), `estagfirullah` (12-28), `rabbena-dualari` (12-29), `uyku-sunnetleri` (12-30), `gunah-sanilan` (01-01),
+`peygamber-dualari` (01-02): stories, captions and meta (with `text`) are ready;
 voice them with `gtts` once `GEMINI_API_KEY` is set, or with `eltts` after the ElevenLabs quota resets (~12-16).
 For `eltts`, drop `text`/`gemini` from meta.json and add `words.txt` as usual.
