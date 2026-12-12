@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "BY8NSWLAL3.com.yagia.islam",
+        "appIDs": ["BY8NSWLAL3.com.yagia.islam"],
+        "paths": ["/imsakiye/hatim", "/imsakiye/hatim/*"],
+        "components": [
+          { "/": "/imsakiye/hatim", "comment": "Ortak Hatim invite" },
+          { "/": "/imsakiye/hatim/*", "comment": "Ortak Hatim invite" }
+        ]
+      }
+    ]
+  }
+}
