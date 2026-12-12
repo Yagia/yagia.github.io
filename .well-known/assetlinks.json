@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yagia.islam",
+      "sha256_cert_fingerprints": [
+        "5B:DF:23:0A:59:9C:53:45:A9:B2:0A:AC:2C:08:58:F8:CB:D8:66:4B:5D:CB:6B:CE:F4:50:84:9E:BB:E8:1B:E2",
+        "A4:42:4A:50:57:9C:A7:31:BC:94:96:63:C6:BC:42:F5:4D:4F:58:E8:16:E5:96:8D:FF:67:59:13:14:78:48:66"
+      ]
+    }
+  }
+]
