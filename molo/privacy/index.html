@@ -19,7 +19,7 @@
 <body>
 <main>
 <h1>MOLO Privacy Policy</h1>
-<p class="muted">Last updated: 7 December 2026 · <a href="#tr">Türkçe</a></p>
+<p class="muted">Last updated: 15 December 2026 · <a href="#tr">Türkçe</a></p>
 
 <p>MOLO ("the app") is a shared study room with a Pomodoro timer and social break garden, published on
 Google Play and the App Store by Yağız Akdeniz ("we"). This policy explains what the app collects, why,
@@ -35,26 +35,47 @@ a one-way hash by our sign-in provider, so nobody can read it. We don't ask for 
 <p>When you link an account we ask for your birth month and year to apply the protections for users aged
 13–17. These values are stored only on our server to compute your age band; they are never shown to other
 users. MOLO is not for children under 13.</p>
+<p>On iOS 26 and later, the system may ask whether to share your age range with MOLO when you declare your
+age. If you share it, only the upper bound of the range is sent with your declaration and the stricter of
+the two applies. It is used only to give an age-appropriate experience, never for analytics, marketing or
+profiling.</p>
 <h3>Focus sessions and activity</h3>
 <p>Session length, room, seat, break activity and points. An optional task label stays on your device and
 is not sent to analytics.</p>
 <h3>Messages and reports</h3>
-<p>Messages with your Buddies are stored so you can read them later. Garden and temporary chats are
+<p>Messages with your Buddies are stored so you can read them later. You can delete a chat: the messages
+disappear for you, and once both of you have deleted it they are removed from our servers. Garden and temporary chats are
 delivered in real time and are not stored, except when someone reports them: the reported messages are
 kept as evidence for moderation. Reports you send and moderation decisions are stored.</p>
 <h3>Feedback</h3>
-<p>Text you send from "Ideas / Report a bug", with app version, platform and device model (never your
+<p>Text you send from "Send feedback", with app version, platform and device model (never your
 device's name).</p>
 <h3>Technical data</h3>
 <p>Crash reports (Firebase Crashlytics) and usage events without personal data (Firebase Analytics). In the
-EU, EEA, UK and Switzerland, analytics is on only with your consent. To prevent abuse (for example invite
+EU, EEA, UK and Switzerland, analytics and crash reports are on only with your consent. To prevent abuse (for example invite
 code scanning or coordinated false reports) we use a keyed hash of your IP address that changes every day;
 the raw IP address is not stored.</p>
+<h3>Notifications</h3>
+<p>If you allow notifications and leave "Buddy, seat and board notifications" on, we store your device's
+notification token (Firebase Cloud Messaging), its platform and the app language, so we can tell you about
+Buddy requests and messages, a seat you queued for and new notes on your company room's board. Notifications never show names, room names or message text. The
+token is deleted when you turn the setting off, after 90 days without use, or with your account.</p>
 <h3>Photos</h3>
 <p>A selfie you take or pick for a character suggestion is processed only on your device. It is not
 uploaded or saved.</p>
+<h3>Device check</h3>
+<p>To stop fake accounts and ranking cheats, the app checks that it runs on a real device with Apple App
+Attest (iOS) or Google Play Integrity (Android). We store only the key ID the platform creates (on Android, a
+hash of a random ID the app makes at install) and the time of the check. No advertising ID, serial number or
+device name is collected. The record is deleted 90 days after the last check and with your account.</p>
+<h3>Install source</h3>
+<p>The first time you open the app, we record once where the install came from: Apple Search Ads campaign,
+ad group and keyword numbers, or the campaign tags in a Google Play install link. There is no cross-app
+tracking and the advertising ID is not read. The record is deleted with your account.</p>
 <h3>Purchases</h3>
-<p>Purchase and subscription status is verified through RevenueCat. Card details never reach us.</p>
+<p>Purchase and subscription status is verified through RevenueCat. Card details never reach us. If you ask
+Apple for a refund, we send Apple, through RevenueCat, that purchase's consumption information (whether it
+was used, account age, amount of use) so Apple can decide; no name, messages or task labels are shared.</p>
 
 <h2>Why we use it</h2>
 <p>To run the shared rooms and your account, to keep focus points and rankings fair, to keep the community
@@ -62,8 +83,16 @@ safe (moderation, abuse prevention), to fix crashes and to understand which feat
 sell your data and the app contains no ads.</p>
 
 <h2>Services we use</h2>
-<p>Supabase (database and sign-in), Google Firebase (crash reports, analytics, notifications), RevenueCat
-(purchases), Upstash (rate limiting), Vercel (web hosting). Data is encrypted in transit.</p>
+<ul>
+  <li>Supabase (database, sign-in, server functions): servers in the EU, Frankfurt.</li>
+  <li>Upstash (rate limiting counters, deleted within an hour): Frankfurt.</li>
+  <li>Google Firebase (crash reports, analytics, notifications): Google's global infrastructure, mostly in the US.</li>
+  <li>RevenueCat (purchases, install source, refund consumption data): US.</li>
+  <li>Apple and Google (store sales, device check; Apple Search Ads attribution receives only a one-time token): US.</li>
+  <li>Vercel (web hosting): global network.</li>
+</ul>
+<p>These providers are outside Turkey; transfers are made under Article 9 of the Turkish data protection law
+(KVKK). Data is encrypted in transit. We don't use an email provider.</p>
 
 <h2>Retention and deletion</h2>
 <p>You can delete your account in the app (Profile → Settings → Delete account permanently), which
@@ -79,7 +108,7 @@ law requires.</p>
 <hr>
 
 <h1 id="tr">MOLO Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 7 Aralık 2026</p>
+<p class="muted">Son güncelleme: 15 Aralık 2026</p>
 
 <p>MOLO ("uygulama"), Pomodoro sayacı ve mola bahçesi olan ortak bir çalışma odasıdır; Google Play ve App
 Store'da Yağız Akdeniz ("biz") tarafından yayınlanır. Bu politika uygulamanın neyi, neden topladığını ve
@@ -95,11 +124,16 @@ sağlayıcımızda yalnız geri çevrilemeyen bir özet olarak tutulur; kimse ok
 <p>Hesap bağlarken 13–17 yaş korumalarını uygulamak için doğum ay ve yılınızı sorarız. Bu bilgi yalnız
 sunucumuzda yaş bandınızı hesaplamak için tutulur, başka kullanıcılara hiç gösterilmez. MOLO 13 yaşından
 küçükler için değildir.</p>
+<p>iOS 26 ve sonrasında yaşınızı beyan ederken sistem, yaş aralığınızı MOLO ile paylaşıp paylaşmayacağınızı
+sorabilir. Paylaşırsanız yalnız aralığın üst sınırı beyanınızla birlikte gider ve ikisinden daha kısıtlayıcı
+olanı uygulanır. Yalnız yaşa uygun deneyim için kullanılır; analitik, pazarlama ya da profilleme için
+kullanılmaz.</p>
 <h3>Odak oturumları ve etkinlik</h3>
 <p>Oturum süresi, oda, koltuk, mola etkinliği ve puanlar. İsteğe bağlı görev etiketi cihazınızda kalır,
 analitiğe gönderilmez.</p>
 <h3>Mesajlar ve şikayetler</h3>
-<p>Buddy'lerinizle mesajlarınız daha sonra okuyabilmeniz için saklanır. Bahçe ve geçici sohbetler anlık
+<p>Buddy'lerinizle mesajlarınız daha sonra okuyabilmeniz için saklanır. Bir sohbeti silebilirsiniz: mesajlar
+sizden kalkar, ikiniz de silince sunucularımızdan da silinir. Bahçe ve geçici sohbetler anlık
 iletilir ve saklanmaz; biri şikayet ederse şikayet edilen mesajlar moderasyon için delil olarak tutulur.
 Gönderdiğiniz şikayetler ve moderasyon kararları saklanır.</p>
 <h3>Geri bildirim</h3>
@@ -107,14 +141,32 @@ Gönderdiğiniz şikayetler ve moderasyon kararları saklanır.</p>
 adı değil).</p>
 <h3>Teknik veriler</h3>
 <p>Çökme raporları (Firebase Crashlytics) ve kişisel veri içermeyen kullanım olayları (Firebase Analytics).
-AB, AEA, Birleşik Krallık ve İsviçre'de analitik yalnız onayınızla açılır. Kötüye kullanımı önlemek için
+AB, AEA, Birleşik Krallık ve İsviçre'de analitik ve çökme raporları yalnız onayınızla açılır. Kötüye kullanımı önlemek için
 (ör. davet kodu taraması, koordineli asılsız şikayet) IP adresinizin her gün değişen anahtarlı özetini
 kullanırız; ham IP adresi saklanmaz.</p>
+<h3>Bildirimler</h3>
+<p>Bildirim izni verip "Buddy, sıra ve pano bildirimleri"ni açık bıraktıysanız, Buddy istekleri ve mesajları,
+sırasını beklediğiniz koltuk ve şirket odanızın panosundaki yeni notlar için size haber verebilmek üzere cihazınızın bildirim jetonu (Firebase Cloud
+Messaging), platformu ve uygulama dili saklanır. Bildirimlerde isim, oda adı ya da mesaj metni görünmez. Jeton,
+ayarı kapatınca, 90 gün kullanılmayınca ya da hesabınızla birlikte silinir.</p>
 <h3>Fotoğraflar</h3>
 <p>Karakter önerisi için çektiğiniz ya da seçtiğiniz selfie yalnız cihazınızda işlenir; yüklenmez,
 saklanmaz.</p>
+<h3>Cihaz doğrulaması</h3>
+<p>Sahte hesaplara ve sıralama hilesine karşı uygulamanın gerçek bir cihazda çalıştığı iOS'ta Apple App
+Attest, Android'de Google Play Integrity ile doğrulanır. Yalnızca platformun ürettiği anahtar kimliği
+(Android'de uygulamanın kurulumda ürettiği rastgele bir kimliğin özeti) ve doğrulama zamanı saklanır; reklam
+kimliği, seri numarası ya da cihaz adı toplanmaz. Kayıt son doğrulamadan 90 gün sonra ve hesabınızla birlikte
+silinir.</p>
+<h3>Kurulum kaynağı</h3>
+<p>Uygulamayı ilk açtığınızda kurulumun hangi kaynaktan geldiği bir kez kaydedilir: Apple Search Ads
+kampanya, reklam grubu ve anahtar kelime numaraları ya da Google Play kurulum bağlantısındaki kampanya
+etiketleri. Uygulamalar arası takip yapılmaz, reklam kimliği okunmaz. Kayıt hesabınızla birlikte silinir.</p>
 <h3>Satın alımlar</h3>
-<p>Satın alma ve abonelik durumu RevenueCat üzerinden doğrulanır. Kart bilgileri bize ulaşmaz.</p>
+<p>Satın alma ve abonelik durumu RevenueCat üzerinden doğrulanır. Kart bilgileri bize ulaşmaz. Apple'dan iade
+isterseniz, Apple'ın karar verebilmesi için o satın alımın tüketim bilgisini (kullanılıp kullanılmadığı,
+hesap yaşı, kullanım miktarı) RevenueCat aracılığıyla Apple'a iletiriz; isim, mesaj ya da görev etiketi
+paylaşılmaz.</p>
 
 <h2>Neden kullanıyoruz</h2>
 <p>Ortak odaları ve hesabınızı çalıştırmak, odak puanlarını ve sıralamayı adil tutmak, topluluğu güvende
@@ -122,11 +174,19 @@ tutmak (moderasyon, kötüye kullanımı önleme), çökmeleri düzeltmek ve han
 anlamak için. Verilerinizi satmayız, uygulamada reklam yoktur.</p>
 
 <h2>Kullandığımız hizmetler</h2>
-<p>Supabase (veritabanı ve giriş), Google Firebase (çökme raporu, analitik, bildirim), RevenueCat (satın
-alma), Upstash (hız sınırlama), Vercel (web barındırma). Veriler aktarım sırasında şifrelenir.</p>
+<ul>
+  <li>Supabase (veritabanı, giriş, sunucu işlevleri): sunucular AB'de, Frankfurt'ta.</li>
+  <li>Upstash (hız sınırı sayaçları, en çok 1 saatte silinir): Frankfurt.</li>
+  <li>Google Firebase (çökme raporu, analitik, bildirim): Google'ın küresel altyapısı, ağırlıkla ABD.</li>
+  <li>RevenueCat (satın alma, kurulum kaynağı, iade tüketim bilgisi): ABD.</li>
+  <li>Apple ve Google (mağaza satışı, cihaz doğrulaması; Apple Search Ads atfına yalnız tek kullanımlık belirteç gider): ABD.</li>
+  <li>Vercel (web barındırma): küresel ağ.</li>
+</ul>
+<p>Bu sağlayıcılar Türkiye dışındadır; yurt dışına aktarım KVKK m. 9 kapsamında yapılır. Veriler aktarım
+sırasında şifrelenir. E-posta sağlayıcısı kullanmıyoruz.</p>
 
 <h2>Saklama ve silme</h2>
-<p>Hesabınızı uygulamadan (Profil → Ayarlar → Hesabı kalıcı olarak sil) hemen silebilir ya da
+<p>Hesabınızı uygulamadan (Profil → Ayarlar → Hesabı kalıcı sil) hemen silebilir ya da
 <a href="../delete-account/#tr">hesap silme sayfasından</a> talep edebilirsiniz. Sunucu yedekleri en çok
 7 gün tutulur. 14 gündür kullanılmayan misafir hesapları kendiliğinden silinir. Şikayet ve yaptırım
 kayıtları incelendikleri sürece (kapanıştan 180 gün sonrasına kadar) kimliğiniz olmadan tutulur; MOLO Coin
