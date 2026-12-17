@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "slot": "morning_story",
+   "kind": "story_image",
+   "url": "https://yagia.github.io/imsakiye/story/2026-12-17.jpg",
+   "caption": null
+  },
+  {
+   "slot": "main",
+   "kind": "reel",
+   "url": "https://yagia.github.io/imsakiye/reels/promo/promo1-ikindi.mp4",
+   "caption": "Toplantı uzadı, ikindi kaçtı… Sana da oldu mu? ⏳\n\nSorun vaktin olmaması değil, vakti fark etmemek. İmsakiye sıradaki namaza ne kadar kaldığını hep gösterir, vakitten önce de haber verir.\n\n📲 İmsakiye iOS ve Android'de ücretsiz: namaz vakitleri, 30 günlük imsakiye, kıble, Kur'an-ı Kerim ve namaz takibi. Profildeki bağlantıdan indir.\n\n💚 Bu tarz içeriklerin devamı için takip etmeyi unutma.\n\n#namaz #namazvakitleri #imsakiye #ezan #ikindi #kıble #kuranıkerim #müslüman",
+   "cover": "https://yagia.github.io/imsakiye/reels/promo/promo1-ikindi-cover.jpg"
+  }
+ ]
+}
