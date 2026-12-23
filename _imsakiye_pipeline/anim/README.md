@@ -62,11 +62,11 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
 - **Backup (Tuesday and Saturday 05:23, cloud):** if fewer than 5 reels are scheduled from today on, it makes
   enough reels from `topics.md` / the latest research note to cover the next 10 days. Otherwise it stops at once.
 
-## Narration still to make (as of 2026-12-09)
-`giybet` (12-26), `estagfirullah` (12-28), `rabbena-dualari` (12-29), `uyku-sunnetleri` (12-30), `gunah-sanilan` (01-01),
-`peygamber-dualari` (01-02): stories, captions and meta (with `text`) are ready;
-voice them with `gtts` once `GEMINI_API_KEY` is set, or with `eltts` after the ElevenLabs quota resets (~12-16).
-For `eltts`, drop `text`/`gemini` from meta.json and add `words.txt` as usual.
+## Narration still to make (as of 2026-12-23)
+None. (`giybet`, `estagfirullah`, `rabbena-dualari`, `uyku-sunnetleri`, `gunah-sanilan`, `peygamber-dualari` were voiced
+with `eltts` on 2026-12-23; the ElevenLabs quota resets around the 18th of each month.)
+List reels here as `` `<id>` (MM-DD) `` when they are scheduled without narration. For `eltts`, drop `text`/`gemini`
+from meta.json and add `words.txt` as usual.
 
 ## English versions (TikTok) — `stories/<id>/en.js`
 The user posts English versions on a separate TikTok page (different name), so the English end card only says
