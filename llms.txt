@@ -1,0 +1,68 @@
+# Apps by Yağız Akdeniz
+
+> iPhone and iPad apps: prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
+
+## Apps
+
+- [Ramadan 2027: Prayer Times](https://yagia.github.io/apps/ramadan-prayer-times/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account. App Store: https://apps.apple.com/app/id1508874827
+- [Patmos: Holy Bible Audio & KJV](https://yagia.github.io/apps/patmos-bible/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans. App Store: https://apps.apple.com/app/id6755334476
+- [The Holy Quran: Listen English](https://yagia.github.io/apps/holy-quran-english/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad. App Store: https://apps.apple.com/app/id6472057204
+- [Yagia Radio - FM & AM Stations](https://yagia.github.io/apps/yagia-radio/): Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer. App Store: https://apps.apple.com/app/id1542085235
+- [IPTV Player: Smart M3U Live TV](https://yagia.github.io/apps/iptv-player/): Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included. App Store: https://apps.apple.com/app/id6761670598
+- [Wallpapers 4K - HD Lock Screen](https://yagia.github.io/apps/wallpapers-4k/): Nature, minimal, dark and seasonal wallpapers for the iPhone Lock Screen and Home Screen. App Store: https://apps.apple.com/app/id1544306914
+- [Wallpaper Anime](https://yagia.github.io/apps/anime-wallpaper/): Anime-style wallpapers for the iPhone Lock Screen and Home Screen. App Store: https://apps.apple.com/app/id6758163402
+
+## Facts
+
+### Ramadan 2027: Prayer Times
+
+- When does Ramadan 2027 start? In the calendar of Türkiye's Presidency of Religious Affairs (Diyanet), the first fasting day is Monday, 8 February 2027. Countries that rely on moon sighting may start a day earlier or later.
+- When is Eid al-Fitr 2027? In the Diyanet calendar, the first day of Eid al-Fitr is Tuesday, 9 March 2027. It may differ by a day in other countries.
+- Which prayer time calculation methods are included? 23 methods, including ISNA, the Muslim World League and Umm al-Qura. You choose the method in the app.
+- Does it work without internet? Saved prayer times and the Arabic text of the Quran work offline. Missing days are calculated on the device. Nearby mosques and new downloads need internet.
+- Is the app free? Yes. It is free and shows ads, but no ads appear while you read or listen to the Quran. An optional one-time purchase removes ads for one month. No account is needed.
+
+### Patmos: Holy Bible Audio & KJV
+
+- Which Bible translations are in Patmos? The King James Version (KJV), the World English Bible, the Berean Standard Bible and more than 1,500 other translations in hundreds of languages.
+- Can I listen to the Bible offline? Yes. Download a book or the whole Bible, then read and listen without internet.
+- Does the app highlight the verse while it is read aloud? Yes. Each verse is highlighted as the audio Bible reads it.
+- Is there a Verse of the Day widget? Yes. There are Home Screen and Lock Screen widgets for the Verse of the Day, an hourly verse and your reading streak.
+- Is Patmos free? It is free to download and use, with ads. An optional one-time purchase removes ads for one month and unlocks all card templates. It is not a subscription.
+
+### The Holy Quran: Listen English
+
+- Can I listen to the Quran with English translation? Yes. The app plays the Arabic recitation and then the English translation.
+- Is The Holy Quran app free? Yes. The app is free to download.
+- Does the app work on older iPhones? Yes. It supports iOS 10 and later, so it also runs on older iPhone and iPad models.
+- Do you have an app with prayer times and more Quran translations? Yes. Ramadan 2027: Prayer Times by the same developer has prayer times, the qibla direction and 67 Quran translations in 43 languages.
+
+### Yagia Radio - FM & AM Stations
+
+- How do I find out which song is playing on the radio? Open the station in Yagia Radio and tap the song identification button. The app listens to the stream and shows the title and artist when it finds a match.
+- Does Yagia Radio work with CarPlay? Yes. You can browse and play stations from the CarPlay screen.
+- Do I need internet? Yes. Stations are streamed over the internet, by Wi-Fi or mobile data. The app does not use an FM antenna.
+- Can the radio turn off by itself at night? Yes. Set the sleep timer and the stream stops at the time you choose.
+- Is Yagia Radio free? It is free to download and shows ads. Yagia Radio Pro is an auto-renewing subscription that removes the app's ads. The App Store shows the current price for your country.
+
+### IPTV Player: Smart M3U Live TV
+
+- Does IPTV Player include TV channels? No. The app is only a player. It does not sell, host or supply channels, movies or playlists. Use a playlist from your own provider that you have permission to watch.
+- Which playlist formats work? M3U links, M3U8 links and Xtream Codes accounts (server address, user name and password).
+- How do I add a playlist? Copy the M3U link from your provider, open the app and paste it. For Xtream Codes, enter the server address, user name and password. The app checks the link for common mistakes such as extra spaces.
+- Does it work on Apple TV? Yes. There are versions for iPhone, iPad and Apple TV. iPhone and iPad need iOS 16 or later.
+- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
+
+### Wallpapers 4K - HD Lock Screen
+
+- How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
+- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
+- Which wallpapers suit an OLED iPhone? Dark images with large black areas. OLED screens switch black pixels off, so these wallpapers look deep and keep the clock easy to read.
+- Which devices are supported? iPhone and iPad with iOS 15 or later.
+
+### Wallpaper Anime
+
+- How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
+- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
+- Which devices are supported? iPhone and iPad with iOS 15 or later.
+
