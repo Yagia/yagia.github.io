@@ -12,6 +12,17 @@
 - [Wallpapers 4K - HD Lock Screen](https://yagia.github.io/apps/wallpapers-4k/): Nature, minimal, dark and seasonal wallpapers for the iPhone Lock Screen and Home Screen. App Store: https://apps.apple.com/app/id1544306914
 - [Wallpaper Anime](https://yagia.github.io/apps/anime-wallpaper/): Anime-style wallpapers for the iPhone Lock Screen and Home Screen. App Store: https://apps.apple.com/app/id6758163402
 
+## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)
+
+- [إمساكية رمضان 2027 في مصر: القاهرة والإسكندرية ومدن أخرى](https://yagia.github.io/ramadan-2027/egypt/)
+- [إمساكية رمضان 2027 في الجزائر: العاصمة ووهران وقسنطينة](https://yagia.github.io/ramadan-2027/algeria/)
+- [إمساكية رمضان 1448 (2027) في السعودية: مكة والرياض وجدة](https://yagia.github.io/ramadan-2027/saudi-arabia/)
+- [إمساكية رمضان 2027 في العراق: بغداد والموصل والبصرة والنجف](https://yagia.github.io/ramadan-2027/iraq/)
+- [Jadual imsak dan berbuka puasa Ramadan 2027 Malaysia](https://yagia.github.io/ramadan-2027/malaysia/)
+- [Ramadan 2027 timetable for Nigeria: Lagos, Abuja, Kano](https://yagia.github.io/ramadan-2027/nigeria/)
+- [Ramadan 2027 timetable for Ghana: Accra, Kumasi, Tamale](https://yagia.github.io/ramadan-2027/ghana/)
+- [Ramadan 2027 timetable for Kenya: Nairobi, Mombasa, Garissa](https://yagia.github.io/ramadan-2027/kenya/)
+
 ## Facts
 
 ### Ramadan 2027: Prayer Times

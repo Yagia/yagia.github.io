@@ -3,6 +3,7 @@
 import datetime, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import content as C
+import ramadan
 
 BASE = 'https://yagia.github.io'
 TODAY = datetime.date.today().isoformat()
@@ -117,6 +118,9 @@ for a in APPS:
         if shots: s += '<div class="shots">' + ''.join(f'<img src="{x}" alt="{e(a["name"])}, screenshot {n + 1}" width="230" loading="lazy">' for n, x in enumerate(shots)) + '</div>\n'
         if p['faq']: s += f'<h2>{e(qa)}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(t)}</p>\n' for q, t in p['faq'])
         s += f'<p><a class="button" href="{store(a)}">{e(btn)}</a></p>\n<footer>\n'
+        if a['slug'] == 'ramadan-prayer-times':
+            own = {'ar': ['EG', 'DZ', 'SA', 'IQ'], 'ms': ['MY']}.get(l)
+            s += '<p>' + ' · '.join(f'<a href="/ramadan-2027/{ramadan.C[k][0]}/">{e(ramadan.C[k][3])}</a>' for k in own) + '</p>\n' if own else '<p><a href="/ramadan-2027/">Ramadan 2027 timetables by country</a></p>\n'
         if len(order) > 1: s += '<p>' + ' · '.join(f'<a href="{path(a, x)}" hreflang="{x}" lang="{x}">{NAMES[x]}</a>' for x in order if x != l) + '</p>\n'
         s += '<p>' + (f'<a href="{a["privacy"]}">{e(priv)}</a> · ' if a.get('privacy') else '') + f'<a href="/apps/">{e(allapps)}</a></p>\n</footer>\n</main>\n</body>\n</html>\n'
         write(u, s); sitemap.append((u, alts))
@@ -126,14 +130,19 @@ s = head('iPhone and iPad apps by Yağız Akdeniz', 'Prayer times, Bible, Quran 
 s += '<h1>iPhone and iPad apps</h1>\n' + ''.join(f'<section class="card"><img src="/apps/{a["slug"]}/icon.jpg" alt="" width="64" height="64"><div><h2><a href="{path(a, "en")}">{e(a["name"])}</a></h2><p>{e(a["short"])}</p></div></section>\n' for a in APPS) + '<footer><p><a href="/">Contact</a></p></footer>\n</main>\n</body>\n</html>\n'
 write('/apps/', s); sitemap.insert(1, ('/apps/', []))
 
+for u, l, title, desc, body in [ramadan.index(e), *ramadan.country_pages(e)]:
+    graph = [{'@type': 'WebPage', 'name': title, 'description': desc, 'url': BASE + u, 'inLanguage': l, 'dateModified': TODAY, 'author': author, 'about': {'@type': 'MobileApplication', '@id': BASE + '/apps/ramadan-prayer-times/#app', 'name': 'Ramadan 2027: Prayer Times'}}, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Ramadan 2027', 'item': BASE + '/ramadan-2027/'}, {'@type': 'ListItem', 'position': 2, 'name': title, 'item': BASE + u}]}]
+    write(u, head(title, desc, u, l, [], '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', '@graph': graph}, 1508874827) + body + '</main>\n</body>\n</html>\n'); sitemap.append((u, []))
+
 x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
 for u, alts in sitemap:
-    x += f'<url><loc>{BASE}{u}</loc>' + (f'<lastmod>{TODAY}</lastmod>' if u.startswith('/apps/') or u == '/' else '') + ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alts) + '</url>\n'
+    x += f'<url><loc>{BASE}{u}</loc>' + (f'<lastmod>{TODAY}</lastmod>' if u.startswith(('/apps/', '/ramadan-2027/')) or u == '/' else '') + ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alts) + '</url>\n'
 write('/sitemap.xml', x + '</urlset>\n')
 bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot']
 write('/robots.txt', 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + f'Allow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 t = '# Apps by Yağız Akdeniz\n\n> iPhone and iPad apps: prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.\n\n## Apps\n\n'
 t += ''.join(f'- [{a["name"]}]({BASE}{path(a, "en")}): {a["short"]} App Store: {store(a)}\n' for a in APPS)
+t += '\n## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)\n\n' + ''.join(f'- [{v[3]}]({BASE}/ramadan-2027/{v[0]}/)\n' for v in ramadan.C.values())
 t += '\n## Facts\n\n'
 for a in APPS:
     faq = (a['text'] if 'text' in a else {k: [v] for k, v in a['faq'].items()})['en'][-1]
