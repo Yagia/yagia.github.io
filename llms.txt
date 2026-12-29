@@ -1,11 +1,12 @@
 # Apps by Yağız Akdeniz
 
-> iPhone and iPad apps: car trouble, prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
+> iPhone and iPad apps: car trouble, prayer times, qibla compass, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
 
 ## Apps
 
 - [Kranq: AI Car Mechanic & OBD2](https://yagia.github.io/apps/kranq/): Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages. App Store: https://apps.apple.com/app/id6850888691
 - [Ramadan 2027: Prayer Times](https://yagia.github.io/apps/ramadan-prayer-times/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account. App Store: https://apps.apple.com/app/id1508874827
+- [Qibla Compass - Direction Find](https://yagia.github.io/apps/qibla-compass/): Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account. App Store: https://apps.apple.com/app/id6446994772
 - [Patmos: Holy Bible Audio & KJV](https://yagia.github.io/apps/patmos-bible/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans. App Store: https://apps.apple.com/app/id6755334476
 - [The Holy Quran: Listen English](https://yagia.github.io/apps/holy-quran-english/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad. App Store: https://apps.apple.com/app/id6472057204
 - [Yagia Radio - FM & AM Stations](https://yagia.github.io/apps/yagia-radio/): Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer. App Store: https://apps.apple.com/app/id1542085235
@@ -44,6 +45,15 @@
 - Which prayer time calculation methods are included? 23 methods, including ISNA, the Muslim World League and Umm al-Qura. You choose the method in the app.
 - Does it work without internet? Saved prayer times and the Arabic text of the Quran work offline. Missing days are calculated on the device. Nearby mosques and new downloads need internet.
 - Is the app free? Yes. It is free and shows ads, but no ads appear while you read or listen to the Quran. An optional one-time purchase removes ads for one month. No account is needed.
+
+### Qibla Compass - Direction Find
+
+- How do I find the qibla with my iPhone? Open Qibla Compass and allow access to your location. Hold the phone flat, parallel to the floor, and turn until the arrow points to the Kaaba. The top of the phone then points to the qibla.
+- What is the qibla direction from London and New York? From London the qibla is about 119° from true north, towards the east-southeast. From New York it is about 58°, towards the east-northeast, because the shortest way to Mecca follows a great circle.
+- Why do two qibla apps show slightly different directions? A phone compass measures magnetic north, which differs from true north by a few degrees in most places. Metal, magnets, magnetic cases and electrical devices add more error. Keep the phone away from them, move it in a figure 8 to calibrate it, and check the result against a mosque if you can.
+- Does Qibla Compass need internet? Yes. The app needs an internet connection and access to your location.
+- Is Qibla Compass free? Yes. It is free to download and shows ads.
+- Does the app show prayer times? No. For prayer times, use Ramadan 2027: Prayer Times by the same developer, which also has a qibla compass.
 
 ### Patmos: Holy Bible Audio & KJV
 
