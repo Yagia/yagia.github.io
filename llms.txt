@@ -10,9 +10,9 @@
 - [Patmos: Holy Bible Audio & KJV](https://yagia.github.io/apps/patmos-bible/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans. App Store: https://apps.apple.com/app/id6755334476
 - [The Holy Quran: Listen English](https://yagia.github.io/apps/holy-quran-english/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad. App Store: https://apps.apple.com/app/id6472057204
 - [Yagia Radio - FM & AM Stations](https://yagia.github.io/apps/yagia-radio/): Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer. App Store: https://apps.apple.com/app/id1542085235
-- [IPTV Player: Smart M3U Live TV](https://yagia.github.io/apps/iptv-player/): Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included. App Store: https://apps.apple.com/app/id6761670598
-- [Wallpapers 4K - HD Lock Screen](https://yagia.github.io/apps/wallpapers-4k/): Nature, minimal, dark and seasonal wallpapers for the iPhone Lock Screen and Home Screen. App Store: https://apps.apple.com/app/id1544306914
-- [Wallpaper Anime](https://yagia.github.io/apps/anime-wallpaper/): Anime-style wallpapers for the iPhone Lock Screen and Home Screen. App Store: https://apps.apple.com/app/id6758163402
+- [IPTV Player: Smart M3U, Xtream](https://yagia.github.io/apps/iptv-player/): Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included. App Store: https://apps.apple.com/app/id6761670598
+- [Art Wallpapers HD: Lock Screen](https://yagia.github.io/apps/wallpapers-4k/): 12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day. App Store: https://apps.apple.com/app/id1544306914
+- [Japanese Wallpapers: Ukiyo-e](https://yagia.github.io/apps/anime-wallpaper/): Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day. App Store: https://apps.apple.com/app/id6758163402
 - [Vibrator: Vibrating Massager](https://yagia.github.io/apps/vibrator/): Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself. App Store: https://apps.apple.com/app/id1544076802
 
 ## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)
@@ -76,9 +76,9 @@
 - Does Yagia Radio work with CarPlay? Yes. You can browse and play stations from the CarPlay screen.
 - Do I need internet? Yes. Stations are streamed over the internet, by Wi-Fi or mobile data. The app does not use an FM antenna.
 - Can the radio turn off by itself at night? Yes. Set the sleep timer and the stream stops at the time you choose.
-- Is Yagia Radio free? It is free to download and shows ads. Yagia Radio Pro is an auto-renewing subscription that removes the app's ads. The App Store shows the current price for your country.
+- Is Yagia Radio free? It is free to download, and listening with the app open is free with ads. Yagia Radio Pro is an auto-renewing subscription that removes the ads and keeps the radio playing in the background. The App Store shows the current price for your country.
 
-### IPTV Player: Smart M3U Live TV
+### IPTV Player: Smart M3U, Xtream
 
 - Does IPTV Player include TV channels? No. The app is only a player. It does not sell, host or supply channels, movies or playlists. Use a playlist from your own provider that you have permission to watch.
 - Which playlist formats work? M3U links, M3U8 links and Xtream Codes accounts (server address, user name and password).
@@ -86,17 +86,21 @@
 - Does it work on Apple TV? Yes. There are versions for iPhone, iPad and Apple TV. iPhone and iPad need iOS 16 or later.
 - Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
 
-### Wallpapers 4K - HD Lock Screen
+### Art Wallpapers HD: Lock Screen
 
 - How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
-- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
-- Which wallpapers suit an OLED iPhone? Dark images with large black areas. OLED screens switch black pixels off, so these wallpapers look deep and keep the clock easy to read.
+- Is the app free? Yes, in part. Browsing, searching and favorites are free, and 12 pictures a day can be opened, previewed and saved for free. All other pictures need the optional subscription. The App Store shows the current price for your country.
+- Do the pictures fit my iPhone? Yes. The app cuts each picture to the exact pixel size of your iPhone, around the main subject, so you do not need to zoom or move it.
+- Where do the pictures come from? From the open access collections of the Cleveland Museum of Art (works marked CC0) and the National Gallery of Art in Washington, which allow free use of these images. The museums are not partners of the app.
 - Which devices are supported? iPhone and iPad with iOS 15 or later.
 
-### Wallpaper Anime
+### Japanese Wallpapers: Ukiyo-e
 
+- What is ukiyo-e? Ukiyo-e are Japanese woodblock prints and paintings from the 17th to the 19th century. They show actors, samurai, landscapes, birds and flowers. Hokusai and Hiroshige are the best known artists.
 - How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
-- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
+- Is the app free? Yes, in part. Browsing, searching and favorites are free, and 12 pictures a day can be opened, previewed and saved for free. All other pictures need the optional subscription. The App Store shows the current price for your country.
+- Do the pictures fit my iPhone? Yes. The app cuts each picture to the exact pixel size of your iPhone, around the main subject, so you do not need to zoom or move it.
+- Where do the pictures come from? From the open access collections of the Cleveland Museum of Art (works marked CC0) and the National Gallery of Art in Washington, which allow free use of these images. The museums are not partners of the app.
 - Which devices are supported? iPhone and iPad with iOS 15 or later.
 
 ### Vibrator: Vibrating Massager
