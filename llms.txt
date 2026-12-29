@@ -1,9 +1,10 @@
 # Apps by Yağız Akdeniz
 
-> iPhone and iPad apps: prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
+> iPhone and iPad apps: car trouble, prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
 
 ## Apps
 
+- [Kranq: AI Car Mechanic & OBD2](https://yagia.github.io/apps/kranq/): Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages. Coming soon to the App Store.
 - [Ramadan 2027: Prayer Times](https://yagia.github.io/apps/ramadan-prayer-times/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account. App Store: https://apps.apple.com/app/id1508874827
 - [Patmos: Holy Bible Audio & KJV](https://yagia.github.io/apps/patmos-bible/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans. App Store: https://apps.apple.com/app/id6755334476
 - [The Holy Quran: Listen English](https://yagia.github.io/apps/holy-quran-english/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad. App Store: https://apps.apple.com/app/id6472057204
@@ -24,6 +25,16 @@
 - [Ramadan 2027 timetable for Kenya: Nairobi, Mombasa, Garissa](https://yagia.github.io/ramadan-2027/kenya/)
 
 ## Facts
+
+### Kranq: AI Car Mechanic & OBD2
+
+- Can I drive with the check engine light on? If the light is steady and the car drives normally, you can usually drive carefully to a shop, but have it checked soon. If it flashes, slow down and stop as soon as it is safe: driving on can damage the engine and the catalytic converter. A red warning for oil pressure, engine temperature or brakes means stop now.
+- Do I need an OBD2 reader to use Kranq? No. You tap the symptoms, answer short questions and add photos or the sound of your engine. If you have a Bluetooth LE OBD2 reader, Kranq can also use the fault codes and live values from your car. Not every reader and not every car works.
+- Is Kranq free? It is free to download. The first result for your own car is free: which area, how urgent and a price range. The full report is a paid one-time analysis or part of the Pro subscription. The App Store shows the price for your country before you pay.
+- How reliable is the result? It is an estimate, not a final diagnosis. Each likely cause has a probability. When the signs do not point to one cause, Kranq says so and tells you what to check first. It does not replace a mechanic.
+- Can Kranq help me check a used car before I buy it? Yes. The Car Check-Up asks for up to 8 guided photos and 9 short answers, and shows for 10 places whether there is a problem, something to have looked at, or nothing seen. It is not an official inspection and never says that a car is safe.
+- Is my repair quote too high? Take a photo of the quote or the bill. Kranq compares each item with estimated repair prices for your country. This works in the 15 countries for which Kranq has its own prices, including the USA.
+- What happens to my photos and answers? Your car details, answers, photos and engine sound are sent to OpenAI for the analysis. Kranq does not ask for your name or e-mail. You can delete your account and its data in the app.
 
 ### Ramadan 2027: Prayer Times
 

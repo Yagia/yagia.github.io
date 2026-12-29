@@ -8,7 +8,7 @@ import ramadan
 BASE = 'https://yagia.github.io'
 TODAY = datetime.date.today().isoformat()
 e = lambda s: html.escape(s, quote=True)
-NAMES = {'en':'English','tr':'Türkçe','ar':'العربية','es':'Español','pt':'Português','ja':'日本語','zh-Hans':'简体中文','ru':'Русский','de':'Deutsch','fr':'Français','id':'Bahasa Indonesia','it':'Italiano','ms':'Bahasa Melayu','el':'Ελληνικά','hr':'Hrvatski','nl':'Nederlands','no':'Norsk','pl':'Polski','sv':'Svenska','uk':'Українська'}
+NAMES = {'en':'English','tr':'Türkçe','ar':'العربية','es':'Español','pt':'Português','ja':'日本語','zh-Hans':'简体中文','ru':'Русский','de':'Deutsch','fr':'Français','id':'Bahasa Indonesia','it':'Italiano','ms':'Bahasa Melayu','el':'Ελληνικά','hr':'Hrvatski','nl':'Nederlands','no':'Norsk','pl':'Polski','sv':'Svenska','uk':'Українська','en-GB':'English (UK)','es-MX':'Español (México)','ko':'한국어'}
 # App Store button, FAQ heading, privacy, all apps
 UI = {
  'en':('Download on the App Store','Questions and answers','Privacy policy','All apps'),
@@ -31,9 +31,15 @@ UI = {
  'pl':('Pobierz z App Store','Pytania i odpowiedzi','Polityka prywatności','Wszystkie aplikacje'),
  'sv':('Hämta i App Store','Frågor och svar','Integritetspolicy','Alla appar'),
  'uk':('Завантажити в App Store','Запитання й відповіді','Політика конфіденційності','Усі застосунки'),
+ 'en-GB':('Download on the App Store','Questions and answers','Privacy policy','All apps'),
+ 'es-MX':('Descargar en App Store','Preguntas y respuestas','Política de privacidad','Todas las apps'),
+ 'ko':('App Store에서 다운로드','자주 묻는 질문','개인정보 처리방침','모든 앱'),
 }
+# Shown instead of the App Store button while an app is not on sale yet ('live': False in APPS).
+SOON = {'en':'Coming soon to the App Store','en-GB':'Coming soon to the App Store','tr':'Yakında App Store\'da','de':'Bald im App Store','fr':'Bientôt sur l’App Store','it':'Presto su App Store','es':'Próximamente en App Store','es-MX':'Muy pronto en App Store','pt':'Em breve na App Store','ar':'قريبًا على App Store','ja':'まもなくApp Storeに登場','ko':'App Store 출시 예정'}
 TF = 'https://www.termsfeed.com/live/'
 APPS = [
+ dict(slug='kranq', id=6850888691, live=False, name='Kranq: AI Car Mechanic & OBD2', cat='UtilitiesApplication', ios='17.0', store='kranq', faq=C.KRANQ_FAQ, shots=4, local_shots=True, privacy=BASE+'/kranq-privacy/', short='Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages.'),
  dict(slug='ramadan-prayer-times', id=1508874827, name='Ramadan 2027: Prayer Times', cat='LifestyleApplication', ios='15.0', store='ramadan', faq=C.RAMADAN_FAQ, shots=4, privacy=TF+'c8dfd31a-1fef-4e77-864c-9db4821c043e', short='Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account.'),
  dict(slug='patmos-bible', id=6755334476, name='Patmos: Holy Bible Audio & KJV', cat='ReferenceApplication', ios='15.0', store='patmos', faq=C.PATMOS_FAQ, shots=4, privacy=BASE+'/holybible/privacy/', short='Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans.'),
  dict(slug='holy-quran-english', id=6472057204, name='The Holy Quran: Listen English', cat='ReferenceApplication', ios='10.0', text=C.QURAN, shots=0, short='Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad.'),
@@ -108,16 +114,17 @@ for a in APPS:
     icon = f"/apps/{a['slug']}/icon.jpg"
     for l in order:
         p = P[l]; u = path(a, l); btn, qa, priv, allapps = UI[l]
-        app = {'@type': 'MobileApplication', '@id': f"{BASE}/apps/{a['slug']}/#app", 'name': a['name'], 'description': p['desc'], 'operatingSystem': f"iOS {a['ios']} or later", 'applicationCategory': a['cat'], 'url': BASE + u, 'inLanguage': l, 'image': BASE + icon, 'downloadUrl': store(a), 'installUrl': store(a), 'sameAs': store(a), 'author': author, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
-        shots = [f"/apps/{a['slug']}/{n}.jpg" for n in range(1, a['shots'] + 1)] if l == 'en' else []
+        app = {'@type': 'MobileApplication', '@id': f"{BASE}/apps/{a['slug']}/#app", 'name': a['name'], 'description': p['desc'], 'operatingSystem': f"iOS {a['ios']} or later", 'applicationCategory': a['cat'], 'url': BASE + u, 'inLanguage': l, 'image': BASE + icon, **({'downloadUrl': store(a), 'installUrl': store(a), 'sameAs': store(a)} if a.get('live', True) else {}), 'author': author, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
+        shots = [(u if a.get('local_shots') else f"/apps/{a['slug']}/") + f'{n}.jpg' for n in range(1, a['shots'] + 1)] if l == 'en' or a.get('local_shots') else []
+        button = f'<p><a class="button" href="{store(a)}">{e(btn)}</a></p>' if a.get('live', True) else f'<p><strong>{e(SOON[l])}</strong></p>'
         if shots: app['screenshot'] = [BASE + s for s in shots]
         graph = [app, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Apps', 'item': BASE + '/apps/'}, {'@type': 'ListItem', 'position': 2, 'name': p['h1'], 'item': BASE + u}]}]
         if p['faq']: graph.append({'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': t}} for q, t in p['faq']]})
-        s = head(p['title'], p['desc'], u, l, alts, icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'])
-        s += f'<header class="hero"><img src="{icon}" alt="" width="96" height="96"><h1>{e(p["h1"])}</h1></header>\n<p><a class="button" href="{store(a)}">{e(btn)}</a></p>\n{p["body"]}\n'
+        s = head(p['title'], p['desc'], u, l, alts, icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'] if a.get('live', True) else None)
+        s += f'<header class="hero"><img src="{icon}" alt="" width="96" height="96"><h1>{e(p["h1"])}</h1></header>\n{button}\n{p["body"]}\n'
         if shots: s += '<div class="shots">' + ''.join(f'<img src="{x}" alt="{e(a["name"])}, screenshot {n + 1}" width="230" loading="lazy">' for n, x in enumerate(shots)) + '</div>\n'
         if p['faq']: s += f'<h2>{e(qa)}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(t)}</p>\n' for q, t in p['faq'])
-        s += f'<p><a class="button" href="{store(a)}">{e(btn)}</a></p>\n<footer>\n'
+        s += f'{button}\n<footer>\n'
         if a['slug'] == 'ramadan-prayer-times':
             own = {'ar': ['EG', 'DZ', 'SA', 'IQ'], 'ms': ['MY']}.get(l)
             s += '<p>' + ' · '.join(f'<a href="/ramadan-2027/{ramadan.C[k][0]}/">{e(ramadan.C[k][3])}</a>' for k in own) + '</p>\n' if own else '<p><a href="/ramadan-2027/">Ramadan 2027 timetables by country</a></p>\n'
@@ -126,7 +133,7 @@ for a in APPS:
         write(u, s); sitemap.append((u, alts))
 
 ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a['name'], 'url': BASE + path(a, 'en')} for n, a in enumerate(APPS)]}
-s = head('iPhone and iPad apps by Yağız Akdeniz', 'Prayer times, Bible, Quran audio, live radio, IPTV player and wallpaper apps for iPhone and iPad.', '/apps/', 'en', [], '/apps/ramadan-prayer-times/icon.jpg', ld)
+s = head('iPhone and iPad apps by Yağız Akdeniz', 'Car trouble, prayer times, Bible, Quran audio, live radio, IPTV player and wallpaper apps for iPhone and iPad.', '/apps/', 'en', [], '/apps/ramadan-prayer-times/icon.jpg', ld)
 s += '<h1>iPhone and iPad apps</h1>\n' + ''.join(f'<section class="card"><img src="/apps/{a["slug"]}/icon.jpg" alt="" width="64" height="64"><div><h2><a href="{path(a, "en")}">{e(a["name"])}</a></h2><p>{e(a["short"])}</p></div></section>\n' for a in APPS) + '<footer><p><a href="/">Contact</a></p></footer>\n</main>\n</body>\n</html>\n'
 write('/apps/', s); sitemap.insert(1, ('/apps/', []))
 
@@ -140,8 +147,8 @@ for u, alts in sitemap:
 write('/sitemap.xml', x + '</urlset>\n')
 bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot']
 write('/robots.txt', 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + f'Allow: /\n\nSitemap: {BASE}/sitemap.xml\n')
-t = '# Apps by Yağız Akdeniz\n\n> iPhone and iPad apps: prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.\n\n## Apps\n\n'
-t += ''.join(f'- [{a["name"]}]({BASE}{path(a, "en")}): {a["short"]} App Store: {store(a)}\n' for a in APPS)
+t = '# Apps by Yağız Akdeniz\n\n> iPhone and iPad apps: car trouble, prayer times, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.\n\n## Apps\n\n'
+t += ''.join(f'- [{a["name"]}]({BASE}{path(a, "en")}): {a["short"]} {"App Store: " + store(a) if a.get("live", True) else "Coming soon to the App Store."}\n' for a in APPS)
 t += '\n## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)\n\n' + ''.join(f'- [{v[3]}]({BASE}/ramadan-2027/{v[0]}/)\n' for v in ramadan.C.values())
 t += '\n## Facts\n\n'
 for a in APPS:
