@@ -45,9 +45,10 @@ APPS = [
  dict(slug='iptv-player', id=6761670598, name='IPTV Player: Smart M3U Live TV', cat='MultimediaApplication', ios='16.0', text=C.IPTV, shots=0, short='Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included.'),
  dict(slug='wallpapers-4k', id=1544306914, name='Wallpapers 4K - HD Lock Screen', cat='UtilitiesApplication', ios='15.0', text=C.WALL4K, shots=0, privacy=TF+'65714e71-bf4f-4434-80a1-dcf48a19e47a', short='Nature, minimal, dark and seasonal wallpapers for the iPhone Lock Screen and Home Screen.'),
  dict(slug='anime-wallpaper', id=6758163402, name='Wallpaper Anime', cat='EntertainmentApplication', ios='15.0', text=C.ANIME, shots=0, privacy=TF+'1924800a-1144-4bc8-b939-12044bd703a5', short='Anime-style wallpapers for the iPhone Lock Screen and Home Screen.'),
+ dict(slug='vibrator', id=1544076802, name='Vibrator: Vibrating Massager', cat='UtilitiesApplication', ios='16.0', text=C.VIBRATOR, shots=4, local_shots=True, privacy=BASE+'/vibrator/privacy.html', short='Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself.'),
 ]
 # Pages that already exist on the site and belong in the sitemap.
-EXISTING = ['/', '/klarbeleg/', '/klarbeleg/support/', '/molo/support/', '/vibrator/']
+EXISTING = ['/', '/klarbeleg/', '/klarbeleg/support/', '/molo/support/']
 
 def path(a, l): return f"/apps/{a['slug']}/" + ('' if l == 'en' else l + '/')
 def store(a): return f"https://apps.apple.com/app/id{a['id']}"
