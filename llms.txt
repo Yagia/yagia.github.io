@@ -92,8 +92,8 @@
 ### Vibrator: Vibrating Massager
 
 - Can I use my iPhone as a massager? Yes, for a light massage. Hold the iPhone against your neck, back, shoulder or foot while Vibrator plays a pattern. The strength depends on your iPhone model, and it is weaker than a dedicated massage device. The app is for relaxation and is not a medical device.
-- How do I make my iPhone vibrate continuously? Open Vibrator, choose the Steady style and tap the large button. A free preview lasts up to 15 seconds. With Premium the vibration goes on until you stop it or the auto-stop timer ends.
-- Is Vibrator free? It is free to download. Without paying, each start plays for up to 15 seconds and up to 90 seconds a day in total. Premium removes this limit. It is a weekly or monthly subscription, or a one-time Lifetime purchase. The App Store shows the current price for your country.
+- How do I make my iPhone vibrate continuously? Open Vibrator, choose the Steady style and tap the large circle. A free preview lasts up to 15 seconds. With Premium the vibration goes on until you stop it or the auto-stop timer ends.
+- Is Vibrator free? It is free to download. Without paying, you get up to 15 seconds per start and up to 90 seconds a day in total. Premium removes this limit. It is a weekly or monthly subscription, or a one-time Lifetime purchase. The App Store shows the current price for your country.
 - Which iPhones does it work on? iPhone 8 or later with iOS 16 or later. An iPad has no vibration motor, so it cannot vibrate.
 - Can I feel rain or thunder as vibration? Yes. Rain, ocean waves, a thunderstorm, a waterfall, a crackling fire, wind, a cat purr and a heartbeat are among the sounds that become vibration. You can turn the sound off and feel only the vibration.
 - Can I make my own vibration pattern? Yes. Touch the pad and move your finger: the higher you go, the stronger the vibration. You can also import an audio file. Playing your pattern as a preview is free, and saving it needs Premium.
