@@ -64,7 +64,7 @@ const STORY = {
       const tS = len * .25;
       s += cloud(640, 560, 1, t) + soundWaves(640, 600, t, prog(lt, .6, 1.4) * (1 - prog(lt, len * .6, len * .7)), { dir: 0, n: 3, col: P.cream, maxR: 260 });
       s += figure({ x: lerp(220, 380, prog(lt, 0, tS, ease.lin)), y: FLOOR, s: 1.3, dir: 1, t, walk: lt < tS ? 1 : 0, pose: 'stand', ...YOLCU });
-      s += g(rect(-300, -50, 600, 76, '#0F3328', 38, `stroke="${P.gold}" stroke-width="3" opacity=".9"`) + svgText(loc('“FALANIN BAHÇESİNİ SULA!”'), 0, 10, { size: 38, col: P.gold2, weight: 900 }), { x: 600, y: 760, o: vis(lt, .5, len * .65, .4), s: .9 + .1 * prog(lt, .5, 1) });
+      s += g(rect(-340, -50, 680, 76, '#0F3328', 38, `stroke="${P.gold}" stroke-width="3" opacity=".9"`) + svgText(loc('“FALANIN BAHÇESİNİ SULA!”'), 0, 10, { size: 38, col: P.gold2, weight: 900 }), { x: 600, y: 760, o: vis(lt, .5, len * .65, .4), s: .9 + .1 * prog(lt, .5, 1) });
       const k = prog(lt, len * .6, len * .9);
       s += g(wedge(0, 0, 90, -Math.PI / 2, Math.PI / 6, P.gold2) + wedge(0, 0, 90, Math.PI / 6, Math.PI * 5 / 6, P.gold) + wedge(0, 0, 90, Math.PI * 5 / 6, Math.PI * 3 / 2, P.goldD) + circ(0, 0, 90, 'none', `stroke="${P.cream}" stroke-width="4"`), { x: 800, y: 900, o: k, s: .6 + .4 * k, r: t * 10 });
       return s;
