@@ -25,6 +25,8 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ giybet — Ölü kardeşinin eti (Hucurât 12; Müslim, Birr 70; Ebû Dâvûd, Edeb 35) — @tarihvekuran
 - ✅ estagfirullah — Kelimenin kökü gafr / miğfer (Nûh 10-12; Buhârî, Deavât 3) — @duatutkum
 - ✅ rabbena-dualari — Namazın sonundaki Rabbenâ duaları Hz. İbrâhim'in (İbrâhîm 37-41; Bakara 201) — @duatutkum
+- ✅ mirac-hediye — Miraç'ta verilen 3 hediye + Âmenerrasûlü (Müslim, Îmân 279; Buhârî, Fezâilü'l-Kur'ân 10) — Miraç Kandili öncesi
+- ✅ yuz-kisi-tovbe — 99 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-48)
 
 ## Practical dua + hadith (top format)
 - ✅ evden-cikarken — Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
@@ -34,7 +36,7 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - Hasbünallah ve ni'mel vekîl — Hz. İbrâhim ateşe atılırken (Buhârî, Tefsîr, Âl-i İmrân 13) — prophet as light only
 
 ## Hadith / Qur'an kıssa
-- 100 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-47) — tövbe, ümit
+- ✅ yuz-kisi-tovbe — 100 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-48) — tövbe, ümit
 - ✅ bin-dinar — Bin dinarı denize emanet eden adam (Buhârî, Kefâle 1) — dürüstlük, tevekkül
 - Kediye eziyet eden kadın (Buhârî, Müsâkât 9; Müslim, Selâm 151) — merhamet (pair with susuz köpek)
 - Ashâb-ı Kehf (Kehf 9-26) — sabır, iman
