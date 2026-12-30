@@ -1,0 +1,52 @@
+# Klarbeleg
+
+> XML-Rechnung auf iPhone und iPad öffnen und lesen: Klarbeleg zeigt XRechnung und ZUGFeRD als normale Rechnung, prüft die Pflichtangaben und legt sie versiegelt ab. Ohne Konto.
+
+Tippen Sie im Mail-Anhang auf „Teilen“ und wählen Sie Klarbeleg. Aus der XML-Datei wird eine lesbare Rechnung mit Positionen, Steuer, Fälligkeit und Bankverbindung. Öffnen, Lesen und Prüfen ist ohne Abo möglich, ganz ohne Konto.
+
+- App Store: https://apps.apple.com/de/app/id6849450722
+- Website: https://yagia.github.io/klarbeleg/
+- Platforms: iOS, iPadOS
+
+## Diese Formate öffnet Klarbeleg
+
+- XRechnung in den Varianten CII und UBL, auch Gutschriften
+- ZUGFeRD und Factur-X: PDF mit eingebetteter XML
+- Hinweis bei den Profilen MINIMUM und BASIC WL, die keine E-Rechnung im Sinne des Umsatzsteuergesetzes sind
+
+## Das prüft Klarbeleg
+
+- Pflichtangaben nach § 14 UStG
+- Summen und Steuerbeträge nachgerechnet, IBAN-Prüfziffer kontrolliert
+- Mögliche doppelte Rechnungen
+- Jeder Punkt in klarem Deutsch erklärt
+
+## Danach
+
+- Originaldatei unverändert und mit Prüfsumme versiegelt ablegen
+- IBAN und Verwendungszweck kopieren
+- Mit Klarbeleg Business eigene E-Rechnungen schreiben und Pakete für die Steuerberatung erstellen
+
+## Fragen und Antworten
+
+### Wie öffne ich eine XRechnung?
+
+Eine XRechnung ist eine XML-Datei ohne sichtbares Rechnungsbild. Sie brauchen ein Programm, das die Daten als Rechnung anzeigt. Auf iPhone und iPad öffnen Sie den Anhang mit Klarbeleg über „Teilen“ oder „Öffnen in“.
+
+### Was ist der Unterschied zwischen XRechnung und ZUGFeRD?
+
+Eine XRechnung besteht nur aus XML-Daten. ZUGFeRD ist eine PDF-Datei, in der dieselben Daten zusätzlich als XML stecken. Ab Profil EN 16931 gelten beide als E-Rechnung. Ein einfaches PDF ist keine E-Rechnung.
+
+### Muss ich als Kleinunternehmer E-Rechnungen empfangen können?
+
+Ja. Seit dem 1. Januar 2025 müssen alle inländischen Unternehmen E-Rechnungen empfangen können, auch Kleinunternehmer. Selbst ausstellen müssen Kleinunternehmer nach § 19 UStG sie nicht.
+
+### Ab wann muss ich E-Rechnungen schreiben?
+
+Ab dem 1. Januar 2027 gilt die Pflicht zwischen inländischen Unternehmen, wenn der Vorjahresumsatz über 800.000 Euro lag. Ab dem 1. Januar 2028 gilt sie für alle übrigen. Ausgenommen sind unter anderem Kleinbetragsrechnungen bis 250 Euro und Kleinunternehmer.
+
+### Werden meine Rechnungen hochgeladen?
+
+Nein. Klarbeleg arbeitet auf Ihrem Gerät. Ihre Rechnungen werden nicht auf unsere Server hochgeladen, und Sie brauchen kein Konto.
+
+Klarbeleg ersetzt keine Steuerberatung. Das Prüfprotokoll ist eine Plausibilitätsprüfung, keine amtliche Validierung.
