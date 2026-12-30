@@ -29,6 +29,8 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ yuz-kisi-tovbe — 99 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-48)
 - ✅ elhamdulillah — Elhamdülillah'ın anlamı, mîzanı doldurur (Müslim, Tahâret 1; Zikir 89)
 - ✅ bulut-bahce — Buluttan "falanın bahçesini sula" sesi, hasadı üçe bölen adam (Müslim, Zühd 45; Birr 69)
+- ✅ cuma-sunnetleri — Cuma günü 5 sünnet (Buhârî, Cum'a 4, 6, 37; Ebû Dâvûd, Salât 207; Hâkim) — list format, Friday
+- ✅ seher-vakti — Gecenin son üçte biri: "Bana kim dua eder?" (Buhârî, Teheccüd 14; Müslim, Müsâfirîn 168)
 
 ## Practical dua + hadith (top format)
 - ✅ evden-cikarken — Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
@@ -64,8 +66,8 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - Esneyince ağzını kapat (Müslim, Zühd 57) (@bir_kissa)
 - Kabirde üç soru (@bir_kissa)
 - Hz. Meryem'in doğumu ve hurma ağacı (Meryem 22-26) — sequel to hz-meryem
-- Seher vakti: Allah her gece son üçte birde (Buhârî, Teheccüd 14) — ties to the imsak time
+- ✅ seher-vakti — Seher vakti: Allah her gece son üçte birde (Buhârî, Teheccüd 14) — ties to the imsak time
 - ✅ uyku-sunnetleri — Uyumadan önce 4 sünnet (Buhârî, Vudû 75; Fezâilü'l-Kur'ân 14; Deavât 7) — @pencereden_nur 39K
 - ✅ gunah-sanilan — Günah sandığımız 5 şey (Buhârî/Müslim, sources in caption) — @pencereden_nur 15K
 - ✅ peygamber-dualari — Peygamberimizin en çok yaptığı 4 dua (Buhârî, Deavât 55; Tirmizî, Deavât 89; Ebû Dâvûd, Edeb 101) — @pencereden_nur 13K
-- Cuma'nın önemi / Cuma sünnetleri (@pencereden_nur) — list format idea
+- ✅ cuma-sunnetleri — Cuma'nın önemi / Cuma sünnetleri (@pencereden_nur) — list format idea
