@@ -62,9 +62,9 @@ bump `ENGINE_VERSION` there when the look of every reel changes so the not-yet-p
 - **Backup (Tuesday and Saturday 05:23, cloud):** if fewer than 5 reels are scheduled from today on, it makes
   enough reels from `topics.md` / the latest research note to cover the next 10 days. Otherwise it stops at once.
 
-## Narration still to make (as of 2026-12-23)
-None. (`giybet`, `estagfirullah`, `rabbena-dualari`, `uyku-sunnetleri`, `gunah-sanilan`, `peygamber-dualari` were voiced
-with `eltts` on 2026-12-23; the ElevenLabs quota resets around the 18th of each month.)
+## Narration still to make (as of 2026-12-30)
+None. (`mirac-hediye`, `yuz-kisi-tovbe`, `elhamdulillah`, `bulut-bahce`, `cuma-sunnetleri`, `seher-vakti` were voiced
+with `eltts` on 2026-12-30, about 4 600 characters left until the quota resets around the 18th of each month.)
 List reels here as `` `<id>` (MM-DD) `` when they are scheduled without narration. For `eltts`, drop `text`/`gemini`
 from meta.json and add `words.txt` as usual.
 
