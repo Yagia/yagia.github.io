@@ -27,6 +27,8 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 - ✅ rabbena-dualari — Namazın sonundaki Rabbenâ duaları Hz. İbrâhim'in (İbrâhîm 37-41; Bakara 201) — @duatutkum
 - ✅ mirac-hediye — Miraç'ta verilen 3 hediye + Âmenerrasûlü (Müslim, Îmân 279; Buhârî, Fezâilü'l-Kur'ân 10) — Miraç Kandili öncesi
 - ✅ yuz-kisi-tovbe — 99 kişiyi öldürüp tövbe eden adam (Buhârî, Enbiyâ 54; Müslim, Tevbe 46-48)
+- ✅ elhamdulillah — Elhamdülillah'ın anlamı, mîzanı doldurur (Müslim, Tahâret 1; Zikir 89)
+- ✅ bulut-bahce — Buluttan "falanın bahçesini sula" sesi, hasadı üçe bölen adam (Müslim, Zühd 45; Birr 69)
 
 ## Practical dua + hadith (top format)
 - ✅ evden-cikarken — Evden çıkarken okunan dua "Bismillâhi tevekkeltü alallah…" (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
@@ -55,7 +57,7 @@ figures (use light / an orb); sahabe and other people are faceless figures.
 ## "Neden?" (curiosity)
 - ✅ fatiha-cevap — Namazda neden Fâtiha okuruz? Kudsî hadis: "Namazı kulumla aramda ikiye böldüm" (Müslim, Salât 38)
 - ✅ ezan-ruya — Ezan neden okunur, ilk ezan nasıl başladı? (Ebû Dâvûd, Salât 28) — Abdullah b. Zeyd'in rüyası
-- Neden "Elhamdülillah" deriz? Hamd ve şükür (Müslim, Tahâret 1: "Elhamdülillah mîzanı doldurur")
+- ✅ elhamdulillah — Neden "Elhamdülillah" deriz? Hamd ve şükür (Müslim, Tahâret 1: "Elhamdülillah mîzanı doldurur")
 
 ## Still-unused top topics from the reference channels (Dec 2026)
 - Namazda selam vermeden önce okunan dualar / zammı sure kuralları (@duatutkum) — educational, needs a story angle
