@@ -34,7 +34,8 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          # pinned: newer torch dropped torch.jit.script, which spacy-curated-transformers (pulled in by kokoro/misaki) needs
+          pip install -q "torch==2.8.0" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile faster-whisper
           cd _imsakiye_pipeline/anim && npm ci --no-audit --no-fund
       - name: Narrate and render
