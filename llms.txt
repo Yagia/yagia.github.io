@@ -1,10 +1,11 @@
 # Apps by Yağız Akdeniz
 
-> iPhone and iPad apps: car trouble, prayer times, qibla compass, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
+> iPhone and iPad apps: car trouble, where to watch movies and series, prayer times, qibla compass, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.
 
 ## Apps
 
 - [Kranq: AI Car Mechanic & OBD2](https://yagia.github.io/apps/kranq/): Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages. App Store: https://apps.apple.com/app/id6850888691
+- [SineFilm: Movie & TV Tracker](https://yagia.github.io/apps/sinefilm/): Where to watch any movie or series: streaming, rental and purchase options for more than 100 countries, plus a watchlist, a watched diary with ratings, trailers and critic scores. Free with ads, no account, in 12 languages. App Store: https://apps.apple.com/app/id1332276607
 - [Ramadan 2027: Prayer Times](https://yagia.github.io/apps/ramadan-prayer-times/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account. App Store: https://apps.apple.com/app/id1508874827
 - [Qibla Compass - Direction Find](https://yagia.github.io/apps/qibla-compass/): Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account. App Store: https://apps.apple.com/app/id6446994772
 - [Patmos: Holy Bible Audio & KJV](https://yagia.github.io/apps/patmos-bible/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans. App Store: https://apps.apple.com/app/id6755334476
@@ -37,6 +38,16 @@
 - Can Kranq help me check a used car before I buy it? Yes. The Car Check-Up asks for up to 8 guided photos and 9 short answers, and shows for 10 places whether there is a problem, something to have looked at, or nothing seen. It is not an official inspection and never says that a car is safe.
 - Is my repair quote too high? Take a photo of the quote or the bill. Kranq compares each item with estimated repair prices for your country. This works in the 15 countries for which Kranq has its own prices, including the USA.
 - What happens to my photos and answers? Your car details, answers, photos and engine sound are sent to OpenAI for the analysis. Kranq does not ask for your name or e-mail. You can delete your account and its data in the app.
+
+### SineFilm: Movie & TV Tracker
+
+- How do I find out where a movie or series is streaming? Search for the title in SineFilm and open its page. "Where to Watch" lists the services that stream, rent or sell it in your country. You can change the country in the settings; more than 100 are supported. The availability data comes from JustWatch.
+- How do I decide what to watch tonight? Browse what is trending, in cinemas now or top rated, or filter Discover by genre, year, rating, runtime and language. That is free. With SineFilm Pro, Smart Picker asks for your mood, your platforms and how much time you have, and suggests titles for tonight.
+- Can I keep track of the movies and series I have watched? Yes. Mark a title as watched, give it your own rating in half-star steps, and keep favorites and a watchlist. This is free and has no limit on the number of titles.
+- Can I watch or download movies in SineFilm? No. SineFilm is a guide and a tracker. It shows trailers and tells you which service has a title, and you watch it there.
+- Do I need an account, and where are my lists stored? You do not need an account. Your lists and ratings are stored on your device. They are not synced to other devices, and they are removed if you delete the app.
+- What does SineFilm cost? The app is free and shows ads. SineFilm Pro removes the ads and adds Smart Picker, platform alerts, viewing stats and the filter for your platforms. In the US it costs $3.99 a month or $34.99 a year (January 2027); the price differs by country. There is no free trial.
+- Which devices and languages does it support? iPhone and iPad with iOS 17 or later, in 12 languages: English, Turkish, German, Spanish, Portuguese, French, Italian, Japanese, Arabic, Malay, Norwegian and Swedish.
 
 ### Ramadan 2027: Prayer Times
 

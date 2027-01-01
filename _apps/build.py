@@ -41,6 +41,7 @@ UI = {
 TF = 'https://www.termsfeed.com/live/'
 APPS = [
  dict(slug='kranq', id=6850888691, name='Kranq: AI Car Mechanic & OBD2', cat='UtilitiesApplication', ios='17.0', store='kranq', faq=C.KRANQ_FAQ, shots=4, local_shots=True, privacy=BASE+'/kranq-privacy/', short='Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages.'),
+ dict(slug='sinefilm', id=1332276607, name='SineFilm: Movie & TV Tracker', cat='EntertainmentApplication', ios='17.0', store='sinefilm', faq=json.load(open('_apps/store/sinefilm_faq.json', encoding='utf-8')), shots=4, local_shots=True, privacy='https://www.iubenda.com/privacy-policy/31308433', short='Where to watch any movie or series: streaming, rental and purchase options for more than 100 countries, plus a watchlist, a watched diary with ratings, trailers and critic scores. Free with ads, no account, in 12 languages.'),
  dict(slug='ramadan-prayer-times', id=1508874827, name='Ramadan 2027: Prayer Times', cat='LifestyleApplication', ios='15.0', store='ramadan', faq=C.RAMADAN_FAQ, shots=4, privacy=TF+'c8dfd31a-1fef-4e77-864c-9db4821c043e', short='Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account.'),
  dict(slug='qibla-compass', id=6446994772, name='Qibla Compass - Direction Find', cat='UtilitiesApplication', ios='15.0', text=qibla.TEXT, extra=qibla.table, shots=4, privacy='https://www.freeprivacypolicy.com/live/e9fb92d9-4e9f-4954-a74b-34c695fc4db7', short='Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account.'),
  dict(slug='patmos-bible', id=6755334476, name='Patmos: Holy Bible Audio & KJV', cat='ReferenceApplication', ios='15.0', store='patmos', faq=C.PATMOS_FAQ, shots=4, privacy=BASE+'/holybible/privacy/', short='Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans.'),
@@ -136,7 +137,7 @@ for a in APPS:
         write(u, s); sitemap.append((u, alts))
 
 ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a['name'], 'url': BASE + path(a, 'en')} for n, a in enumerate(APPS)]}
-s = head('iPhone and iPad apps by Yağız Akdeniz', 'Car trouble, prayer times, qibla compass, Bible, Quran audio, live radio, IPTV player and wallpaper apps for iPhone and iPad.', '/apps/', 'en', [], '/apps/ramadan-prayer-times/icon.jpg', ld)
+s = head('iPhone and iPad apps by Yağız Akdeniz', 'Car trouble, where to watch movies, prayer times, qibla compass, Bible, Quran audio, live radio, IPTV player and wallpaper apps for iPhone and iPad.', '/apps/', 'en', [], '/apps/ramadan-prayer-times/icon.jpg', ld)
 s += '<h1>iPhone and iPad apps</h1>\n' + ''.join(f'<section class="card"><img src="/apps/{a["slug"]}/icon.jpg" alt="" width="64" height="64"><div><h2><a href="{path(a, "en")}">{e(a["name"])}</a></h2><p>{e(a["short"])}</p></div></section>\n' for a in APPS) + '<footer><p><a href="/">Contact</a></p></footer>\n</main>\n</body>\n</html>\n'
 write('/apps/', s); sitemap.insert(1, ('/apps/', []))
 
@@ -150,7 +151,7 @@ for u, alts in sitemap:
 write('/sitemap.xml', x + '</urlset>\n')
 bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot']
 write('/robots.txt', 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + f'Allow: /\n\nSitemap: {BASE}/sitemap.xml\n')
-t = '# Apps by Yağız Akdeniz\n\n> iPhone and iPad apps: car trouble, prayer times, qibla compass, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.\n\n## Apps\n\n'
+t = '# Apps by Yağız Akdeniz\n\n> iPhone and iPad apps: car trouble, where to watch movies and series, prayer times, qibla compass, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.\n\n## Apps\n\n'
 t += ''.join(f'- [{a["name"]}]({BASE}{path(a, "en")}): {a["short"]} App Store: {store(a)}\n' for a in APPS)
 t += '\n## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)\n\n' + ''.join(f'- [{v[3]}]({BASE}/ramadan-2027/{v[0]}/)\n' for v in ramadan.C.values())
 t += '\n## Facts\n\n'

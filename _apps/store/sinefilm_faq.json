@@ -1,0 +1,392 @@
+{
+ "en": [
+  [
+   "How do I find out where a movie or series is streaming?",
+   "Search for the title in SineFilm and open its page. \"Where to Watch\" lists the services that stream, rent or sell it in your country. You can change the country in the settings; more than 100 are supported. The availability data comes from JustWatch."
+  ],
+  [
+   "How do I decide what to watch tonight?",
+   "Browse what is trending, in cinemas now or top rated, or filter Discover by genre, year, rating, runtime and language. That is free. With SineFilm Pro, Smart Picker asks for your mood, your platforms and how much time you have, and suggests titles for tonight."
+  ],
+  [
+   "Can I keep track of the movies and series I have watched?",
+   "Yes. Mark a title as watched, give it your own rating in half-star steps, and keep favorites and a watchlist. This is free and has no limit on the number of titles."
+  ],
+  [
+   "Can I watch or download movies in SineFilm?",
+   "No. SineFilm is a guide and a tracker. It shows trailers and tells you which service has a title, and you watch it there."
+  ],
+  [
+   "Do I need an account, and where are my lists stored?",
+   "You do not need an account. Your lists and ratings are stored on your device. They are not synced to other devices, and they are removed if you delete the app."
+  ],
+  [
+   "What does SineFilm cost?",
+   "The app is free and shows ads. SineFilm Pro removes the ads and adds Smart Picker, platform alerts, viewing stats and the filter for your platforms. In the US it costs $3.99 a month or $34.99 a year (January 2027); the price differs by country. There is no free trial."
+  ],
+  [
+   "Which devices and languages does it support?",
+   "iPhone and iPad with iOS 17 or later, in 12 languages: English, Turkish, German, Spanish, Portuguese, French, Italian, Japanese, Arabic, Malay, Norwegian and Swedish."
+  ]
+ ],
+ "tr": [
+  [
+   "Bir filmin ya da dizinin nerede izlendiğini nasıl bulurum?",
+   "SineFilm'de yapımı ara ve sayfasını aç. \"Nerede İzlenir\" bölümü, ülkende hangi platformda izlenebildiğini, kiralanabildiğini ya da satın alınabildiğini gösterir. Ülkeyi ayarlardan değiştirebilirsin; 100'den fazla ülke var. Veriler JustWatch'tan gelir."
+  ],
+  [
+   "Bu akşam ne izleyeceğime nasıl karar veririm?",
+   "Trendlere, vizyondaki filmlere ve en yüksek puanlılara bak ya da Keşfet'i tür, yıl, puan, süre ve dile göre filtrele. Bunlar ücretsiz. SineFilm Pro'daki Akıllı Seçici ise ruh halini, platformlarını ve ne kadar vaktin olduğunu sorup bu akşam için öneri verir."
+  ],
+  [
+   "İzlediğim film ve dizileri takip edebilir miyim?",
+   "Evet. Yapımı izledim diye işaretle, yarım yıldıza kadar puan ver, favorilerini ve izleme listeni tut. Ücretsizdir ve yapım sayısında sınır yoktur."
+  ],
+  [
+   "SineFilm'de film izleyebilir ya da indirebilir miyim?",
+   "Hayır. SineFilm bir rehber ve takip uygulamasıdır. Fragmanları gösterir, yapımın hangi platformda olduğunu söyler; filmi o platformda izlersin."
+  ],
+  [
+   "Hesap açmam gerekiyor mu, listelerim nerede duruyor?",
+   "Hesap gerekmez. Listelerin ve puanların cihazında durur. Başka cihazlarla eşitlenmez; uygulamayı silersen onlar da silinir."
+  ],
+  [
+   "SineFilm ücretli mi?",
+   "Uygulama ücretsizdir ve reklam gösterir. SineFilm Pro reklamları kaldırır; Akıllı Seçici, platform bildirimleri, izleme istatistikleri ve platform filtresini ekler. Türkiye'de aylık 199,99 TL ya da yıllık 1.999,99 TL'dir (Ocak 2027). Ücretsiz deneme yoktur."
+  ],
+  [
+   "Hangi cihazlarda ve dillerde çalışır?",
+   "iOS 17 ve üstü iPhone ve iPad'lerde çalışır. Türkçe dahil 12 dilde kullanılabilir."
+  ]
+ ],
+ "de": [
+  [
+   "Wie finde ich heraus, wo ein Film oder eine Serie läuft?",
+   "Suche den Titel in SineFilm und öffne seine Seite. Dort steht, bei welchen Diensten du ihn in deinem Land streamen, leihen oder kaufen kannst. Das Land änderst du in den Einstellungen; mehr als 100 Länder stehen zur Wahl. Die Daten stammen von JustWatch."
+  ],
+  [
+   "Wie entscheide ich, was ich heute Abend schaue?",
+   "Sieh dir an, was im Trend liegt, gerade im Kino läuft oder am besten bewertet ist, oder filtere nach Genre, Jahr, Bewertung, Laufzeit und Sprache. Das ist kostenlos. Mit SineFilm Pro fragt der Intelligente Picker nach Stimmung, Plattformen und Zeit und schlägt Titel für heute Abend vor."
+  ],
+  [
+   "Kann ich festhalten, welche Filme und Serien ich gesehen habe?",
+   "Ja. Markiere Titel als gesehen, bewerte sie in halben Sternen und führe Favoriten und eine Merkliste. Das ist kostenlos und ohne Begrenzung der Titel."
+  ],
+  [
+   "Kann ich in SineFilm Filme ansehen oder herunterladen?",
+   "Nein. SineFilm ist ein Filmguide und Tracker. Die App zeigt Trailer und sagt dir, welcher Dienst den Titel hat; angesehen wird er dort."
+  ],
+  [
+   "Brauche ich ein Konto, und wo liegen meine Listen?",
+   "Ein Konto ist nicht nötig. Listen und Bewertungen liegen auf deinem Gerät. Sie werden nicht mit anderen Geräten abgeglichen und verschwinden, wenn du die App löschst."
+  ],
+  [
+   "Was kostet SineFilm?",
+   "Die App ist kostenlos und zeigt Werbung. SineFilm Pro entfernt die Werbung und bringt den Intelligenten Picker, Plattform-Benachrichtigungen, Statistiken und den Plattformfilter. In Deutschland kostet es 3,99 € im Monat oder 39,99 € im Jahr (Januar 2027). Eine kostenlose Testphase gibt es nicht."
+  ],
+  [
+   "Auf welchen Geräten und in welchen Sprachen läuft die App?",
+   "Auf iPhone und iPad ab iOS 17, in 12 Sprachen, darunter Deutsch."
+  ]
+ ],
+ "es": [
+  [
+   "¿Cómo sé dónde ver una película o serie?",
+   "Busca el título en SineFilm y abre su ficha. Verás en qué servicios puedes verlo en streaming, alquilarlo o comprarlo en tu país. El país se cambia en los ajustes; hay más de 100. Los datos son de JustWatch."
+  ],
+  [
+   "¿Cómo decido qué ver hoy?",
+   "Mira las tendencias, la cartelera o lo mejor valorado, o filtra por género, año, nota, duración e idioma. Eso es gratis. Con SineFilm Pro, el selector inteligente te pregunta tu estado de ánimo, tus plataformas y el tiempo que tienes, y te propone títulos para esta noche."
+  ],
+  [
+   "¿Puedo llevar la cuenta de lo que he visto?",
+   "Sí. Marca un título como visto, puntúalo con medias estrellas y guarda favoritos y una lista de pendientes. Es gratis y sin límite de títulos."
+  ],
+  [
+   "¿Se pueden ver o descargar películas en SineFilm?",
+   "No. SineFilm es una guía y un diario. Muestra tráilers y te dice qué servicio tiene el título; la película se ve allí."
+  ],
+  [
+   "¿Necesito una cuenta? ¿Dónde se guardan mis listas?",
+   "No hace falta cuenta. Tus listas y notas se guardan en tu dispositivo. No se sincronizan con otros y se borran si eliminas la app."
+  ],
+  [
+   "¿Cuánto cuesta SineFilm?",
+   "La app es gratis y muestra anuncios. SineFilm Pro los quita y añade el selector inteligente, las alertas de plataforma, las estadísticas y el filtro de tus plataformas. Es una suscripción mensual o anual; verás el precio de tu país antes de comprar. No hay prueba gratuita."
+  ],
+  [
+   "¿En qué dispositivos e idiomas funciona?",
+   "En iPhone y iPad con iOS 17 o posterior, en 12 idiomas, entre ellos el español."
+  ]
+ ],
+ "pt": [
+  [
+   "Como descubro onde assistir a um filme ou série?",
+   "Procure o título no SineFilm e abra a página dele. Você vê em quais serviços dá para assistir, alugar ou comprar no seu país. O país pode ser trocado nos ajustes; são mais de 100. Os dados são do JustWatch."
+  ],
+  [
+   "Como decido o que assistir hoje?",
+   "Veja o que está em alta, em cartaz ou mais bem avaliado, ou filtre por gênero, ano, nota, duração e idioma. Isso é grátis. No SineFilm Pro, o seletor inteligente pergunta o seu humor, as suas plataformas e quanto tempo você tem e sugere títulos para hoje à noite."
+  ],
+  [
+   "Posso registrar os filmes e séries que já vi?",
+   "Sim. Marque o título como assistido, dê nota com meias estrelas e mantenha favoritos e uma lista para ver. É grátis e não há limite de títulos."
+  ],
+  [
+   "Dá para assistir ou baixar filmes no SineFilm?",
+   "Não. O SineFilm é um guia e um diário. Ele mostra trailers e diz qual serviço tem o título; você assiste por lá."
+  ],
+  [
+   "Preciso de conta? Onde ficam as minhas listas?",
+   "Não precisa de conta. As listas e notas ficam no seu aparelho. Elas não são sincronizadas com outros aparelhos e são apagadas se você excluir o app."
+  ],
+  [
+   "Quanto custa o SineFilm?",
+   "O app é grátis e mostra anúncios. O SineFilm Pro remove os anúncios e acrescenta o seletor inteligente, os alertas de plataforma, as estatísticas e o filtro das suas plataformas. É uma assinatura mensal ou anual; o preço do seu país aparece antes da compra. Não há teste grátis."
+  ],
+  [
+   "Em quais aparelhos e idiomas funciona?",
+   "Em iPhone e iPad com iOS 17 ou posterior, em 12 idiomas, incluindo português."
+  ]
+ ],
+ "fr": [
+  [
+   "Comment savoir où regarder un film ou une série ?",
+   "Cherchez le titre dans SineFilm et ouvrez sa fiche. Elle indique les services où le regarder en streaming, le louer ou l'acheter dans votre pays. Le pays se change dans les réglages ; plus de 100 sont disponibles. Les données viennent de JustWatch."
+  ],
+  [
+   "Comment choisir quoi regarder ce soir ?",
+   "Parcourez les tendances, les films à l'affiche ou les mieux notés, ou filtrez par genre, année, note, durée et langue. C'est gratuit. Avec SineFilm Pro, le sélecteur intelligent demande votre humeur, vos plateformes et le temps dont vous disposez, puis propose des titres pour ce soir."
+  ],
+  [
+   "Puis-je suivre les films et séries que j'ai vus ?",
+   "Oui. Marquez un titre comme vu, notez-le à la demi-étoile près, gardez vos favoris et une liste à voir. C'est gratuit, sans limite de titres."
+  ],
+  [
+   "Peut-on regarder ou télécharger des films dans SineFilm ?",
+   "Non. SineFilm est un guide et un journal. L'app montre des bandes-annonces et indique quel service propose le titre ; c'est là que vous le regardez."
+  ],
+  [
+   "Faut-il un compte, et où sont mes listes ?",
+   "Aucun compte n'est nécessaire. Vos listes et vos notes restent sur votre appareil. Elles ne sont pas synchronisées avec d'autres appareils et disparaissent si vous supprimez l'app."
+  ],
+  [
+   "Combien coûte SineFilm ?",
+   "L'app est gratuite et affiche des publicités. SineFilm Pro les retire et ajoute le sélecteur intelligent, les alertes plateforme, les statistiques et le filtre de vos plateformes. C'est un abonnement mensuel ou annuel ; le prix de votre pays s'affiche avant l'achat. Il n'y a pas d'essai gratuit."
+  ],
+  [
+   "Sur quels appareils et dans quelles langues ?",
+   "Sur iPhone et iPad avec iOS 17 ou version ultérieure, en 12 langues, dont le français."
+  ]
+ ],
+ "it": [
+  [
+   "Come scopro dove vedere un film o una serie?",
+   "Cerca il titolo in SineFilm e apri la sua scheda. Trovi i servizi su cui guardarlo in streaming, noleggiarlo o acquistarlo nel tuo Paese. Il Paese si cambia nelle impostazioni; sono più di 100. I dati sono di JustWatch."
+  ],
+  [
+   "Come decido cosa guardare stasera?",
+   "Sfoglia le tendenze, i film al cinema o i più votati, oppure filtra per genere, anno, voto, durata e lingua. È gratis. Con SineFilm Pro il selettore intelligente ti chiede umore, piattaforme e tempo a disposizione e ti propone titoli per stasera."
+  ],
+  [
+   "Posso tenere traccia dei film e delle serie che ho visto?",
+   "Sì. Segna un titolo come visto, votalo anche con mezze stelle e tieni i preferiti e una lista da vedere. È gratis e senza limiti di titoli."
+  ],
+  [
+   "Si possono guardare o scaricare film in SineFilm?",
+   "No. SineFilm è una guida e un diario. Mostra i trailer e ti dice quale servizio ha il titolo; il film si guarda lì."
+  ],
+  [
+   "Serve un account? Dove sono salvate le mie liste?",
+   "Non serve un account. Liste e voti restano sul tuo dispositivo. Non vengono sincronizzati con altri dispositivi e si cancellano se elimini l'app."
+  ],
+  [
+   "Quanto costa SineFilm?",
+   "L'app è gratuita e mostra pubblicità. SineFilm Pro la rimuove e aggiunge il selettore intelligente, gli avvisi piattaforma, le statistiche e il filtro delle tue piattaforme. È un abbonamento mensile o annuale; il prezzo del tuo Paese appare prima dell'acquisto. Non c'è una prova gratuita."
+  ],
+  [
+   "Su quali dispositivi e in quali lingue funziona?",
+   "Su iPhone e iPad con iOS 17 o successivo, in 12 lingue, italiano compreso."
+  ]
+ ],
+ "ja": [
+  [
+   "映画やドラマがどこで配信されているか調べるには？",
+   "SineFilmで作品を検索し、作品ページを開いてください。お住まいの国で配信・レンタル・購入できるサービスが表示されます。国は設定で変更でき、100以上に対応しています。配信情報はJustWatchの提供です。"
+  ],
+  [
+   "今夜見る作品はどう選べばいい？",
+   "トレンド、上映中、高評価の作品を見るか、ジャンル・年・評価・上映時間・言語で絞り込めます。ここまでは無料です。SineFilm Proのスマートピッカーは、気分、利用中のサービス、使える時間を聞いて今夜のおすすめを表示します。"
+  ],
+  [
+   "見た映画やドラマを記録できますか？",
+   "はい。作品を視聴済みにして、星半分から評価を付けられます。お気に入りと見たい作品リストも作れます。無料で、作品数に制限はありません。"
+  ],
+  [
+   "SineFilmで映画を見たりダウンロードしたりできますか？",
+   "いいえ。SineFilmは作品ガイドと記録のアプリです。予告編と、作品を扱うサービスを表示します。本編はそのサービスでご覧ください。"
+  ],
+  [
+   "アカウントは必要ですか？リストはどこに保存されますか？",
+   "アカウントは不要です。リストと評価は端末に保存されます。他の端末とは同期されず、アプリを削除すると消えます。"
+  ],
+  [
+   "SineFilmの料金は？",
+   "アプリは無料で、広告が表示されます。SineFilm Proでは広告がなくなり、スマートピッカー、プラットフォームアラート、視聴統計、利用中のサービスでの絞り込みが使えます。月額または年額で、料金は購入前に表示されます。無料トライアルはありません。"
+  ],
+  [
+   "対応する端末と言語は？",
+   "iOS 17以降のiPhoneとiPadに対応し、日本語を含む12の言語で使えます。"
+  ]
+ ],
+ "ru": [
+  [
+   "Как узнать, где посмотреть фильм или сериал?",
+   "Найдите его в SineFilm и откройте страницу. Там указано, в каких сервисах его можно посмотреть, взять напрокат или купить в выбранной стране. Страну можно сменить в настройках, их больше 100. Данные предоставляет JustWatch."
+  ],
+  [
+   "Как выбрать, что посмотреть вечером?",
+   "Посмотрите, что сейчас в тренде, в кино или с высоким рейтингом, либо отфильтруйте по жанру, году, оценке, длительности и языку. Это бесплатно. В SineFilm Pro умный подбор спросит о настроении, платформах и свободном времени и предложит фильмы на вечер."
+  ],
+  [
+   "Можно ли отмечать просмотренные фильмы и сериалы?",
+   "Да. Отметьте фильм как просмотренный, поставьте оценку с точностью до половины звезды, ведите избранное и список желаемого. Это бесплатно, число фильмов не ограничено."
+  ],
+  [
+   "Можно ли смотреть или скачивать фильмы в SineFilm?",
+   "Нет. SineFilm — это гид и дневник. Приложение показывает трейлеры и подсказывает, в каком сервисе есть фильм; смотреть его нужно там."
+  ],
+  [
+   "Нужен ли аккаунт и где хранятся списки?",
+   "Аккаунт не нужен. Списки и оценки хранятся на вашем устройстве. Они не синхронизируются с другими устройствами и удаляются вместе с приложением."
+  ],
+  [
+   "Сколько стоит SineFilm?",
+   "Приложение бесплатное и показывает рекламу. SineFilm Pro убирает рекламу и добавляет умный подбор, уведомления о платформах, статистику и фильтр по вашим платформам. Это подписка на месяц или на год, цена видна до покупки. Пробного периода нет."
+  ],
+  [
+   "На каких устройствах и языках работает приложение?",
+   "На iPhone и iPad с iOS 17 и новее, на 12 языках, включая английский. Русского интерфейса пока нет."
+  ]
+ ],
+ "ar": [
+  [
+   "كيف أعرف أين يُعرض فيلم أو مسلسل؟",
+   "ابحث عن العمل في SineFilm وافتح صفحته. ستجد الخدمات التي يمكنك مشاهدته عليها أو استئجاره أو شراؤه منها في بلدك. يمكنك تغيير البلد من الإعدادات، وهناك أكثر من 100 بلد. البيانات مقدمة من JustWatch."
+  ],
+  [
+   "كيف أقرر ماذا أشاهد الليلة؟",
+   "تصفح الأكثر رواجًا أو ما يُعرض في السينما أو الأعلى تقييمًا، أو صفِّ النتائج حسب النوع والسنة والتقييم والمدة واللغة. هذا مجاني. في SineFilm Pro يسألك المنتقي الذكي عن مزاجك ومنصاتك ووقتك ثم يقترح أعمالًا لهذه الليلة."
+  ],
+  [
+   "هل يمكنني تسجيل الأفلام والمسلسلات التي شاهدتها؟",
+   "نعم. ضع علامة \"شوهد\" على العمل، وقيّمه حتى نصف نجمة، واحتفظ بالمفضلة وبقائمة المشاهدة. هذا مجاني وبلا حد لعدد الأعمال."
+  ],
+  [
+   "هل يمكن مشاهدة الأفلام أو تنزيلها في SineFilm؟",
+   "لا. SineFilm دليل وسجل للمشاهدة. يعرض الإعلانات التشويقية ويخبرك أي خدمة يتوفر عليها العمل، وتشاهده هناك."
+  ],
+  [
+   "هل أحتاج إلى حساب، وأين تُحفظ قوائمي؟",
+   "لا تحتاج إلى حساب. تُحفظ قوائمك وتقييماتك على جهازك، ولا تُزامَن مع أجهزة أخرى، وتُحذف إذا حذفت التطبيق."
+  ],
+  [
+   "كم يكلف SineFilm؟",
+   "التطبيق مجاني ويعرض إعلانات. يزيل SineFilm Pro الإعلانات ويضيف المنتقي الذكي وتنبيهات المنصة والإحصاءات والتصفية حسب منصاتك. وهو اشتراك شهري أو سنوي، ويظهر سعر بلدك قبل الشراء. لا توجد فترة تجريبية مجانية."
+  ],
+  [
+   "ما الأجهزة واللغات المدعومة؟",
+   "iPhone وiPad بنظام iOS 17 أو أحدث، بـ 12 لغة منها العربية."
+  ]
+ ],
+ "ms": [
+  [
+   "Bagaimana nak tahu di mana sesebuah filem boleh ditonton?",
+   "Cari judul itu dalam SineFilm dan buka halamannya. Anda akan nampak perkhidmatan untuk menstrim, menyewa atau membelinya di negara anda. Negara boleh ditukar dalam tetapan; lebih 100 disokong. Data disediakan oleh JustWatch."
+  ],
+  [
+   "Bagaimana nak pilih apa yang hendak ditonton malam ini?",
+   "Lihat yang sohor kini, sedang ditayangkan atau rating tertinggi, atau tapis mengikut genre, tahun, rating, tempoh dan bahasa. Ini percuma. Dalam SineFilm Pro, Pemilih Pintar bertanya tentang mood, platform dan masa anda, lalu mencadangkan judul untuk malam ini."
+  ],
+  [
+   "Bolehkah saya merekod filem dan rancangan yang sudah ditonton?",
+   "Boleh. Tandakan judul sebagai sudah ditonton, beri rating sehingga setengah bintang, dan simpan kegemaran serta senarai tontonan. Ini percuma tanpa had bilangan judul."
+  ],
+  [
+   "Bolehkah saya menonton atau memuat turun filem dalam SineFilm?",
+   "Tidak. SineFilm ialah panduan dan penjejak. Ia menunjukkan treler dan memberitahu perkhidmatan mana yang ada judul itu; anda menontonnya di sana."
+  ],
+  [
+   "Perlukah akaun, dan di mana senarai saya disimpan?",
+   "Akaun tidak diperlukan. Senarai dan rating disimpan pada peranti anda. Ia tidak disegerakkan dengan peranti lain dan dipadam jika anda memadam aplikasi."
+  ],
+  [
+   "Berapakah harga SineFilm?",
+   "Aplikasi ini percuma dan memaparkan iklan. SineFilm Pro membuang iklan dan menambah Pemilih Pintar, Amaran Platform, statistik dan penapis platform anda. Ia langganan bulanan atau tahunan; harga negara anda dipaparkan sebelum pembelian. Tiada percubaan percuma."
+  ],
+  [
+   "Peranti dan bahasa apa yang disokong?",
+   "iPhone dan iPad dengan iOS 17 atau lebih baharu, dalam 12 bahasa termasuk Bahasa Melayu."
+  ]
+ ],
+ "no": [
+  [
+   "Hvordan finner jeg ut hvor en film eller serie strømmes?",
+   "Søk etter tittelen i SineFilm og åpne siden. Der ser du hvilke tjenester du kan strømme, leie eller kjøpe den på i landet ditt. Landet endrer du i innstillingene; mer enn 100 støttes. Dataene kommer fra JustWatch."
+  ],
+  [
+   "Hvordan velger jeg hva jeg skal se i kveld?",
+   "Se hva som er populært, på kino eller best vurdert, eller filtrer på sjanger, år, vurdering, spilletid og språk. Det er gratis. I SineFilm Pro spør Smart velger om stemning, plattformer og tid, og foreslår titler for kvelden."
+  ],
+  [
+   "Kan jeg holde oversikt over filmer og serier jeg har sett?",
+   "Ja. Merk en tittel som sett, gi vurdering med halve stjerner, og ha favoritter og en liste over det du vil se. Det er gratis og uten grense for antall titler."
+  ],
+  [
+   "Kan jeg se eller laste ned filmer i SineFilm?",
+   "Nei. SineFilm er en guide og en filmdagbok. Appen viser trailere og forteller hvilken tjeneste som har tittelen; du ser den der."
+  ],
+  [
+   "Trenger jeg en konto, og hvor lagres listene mine?",
+   "Du trenger ingen konto. Lister og vurderinger lagres på enheten din. De synkroniseres ikke med andre enheter, og de slettes hvis du sletter appen."
+  ],
+  [
+   "Hva koster SineFilm?",
+   "Appen er gratis og viser annonser. SineFilm Pro fjerner annonsene og gir deg Smart velger, plattformvarsler, statistikk og filter for plattformene dine. Det er et månedlig eller årlig abonnement, og prisen i landet ditt vises før kjøp. Det finnes ingen gratis prøveperiode."
+  ],
+  [
+   "Hvilke enheter og språk støttes?",
+   "iPhone og iPad med iOS 17 eller nyere, på 12 språk, blant dem norsk."
+  ]
+ ],
+ "sv": [
+  [
+   "Hur tar jag reda på var en film eller serie går att streama?",
+   "Sök efter titeln i SineFilm och öppna sidan. Där ser du vilka tjänster du kan streama, hyra eller köpa den på i ditt land. Landet byter du i inställningarna; fler än 100 stöds. Uppgifterna kommer från JustWatch."
+  ],
+  [
+   "Hur väljer jag vad jag ska se ikväll?",
+   "Titta på vad som är populärt, går på bio eller har högst betyg, eller filtrera på genre, år, betyg, speltid och språk. Det är gratis. I SineFilm Pro frågar Smart väljare om humör, plattformar och tid och föreslår titlar för kvällen."
+  ],
+  [
+   "Kan jag hålla koll på filmer och serier jag har sett?",
+   "Ja. Markera en titel som sedd, sätt betyg med halva stjärnor och ha favoriter och en lista över det du vill se. Det är gratis och utan gräns för antalet titlar."
+  ],
+  [
+   "Kan jag se eller ladda ner filmer i SineFilm?",
+   "Nej. SineFilm är en guide och en filmdagbok. Appen visar trailrar och talar om vilken tjänst som har titeln; du ser den där."
+  ],
+  [
+   "Behöver jag ett konto, och var sparas mina listor?",
+   "Du behöver inget konto. Listor och betyg sparas på din enhet. De synkroniseras inte med andra enheter och försvinner om du raderar appen."
+  ],
+  [
+   "Vad kostar SineFilm?",
+   "Appen är gratis och visar reklam. SineFilm Pro tar bort reklamen och ger dig Smart väljare, plattformsaviseringar, statistik och filter för dina plattformar. Det är en prenumeration per månad eller år, och priset i ditt land visas före köp. Det finns ingen gratis provperiod."
+  ],
+  [
+   "Vilka enheter och språk stöds?",
+   "iPhone och iPad med iOS 17 eller senare, på 12 språk, däribland svenska."
+  ]
+ ]
+}
