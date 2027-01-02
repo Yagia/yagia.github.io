@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do two bottles contain the same nutrient? | SuppTempo</title>
+<meta name="description" content="Two example labels side by side, with the amount each bottle adds to your day.">
+<link rel="canonical" href="https://yagia.github.io/supptempo/label-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SuppTempo">
+<meta property="og:title" content="Do two bottles contain the same nutrient?">
+<meta property="og:description" content="Two example labels side by side, with the amount each bottle adds to your day.">
+<meta property="og:url" content="https://yagia.github.io/supptempo/label-check/">
+<meta property="og:image" content="https://yagia.github.io/supptempo/img/en/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Do two bottles contain the same nutrient?", "description": "Two example labels side by side, with the amount each bottle adds to your day.", "dateModified": "2027-01-02", "inLanguage": "en", "author": {"@type": "Person", "name": "Yağız Akdeniz", "url": "https://yagia.github.io/"}, "publisher": {"@type": "Person", "name": "Yağız Akdeniz", "url": "https://yagia.github.io/"}, "mainEntityOfPage": "https://yagia.github.io/supptempo/label-check/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SuppTempo", "item": "https://yagia.github.io/supptempo/"}, {"@type": "ListItem", "position": 2, "name": "Do two bottles contain the same nutrient?", "item": "https://yagia.github.io/supptempo/label-check/"}]}]}</script>
+</head>
+<body>
+<header><div class="wrap wide"><a class="brand" href=".././"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#231d57"/><rect x="4.8" y="12.1" width="6.8" height="15.8" rx="3.4" fill="#fff"/><path d="M4.8 20v-4.5a3.4 3.4 0 0 1 6.8 0v4.5z" fill="#ffc426"/><rect x="12.7" y="6.0" width="6.8" height="28" rx="3.4" fill="#fff"/><path d="M12.7 20v-10.6a3.4 3.4 0 0 1 6.8 0v10.6z" fill="#ff4d5e"/><rect x="20.6" y="9.5" width="6.8" height="21" rx="3.4" fill="#fff"/><path d="M20.6 20v-7.1a3.4 3.4 0 0 1 6.8 0v7.1z" fill="#2ed6b2"/><rect x="28.5" y="13.55" width="6.8" height="12.9" rx="3.4" fill="#fff"/><path d="M28.5 20v-3.0500000000000003a3.4 3.4 0 0 1 6.8 0v3.0500000000000003z" fill="#2f92ff"/></svg>SuppTempo</a><nav><a href="../supplements/">Supplements</a><a href="../keep-apart/">Keep apart</a><a href="../when-to-take/">When to take</a><a href="../guides/">Guides</a><a href="../pricing/">Pricing</a><a href="../support/">Help</a></nav></div></header>
+<main class="wrap">
+<h1>Do two bottles contain the same nutrient?</h1>
+<div class="answer"><p>Often, yes. Look for the same name in both Supplement Facts panels, then multiply each amount by how many servings you take. The two results add up.</p></div>
+<h2>An example with zinc</h2>
+<p>These two labels are made up for this page. Change the servings to see each bottle’s share.</p>
+<div class="card"><div class="bottles"><svg viewBox="0 0 74 88" role="img" aria-label="Multi bottle"><rect x="17" y="2" width="40" height="15" rx="5" fill="#d9d9de"/><rect x="7" y="14" width="60" height="72" rx="15" fill="#ff9f0a"/><rect x="7" y="36" width="60" height="28" fill="#fff"/><text x="37" y="55" text-anchor="middle" font-family="ui-rounded,-apple-system,sans-serif" font-weight="800" font-size="16" fill="#111">Multi</text></svg><svg viewBox="0 0 74 88" role="img" aria-label="Zn bottle"><rect x="17" y="2" width="40" height="15" rx="5" fill="#d9d9de"/><rect x="7" y="14" width="60" height="72" rx="15" fill="#8e8e93"/><rect x="7" y="36" width="60" height="28" fill="#fff"/><text x="37" y="57" text-anchor="middle" font-family="ui-rounded,-apple-system,sans-serif" font-weight="800" font-size="22" fill="#111">Zn</text></svg></div>
+<div class="stepper"><span>Multivitamin, 11 mg zinc per serving</span><button type="button" data-for="a" data-by="-1" aria-label="One less multivitamin serving">−</button><output id="a">1</output><button type="button" data-for="a" data-by="1" aria-label="One more multivitamin serving">+</button></div>
+<div class="stepper"><span>Zinc tablets, 25 mg zinc per serving</span><button type="button" data-for="b" data-by="-1" aria-label="One less zinc serving">−</button><output id="b">1</output><button type="button" data-for="b" data-by="1" aria-label="One more zinc serving">+</button></div>
+<div class="scroll"><table><tr><th>Bottle</th><th class="n">In a day</th></tr><tr><td>Multivitamin</td><td class="n" id="ra">11 mg</td></tr><tr><td>Zinc tablets</td><td class="n" id="rb">25 mg</td></tr><tr><td><b>Together</b></td><td class="n"><b id="rt" aria-live="polite">36 mg</b></td></tr></table></div></div>
+<script>
+const each = { a: 11, b: 25 }, count = { a: 1, b: 1 };
+document.querySelectorAll("[data-for]").forEach(button => button.addEventListener("click", () => {
+  const id = button.dataset.for;
+  count[id] = Math.min(9, Math.max(0, count[id] + Number(button.dataset.by)));
+  document.getElementById(id).textContent = count[id];
+  for (const key of ["a", "b"]) document.getElementById("r" + key).textContent = count[key] * each[key] + " mg";
+  document.getElementById("rt").textContent = count.a * each.a + count.b * each.b + " mg";
+}));
+</script>
+<h2>Names that hide the same thing</h2>
+<div class="card scroll"><table><tr><th>On the label</th><th>Counts as</th></tr><tr><td>Zinc picolinate, zinc gluconate</td><td>Zinc</td></tr><tr><td>Ascorbic acid, sodium ascorbate</td><td>Vitamin C</td></tr><tr><td>Cholecalciferol</td><td>Vitamin D</td></tr><tr><td>Cyanocobalamin, methylcobalamin</td><td>Vitamin B12</td></tr></table></div>
+<h2>In SuppTempo</h2><p>Add your bottles once. The app matches the names, multiplies the servings and shows which bottle adds what. If an amount isn’t on the label, it says so and leaves it out of the total.</p>
+<div class="actions"><span class="button soon">Coming soon to the App Store</span></div>
+<h2>Sources</h2><div class='card'><ul><li><a href="https://www.fda.gov/food/dietary-supplements-guidance-documents-regulatory-information/dietary-supplement-labeling-guide-chapter-iv-nutrition-labeling">FDA, Dietary Supplement Labeling Guide, Chapter IV</a></li></ul></div>
+</main>
+<footer><div class="wrap wide"><a href="../label-check/">Label check</a><a href="../methodology/">How it works</a><a href="../sources/">Sources</a><a href="../editorial-policy/">Editorial policy</a><a href="../privacy/">Privacy</a><a href="../consumer-health/">Consumer Health Data Privacy Policy</a><a href="../terms/">Terms</a><a href="../delete-data/">Delete your data</a><a href="../contact/">Contact</a><div class="tongues"><h2>Other languages</h2><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a><a href="../sv/" hreflang="sv" lang="sv">Svenska</a><a href="../no/" hreflang="nb" lang="nb">Norsk</a><a href="../da/" hreflang="da" lang="da">Dansk</a><a href="../fi/" hreflang="fi" lang="fi">Suomi</a><a href="../pt/" hreflang="pt-PT" lang="pt-PT">Português</a><a href="../pl/" hreflang="pl" lang="pl">Polski</a><a href="../cs/" hreflang="cs" lang="cs">Čeština</a><a href="../el/" hreflang="el" lang="el">Ελληνικά</a><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../he/" hreflang="he" lang="he">עברית</a></div><p>Last changed: January 2, 2027. Published by Yağız Akdeniz.</p></div></footer>
+</body>
+</html>

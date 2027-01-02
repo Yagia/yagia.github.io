@@ -59,7 +59,7 @@ APPS = [
  dict(slug='haberkopter', root='tr', id=1462407259, name='Haberkopter', cat='NewsApplication', ios='9.0', text=C2.HABER, shots=0, short='Turkish news by category: breaking news, sports, economy, culture and health. In Turkish.'),
 ]
 # Pages that already exist on the site and belong in the sitemap.
-EXISTING = ['/', '/klarbeleg/', '/klarbeleg/support/', '/molo/support/']
+EXISTING = ['/', '/klarbeleg/', '/klarbeleg/support/', '/molo/support/', '/supptempo/']
 
 def path(a, l): return f"/apps/{a['slug']}/" + ('' if l == a.get('root', 'en') else l + '/')
 def store(a): return f"https://apps.apple.com/app/id{a['id']}"
@@ -237,7 +237,7 @@ for u, alts in sitemap:
     x += f'<url><loc>{BASE}{u}</loc>' + (f'<lastmod>{DATES.get(u) or OLD.get(u)}</lastmod>' if u in DATES or u in OLD else '') + ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alts) + '</url>\n'
 write('/sitemap.xml', x + '</urlset>\n')
 bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot']
-write('/robots.txt', 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + f'Allow: /\n\nSitemap: {BASE}/sitemap.xml\n')
+write('/robots.txt', 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + f'Allow: /\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/supptempo/sitemap.xml\n')
 t = f'# Apps by Yağız Akdeniz\n\n> {len(every)} apps for iPhone, iPad and the web by one independent developer. Each page below says what the app does, what it does not do and what is free.\n\n- All apps: {BASE}/apps/\n- App Store: {person["sameAs"][0]}\n\n## Apps with a site of their own\n\n'
 t += ''.join(f'- [{x[0]}]({full(x[1])}): {x[3]}\n' for _, xs in home.GROUPS for x in xs if isinstance(x, tuple))
 t += '\n## Apps on this site\n\n'

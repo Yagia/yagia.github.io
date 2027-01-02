@@ -16,4 +16,5 @@ GROUPS = [
 ('Sport', [
  ('Good Arrows', 'https://goodarrows.web.app/', 'good-arrows', 'A darts scorer without ads that shows the checkout for every score.'),
  ('Volleo', 'https://volleo.web.app/', 'volleo', 'Keeps the score of padel, pickleball and tennis from the Apple Watch.')]),
+('Health', [('SuppTempo', '/supptempo/', 'supptempo', 'Shows when to take each supplement and what to keep hours apart, with the source of every rule. Coming soon to the App Store.')]),
 ('For your phone', ['wallpapers-4k', 'anime-wallpaper', 'vibrator', 'vibration-massager'])]

@@ -1,0 +1,35 @@
+# SuppTempo
+
+> SuppTempo is an iPhone, iPad and Apple Watch app. It reads supplement labels from a photo, gives each supplement a time and shows what to keep apart, with the source of every rule.
+
+## Pages
+- [SuppTempo: Supplement Tracker – Vitamin Scanner & Reminder](https://yagia.github.io/supptempo/): Photograph the bottles you already take. SuppTempo reads what's inside and gives each one a time, an amount and a way to take it, like "2 softgels, with breakfast."
+- [Which supplements should you not take together?](https://yagia.github.io/supptempo/keep-apart/): Supplements to take at different times, such as iron and calcium or iron and coffee. With the source of each pair, and the hours between them where it names any.
+- [When should you take your supplements?](https://yagia.github.io/supptempo/when-to-take/): Which supplements to take with a meal, on an empty stomach or before bed, with the reason and the source for each one.
+- [Supplements A to Z: when to take them and what to keep apart](https://yagia.github.io/supptempo/supplements/): Pick a supplement to see how to take it, what to keep apart, how much adults need a day and which source says so.
+- [SuppTempo help](https://yagia.github.io/supptempo/support/): Answers about adding bottles, missing amounts, reminders, the subscription, moving to a new iPhone and deleting your data.
+- [SuppTempo privacy policy](https://yagia.github.io/supptempo/privacy/): What stays on your iPhone, what leaves it, who receives it, how long it is kept and how to delete it.
+- [Pricing](https://yagia.github.io/supptempo/pricing.md)
+- [All rules with sources](https://yagia.github.io/supptempo/sources/)
+
+## Languages
+- [English](https://yagia.github.io/supptempo/)
+- [Deutsch](https://yagia.github.io/supptempo/de/)
+- [日本語](https://yagia.github.io/supptempo/ja/)
+- [한국어](https://yagia.github.io/supptempo/ko/)
+- [Français](https://yagia.github.io/supptempo/fr/)
+- [Español](https://yagia.github.io/supptempo/es/)
+- [Italiano](https://yagia.github.io/supptempo/it/)
+- [Nederlands](https://yagia.github.io/supptempo/nl/)
+- [Svenska](https://yagia.github.io/supptempo/sv/)
+- [Norsk](https://yagia.github.io/supptempo/no/)
+- [Dansk](https://yagia.github.io/supptempo/da/)
+- [Suomi](https://yagia.github.io/supptempo/fi/)
+- [Português](https://yagia.github.io/supptempo/pt/)
+- [Polski](https://yagia.github.io/supptempo/pl/)
+- [Čeština](https://yagia.github.io/supptempo/cs/)
+- [Ελληνικά](https://yagia.github.io/supptempo/el/)
+- [繁體中文](https://yagia.github.io/supptempo/zh-hant/)
+- [简体中文](https://yagia.github.io/supptempo/zh-hans/)
+- [العربية](https://yagia.github.io/supptempo/ar/)
+- [עברית](https://yagia.github.io/supptempo/he/)
