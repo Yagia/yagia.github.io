@@ -302,7 +302,7 @@ t += '\n## Apps on this site\n\n' + ''.join(f'- [{a["name"]}]({at(path(a, a.get(
 write('/llms.txt', t + '\n## Facts\n\n' + ''.join(map(facts, here)))
 
 # The files around the pages of each site
-KEYS = ['021fd0130a8f6f867a8629e753689022.txt', 'google91d89b7f1b4dcb17.html']   # IndexNow key, Search Console ownership
+KEYS = ['021fd0130a8f6f867a8629e753689022.txt', 'google91d89b7f1b4dcb17.html', 'BingSiteAuth.xml']   # IndexNow key, ownership files for Search Console and Bing
 for site, v in S.SITES.items():
     d = f'_sites/{site}/'; own = [by[x] for x in v['apps']]
     put(d + 'sitemap.xml', sitemap_of(site)); put(d + 'robots.txt', robots + f'Sitemap: {S.host(site)}/sitemap.xml\n'); put(d + 'style.css', S.css(site)); put(d + '404.html', S.not_found(site))
