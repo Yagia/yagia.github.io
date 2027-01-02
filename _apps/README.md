@@ -28,6 +28,20 @@ Pakistan and India can begin a day after Saudi Arabia, so their tables have 31 d
 
 After a new export run `python3 _apps/sun.py`. For Pakistan, India, the United States and Canada it checks every row against the sun and moves Fajr down and Maghrib up where the app is late or early (up to 1.3 minutes in western Canada).
 
+### Pages in the language of the country
+
+The texts of 23 more pages are in `ramadan_world.py` and their rows in `store/ramadan2027_world.json`, read or exported on 2 January 2027. `ramadan.py` builds them and offers `ALTS` (hreflang pairs: Germany de/tr, Belgium fr/nl, Morocco ar/fr, Algeria ar/fr) and `OWN` (pages per language). `python3 _apps/ramadan_check.py` checks every table against the sunset that `sun.py` calculates: iftar is never earlier.
+
+- Germany, France, Netherlands, Belgium, Austria, United Kingdom, Sweden, Denmark, Norway, Switzerland, Italy, Spain: the times Diyanet publishes (`id` is the place number on namazvakitleri.diyanet.gov.tr). Never change or compute them.
+- Albania: the 2027 calendar of KMSH for Tirana, with the minutes it prints for other towns. Diyanet's Tirana is the same on all 30 days; its other towns differ from the printed minutes by up to 3.
+- Bosnia and Herzegovina, Kosovo: the app's printed tables, equal to vaktija.ba (8 towns, 8 February to 10 March) and takvimibik.com (7 days).
+- Azerbaijan: the Caucasus Muslims Board's tables, equal to its 2027 sheets of Baku for the whole month. The table shows both the printed sunset and the Məğrib azanı, because the Board announced the first for iftar in 2026 and the second in 2025.
+- Russia: Kazan, Naberezhnye Chelny, Nizhnekamsk and Almetyevsk are the 2027 rows of DUM RT. Moscow is the app's calculation, equal to DUM RF on 2 January 2027. Compare it with DUM RF's February sheet when it is out.
+- Indonesia: Kemenag's rows for each city, through api.myquran.com. The column holds imsak; subuh is always 10 minutes later.
+- Morocco: the ministry publishes month by month and February was not out. The rows are its method, fitted to its tables of October and November 2026 (at most one minute off). Run `python3 _apps/habous.py` at the start of February and of March: it puts the official rows in. Then change the texts of `MA` and `MA-fr`.
+- Algeria in French uses the rows of `store/ramadan2027.json`; Algiers equals the ministry's 1448 calendar on all 30 days.
+- Uzbekistan is left out: the app's sunrise was 5 minutes from muslim.uz on 2 January 2027 and no 2027 calendar was out.
+
 ## İmsakiye 2027, Türkiye
 
 `imsakiye.py` builds `imsakiye.web.app/imsakiye-2027/` and one page for each of the 30 metropolitan provinces from `store/imsakiye2027.json`: the times Diyanet publishes on namazvakitleri.diyanet.gov.tr, read on 2 January 2027. Never change or compute them. Replace the file for the next Ramadan.
