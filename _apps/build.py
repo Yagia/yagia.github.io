@@ -271,7 +271,8 @@ for slug, t in guides.GUIDES:
 for u, l, title, desc, body, faq in [ramadan.index(e), *ramadan.country_pages(e)]:
     graph = [{'@type': 'WebPage', 'name': title, 'description': desc, 'url': BASE + u, 'inLanguage': l, 'dateModified': TODAY, 'author': author, 'about': {'@type': 'MobileApplication', '@id': BASE + '/apps/ramadan-prayer-times/#app', 'name': 'Ramadan 2027: Prayer Times'}}, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Ramadan 2027', 'item': BASE + '/ramadan-2027/'}, {'@type': 'ListItem', 'position': 2, 'name': title, 'item': BASE + u}]}]
     graph.append({'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': t}} for q, t in faq]})
-    write(u, head(title, desc, u, l, [], '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', '@graph': graph}, 1508874827) + body + '</main>\n</body>\n</html>\n'); sitemap.append((u, []))
+    alts = ramadan.ALTS.get(u, [])
+    write(u, head(title, desc, u, l, alts, '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', '@graph': graph}, 1508874827) + body + '</main>\n</body>\n</html>\n'); sitemap.append((u, alts))
 
 for u, title, desc, body, faq, src in imsakiye.pages(e):
     graph = [{'@type': 'WebPage', 'name': title, 'description': desc, 'url': BASE + u, 'inLanguage': 'tr', 'dateModified': TODAY, 'author': author, 'isBasedOn': src, 'about': {'@type': 'MobileApplication', '@id': BASE + '/apps/ramadan-prayer-times/#app', 'name': 'İmsakiye 2027 Namaz Ezan Vakti'}},
