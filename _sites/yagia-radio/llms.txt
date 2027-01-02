@@ -1,0 +1,29 @@
+# Yagia Radio
+
+> Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer.
+
+## App
+
+- [Yagia Radio: live FM and AM stations with a song finder (English)](https://yagia-radio.web.app/)
+- [Yagia Radio: canlı FM ve AM radyo, şarkı bulucu (Türkçe)](https://yagia-radio.web.app/tr/)
+- [Yagia Radio: محطات راديو مباشرة مع التعرف على الأغاني (العربية)](https://yagia-radio.web.app/ar/)
+- [Yagia Radio: emisoras en vivo con buscador de canciones (Español)](https://yagia-radio.web.app/es/)
+- [Yagia Radio：曲名検索ができるライブラジオ (日本語)](https://yagia-radio.web.app/ja/)
+- [Yagia Radio：可识别歌曲的直播电台 (简体中文)](https://yagia-radio.web.app/zh-Hans/)
+- App Store, Yagia Radio - FM & AM Stations: https://apps.apple.com/app/id1542085235
+
+## Questions
+
+- [Can you listen to FM radio on an iPhone?](https://yagia-radio.web.app/fm-radio-on-iphone/): Yes, but over the internet. An iPhone has no FM tuner that apps can use, so a radio app plays the live internet stream of the station. Headphones are not needed as an antenna. At 128 kbit/s one hour uses about 58 MB.
+- [iPhone’da FM radyo dinlenir mi?](https://yagia-radio.web.app/tr/iphone-fm-radyo-dinleme/): Evet, ama internet üzerinden. iPhone’da uygulamaların kullanabileceği bir FM alıcısı yoktur; radyo uygulaması istasyonun canlı internet yayınını çalar. Anten olarak kulaklık gerekmez. 128 kbit/s yayın saatte yaklaşık 58 MB harcar.
+
+## Facts
+
+### Yagia Radio - FM & AM Stations
+
+- How do I find out which song is playing on the radio? Open the station in Yagia Radio and tap the song identification button. The app listens to the stream and shows the title and artist when it finds a match.
+- Does Yagia Radio work with CarPlay? Yes. You can browse and play stations from the CarPlay screen.
+- Do I need internet? Yes. Stations are streamed over the internet, by Wi-Fi or mobile data. The app does not use an FM antenna.
+- Can the radio turn off by itself at night? Yes. Set the sleep timer and the stream stops at the time you choose.
+- Is Yagia Radio free? It is free to download, and listening with the app open is free with ads. Yagia Radio Pro is an auto-renewing subscription that removes the ads and keeps the radio playing in the background. The App Store shows the current price for your country.
+

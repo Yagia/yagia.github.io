@@ -19,53 +19,25 @@
 - [Good Arrows](https://goodarrows.web.app/): A darts scorer without ads that shows the checkout for every score.
 - [Volleo](https://volleo.web.app/): Keeps the score of padel, pickleball and tennis from the Apple Watch.
 - [SuppTempo](https://yagia.github.io/supptempo/): Shows when to take each supplement and what to keep hours apart, with the source of every rule. Coming soon to the App Store.
+- [SineFilm: Movie & TV Tracker](https://sinefilm.web.app/): Where to watch any movie or series: streaming, rental and purchase options for more than 100 countries, plus a watchlist, a watched diary with ratings, trailers and critic scores. Free with ads, no account, in 12 languages.
+- [Ramadan 2027: Prayer Times](https://imsakiye.web.app/en/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account.
+- [Qibla Compass - Direction Find](https://qiblacompass.web.app/): Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account.
+- [Patmos: Holy Bible Audio & KJV](https://patmos-bible.web.app/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans.
+- [Yagia Radio - FM & AM Stations](https://yagia-radio.web.app/): Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer.
+- [IPTV Player: Smart M3U, Xtream](https://yagia-iptv.web.app/): Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included.
+- [Qibla Compass: Mecca Finder](https://qiblacompass.web.app/mecca-finder/): Qibla finder with one arrow that turns green, with a vibration, when you face the Kaaba.
 
 ## Apps on this site
 
 - [Kranq: AI Car Mechanic & OBD2](https://yagia.github.io/apps/kranq/): Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages. App Store: https://apps.apple.com/app/id6850888691
-- [SineFilm: Movie & TV Tracker](https://yagia.github.io/apps/sinefilm/): Where to watch any movie or series: streaming, rental and purchase options for more than 100 countries, plus a watchlist, a watched diary with ratings, trailers and critic scores. Free with ads, no account, in 12 languages. App Store: https://apps.apple.com/app/id1332276607
-- [Ramadan 2027: Prayer Times](https://yagia.github.io/apps/ramadan-prayer-times/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account. App Store: https://apps.apple.com/app/id1508874827
-- [Qibla Compass - Direction Find](https://yagia.github.io/apps/qibla-compass/): Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account. App Store: https://apps.apple.com/app/id6446994772
-- [Patmos: Holy Bible Audio & KJV](https://yagia.github.io/apps/patmos-bible/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans. App Store: https://apps.apple.com/app/id6755334476
 - [The Holy Quran: Listen English](https://yagia.github.io/apps/holy-quran-english/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad. App Store: https://apps.apple.com/app/id6472057204
-- [Yagia Radio - FM & AM Stations](https://yagia.github.io/apps/yagia-radio/): Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer. App Store: https://apps.apple.com/app/id1542085235
-- [IPTV Player: Smart M3U, Xtream](https://yagia.github.io/apps/iptv-player/): Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included. App Store: https://apps.apple.com/app/id6761670598
 - [Art Wallpapers HD: Lock Screen](https://yagia.github.io/apps/wallpapers-4k/): 12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day. App Store: https://apps.apple.com/app/id1544306914
 - [Japanese Wallpapers: Ukiyo-e](https://yagia.github.io/apps/anime-wallpaper/): Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day. App Store: https://apps.apple.com/app/id6758163402
 - [Vibrator: Vibrating Massager](https://yagia.github.io/apps/vibrator/): Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself. App Store: https://apps.apple.com/app/id1544076802
-- [Qibla Compass: Mecca Finder](https://yagia.github.io/apps/mecca-finder/): Qibla finder with one arrow that turns green, with a vibration, when you face the Kaaba. App Store: https://apps.apple.com/app/id6471604928
 - [Quran: Read, Listen & Tafsir](https://yagia.github.io/apps/quran-tafsir/): The Quran by surah, juz, hizb or manzil, with translations in 48 languages, recitation and tafsir. App Store: https://apps.apple.com/app/id6758482829
 - [Kur'an-ı Kerim Türkçe Meali](https://yagia.github.io/apps/kuran-meali/): The Turkish meaning of all 114 surahs, read aloud. In Turkish. App Store: https://apps.apple.com/app/id6472047686
 - [Strong Vibration Body Massager](https://yagia.github.io/apps/vibration-massager/): 16 vibration patterns for the iPhone, a speed slider and your own recorded rhythm. App Store: https://apps.apple.com/app/id6471592984
 - [Haberkopter](https://yagia.github.io/apps/haberkopter/): Turkish news by category: breaking news, sports, economy, culture and health. In Turkish. App Store: https://apps.apple.com/app/id1462407259
-
-## Question pages
-
-- [Why does my qibla compass point the wrong way?](https://yagia.github.io/guides/qibla-compass-wrong-direction/): Usually because of a magnet near the phone, a compass that needs calibration, or an app that uses magnetic north instead of true north. Take the case off, move away from metal, and check that location access is on.
-- [Kıble pusulası neden yanlış gösteriyor?](https://yagia.github.io/guides/kible-pusulasi-yanlis-gosteriyor/): Çoğunlukla üç nedenden: telefonun yakınında mıknatıs vardır, pusula kalibre değildir ya da uygulama gerçek kuzey yerine manyetik kuzeyi kullanır. Kılıfı çıkarın, metalden uzaklaşın ve konum iznini açın.
-- [Can you listen to FM radio on an iPhone?](https://yagia.github.io/guides/fm-radio-on-iphone/): Yes, but over the internet. An iPhone has no FM tuner that apps can use, so a radio app plays the live internet stream of the station. Headphones are not needed as an antenna. At 128 kbit/s one hour uses about 58 MB.
-- [iPhone’da FM radyo dinlenir mi?](https://yagia.github.io/guides/iphone-fm-radyo-dinleme/): Evet, ama internet üzerinden. iPhone’da uygulamaların kullanabileceği bir FM alıcısı yoktur; radyo uygulaması istasyonun canlı internet yayınını çalar. Anten olarak kulaklık gerekmez. 128 kbit/s yayın saatte yaklaşık 58 MB harcar.
-- [Why is my IPTV playlist not loading?](https://yagia.github.io/guides/iptv-playlist-not-loading/): Most often the link was copied with a space or a missing part, the subscription behind it has ended, or too many devices are using it at once. Paste the link into a browser first: if no file opens there, the problem is probably the link or the account.
-- [IPTV listesi neden açılmıyor?](https://yagia.github.io/guides/iptv-listesi-acilmiyor/): Çoğunlukla bağlantı boşlukla ya da eksik kopyalanmıştır, arkasındaki abonelik bitmiştir ya da aynı anda çok sayıda cihaz bağlıdır. Bağlantıyı önce tarayıcıya yapıştırın: orada dosya açılmıyorsa sorun büyük olasılıkla bağlantıda ya da hesaptadır.
-- [How many chapters a day do you need to read the Bible in a year?](https://yagia.github.io/guides/read-the-bible-in-a-year/): Three to four. The Bible has 66 books and 1,189 chapters, and 1,189 divided by 365 is 3.3. For the New Testament alone, 260 chapters, one chapter on each weekday is enough for a year.
-- [Why did a movie disappear from my streaming service?](https://yagia.github.io/guides/movie-no-longer-on-streaming-service/): Usually because its licence ended. Streaming services rent most movies and series for a fixed time, often country by country. When the contract runs out, the title leaves, and another service in your country may have it next.
-- [Film platformdan neden kalktı?](https://yagia.github.io/guides/film-platformdan-neden-kalkti/): Çoğunlukla lisansı bittiği için. Platformlar film ve dizilerin çoğunu belli bir süre için ve ülke ülke kiralar. Sözleşme dolunca yapım kalkar; ülkenizde bir sonraki adresi başka bir platform olabilir.
-
-## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)
-
-- [إمساكية رمضان 2027 في مصر: القاهرة والإسكندرية ومدن أخرى](https://yagia.github.io/ramadan-2027/egypt/)
-- [إمساكية رمضان 2027 في الجزائر: العاصمة ووهران وقسنطينة](https://yagia.github.io/ramadan-2027/algeria/)
-- [إمساكية رمضان 1448 (2027) في السعودية: مكة والرياض وجدة](https://yagia.github.io/ramadan-2027/saudi-arabia/)
-- [إمساكية رمضان 2027 في العراق: بغداد والموصل والبصرة والنجف](https://yagia.github.io/ramadan-2027/iraq/)
-- [Jadual imsak dan berbuka puasa Ramadan 2027 Malaysia](https://yagia.github.io/ramadan-2027/malaysia/)
-- [Ramadan 2027 timetable for Nigeria: Lagos, Abuja, Kano](https://yagia.github.io/ramadan-2027/nigeria/)
-- [Ramadan 2027 timetable for Ghana: Accra, Kumasi, Tamale](https://yagia.github.io/ramadan-2027/ghana/)
-- [Ramadan 2027 timetable for Kenya: Nairobi, Mombasa, Garissa](https://yagia.github.io/ramadan-2027/kenya/)
-- [Ramadan 2027 sehri and iftar times: Karachi, Lahore, Islamabad](https://yagia.github.io/ramadan-2027/pakistan/)
-- [Ramadan 2027 sehri and iftar times: Delhi, Mumbai, Hyderabad](https://yagia.github.io/ramadan-2027/india/)
-- [Ramadan 2027 timetable USA: New York, Chicago, Houston](https://yagia.github.io/ramadan-2027/united-states/)
-- [Ramadan 2027 timetable Canada: Toronto, Montreal, Vancouver](https://yagia.github.io/ramadan-2027/canada/)
-- [2027 Ramazan imsakiyesi, 30 cities in Türkiye, Diyanet times (Turkish)](https://yagia.github.io/imsakiye-2027/)
 
 ## Facts
 
@@ -79,63 +51,12 @@
 - Is my repair quote too high? Take a photo of the quote or the bill. Kranq compares each item with estimated repair prices for your country. This works in the 15 countries for which Kranq has its own prices, including the USA.
 - What happens to my photos and answers? Your car details, answers, photos and engine sound are sent to OpenAI for the analysis. Kranq does not ask for your name or e-mail. You can delete your account and its data in the app.
 
-### SineFilm: Movie & TV Tracker
-
-- How do I find out where a movie or series is streaming? Search for the title in SineFilm and open its page. "Where to Watch" lists the services that stream, rent or sell it in your country. You can change the country in the settings; more than 100 are supported. The availability data comes from JustWatch.
-- How do I decide what to watch tonight? Browse what is trending, in cinemas now or top rated, or filter Discover by genre, year, rating, runtime and language. That is free. With SineFilm Pro, Smart Picker asks for your mood, your platforms and how much time you have, and suggests titles for tonight.
-- Can I keep track of the movies and series I have watched? Yes. Mark a title as watched, give it your own rating in half-star steps, and keep favorites and a watchlist. This is free and has no limit on the number of titles.
-- Can I watch or download movies in SineFilm? No. SineFilm is a guide and a tracker. It shows trailers and tells you which service has a title, and you watch it there.
-- Do I need an account, and where are my lists stored? You do not need an account. Your lists and ratings are stored on your device. They are not synced to other devices, and they are removed if you delete the app.
-- What does SineFilm cost? The app is free and shows ads. SineFilm Pro removes the ads and adds Smart Picker, platform alerts, viewing stats and the filter for your platforms. In the US it costs $3.99 a month or $34.99 a year (January 2027); the price differs by country. There is no free trial.
-- Which devices and languages does it support? iPhone and iPad with iOS 17 or later, in 12 languages: English, Turkish, German, Spanish, Portuguese, French, Italian, Japanese, Arabic, Malay, Norwegian and Swedish.
-
-### Ramadan 2027: Prayer Times
-
-- When does Ramadan 2027 start? In the calendar of Türkiye's Presidency of Religious Affairs (Diyanet), the first fasting day is Monday, 8 February 2027. Countries that rely on moon sighting may start a day earlier or later.
-- When is Eid al-Fitr 2027? In the Diyanet calendar, the first day of Eid al-Fitr is Tuesday, 9 March 2027. It may differ by a day in other countries.
-- Which prayer time calculation methods are included? 23 methods, including ISNA, the Muslim World League and Umm al-Qura. You choose the method in the app.
-- Does it work without internet? Saved prayer times and the Arabic text of the Quran work offline. Missing days are calculated on the device. Nearby mosques and new downloads need internet.
-- Is the app free? Yes. It is free and shows ads, but no ads appear while you read or listen to the Quran. An optional one-time purchase removes ads for one month. No account is needed.
-
-### Qibla Compass - Direction Find
-
-- How do I find the qibla with my iPhone? Open Qibla Compass and allow access to your location. Hold the phone flat, parallel to the floor, and turn until the arrow points to the Kaaba. The top of the phone then points to the qibla.
-- What is the qibla direction from London and New York? From London the qibla is about 119° from true north, towards the east-southeast. From New York it is about 58°, towards the east-northeast, because the shortest way to Mecca follows a great circle.
-- Why do two qibla apps show slightly different directions? A phone compass measures magnetic north, which differs from true north by a few degrees in most places. Metal, magnets, magnetic cases and electrical devices add more error. Keep the phone away from them, move it in a figure 8 to calibrate it, and check the result against a mosque if you can.
-- Does Qibla Compass need internet? Yes. The app needs an internet connection and access to your location.
-- Is Qibla Compass free? Yes. It is free to download and shows ads.
-- Does the app show prayer times? No. For prayer times, use Ramadan 2027: Prayer Times by the same developer, which also has a qibla compass.
-
-### Patmos: Holy Bible Audio & KJV
-
-- Which Bible translations are in Patmos? The King James Version (KJV), the World English Bible, the Berean Standard Bible and more than 1,500 other translations in hundreds of languages.
-- Can I listen to the Bible offline? Yes. Download a book or the whole Bible, then read and listen without internet.
-- Does the app highlight the verse while it is read aloud? Yes. Each verse is highlighted as the audio Bible reads it.
-- Is there a Verse of the Day widget? Yes. There are Home Screen and Lock Screen widgets for the Verse of the Day, an hourly verse and your reading streak.
-- Is Patmos free? It is free to download and use, with ads. An optional one-time purchase removes ads for one month and unlocks all card templates. It is not a subscription.
-
 ### The Holy Quran: Listen English
 
 - Can I listen to the Quran with English translation? Yes. The app plays the Arabic recitation and then the English translation.
 - Is The Holy Quran app free? Yes. The app is free to download.
 - Does the app work on older iPhones? Yes. It supports iOS 10 and later, so it also runs on older iPhone and iPad models.
 - Do you have an app with prayer times and more Quran translations? Yes. Ramadan 2027: Prayer Times by the same developer has prayer times, the qibla direction and 67 Quran translations in 43 languages.
-
-### Yagia Radio - FM & AM Stations
-
-- How do I find out which song is playing on the radio? Open the station in Yagia Radio and tap the song identification button. The app listens to the stream and shows the title and artist when it finds a match.
-- Does Yagia Radio work with CarPlay? Yes. You can browse and play stations from the CarPlay screen.
-- Do I need internet? Yes. Stations are streamed over the internet, by Wi-Fi or mobile data. The app does not use an FM antenna.
-- Can the radio turn off by itself at night? Yes. Set the sleep timer and the stream stops at the time you choose.
-- Is Yagia Radio free? It is free to download, and listening with the app open is free with ads. Yagia Radio Pro is an auto-renewing subscription that removes the ads and keeps the radio playing in the background. The App Store shows the current price for your country.
-
-### IPTV Player: Smart M3U, Xtream
-
-- Does IPTV Player include TV channels? No. The app is only a player. It does not sell, host or supply channels, movies or playlists. Use a playlist from your own provider that you have permission to watch.
-- Which playlist formats work? M3U links, M3U8 links and Xtream Codes accounts (server address, user name and password).
-- How do I add a playlist? Copy the M3U link from your provider, open the app and paste it. For Xtream Codes, enter the server address, user name and password. The app checks the link for common mistakes such as extra spaces.
-- Does it work on Apple TV? Yes. There are versions for iPhone, iPad and Apple TV. iPhone and iPad need iOS 16 or later.
-- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
 
 ### Art Wallpapers HD: Lock Screen
 
@@ -163,14 +84,6 @@
 - Can I feel rain or thunder as vibration? Yes. Rain, ocean waves, a thunderstorm, a waterfall, a crackling fire, wind, a cat purr and a heartbeat are among the sounds that become vibration. You can turn the sound off and feel only the vibration.
 - Can I make my own vibration pattern? Yes. Touch the pad and move your finger: the higher you go, the stronger the vibration. You can also import an audio file. Playing your pattern as a preview is free, and saving it needs Premium.
 - Does it vibrate when the app is closed? No. The vibration plays while the app is open. The screen lock inside the app keeps a hand or a pocket from stopping it.
-
-### Qibla Compass: Mecca Finder
-
-- How do I find the qibla with this app? Allow location access, hold the phone flat and turn slowly. Stop when the arrow is green and the phone vibrates.
-- The arrow does not turn green. What can I do? Take off a magnetic case, move away from metal and tilt the phone in all directions for a few seconds to calibrate the compass. In countries east of Mecca, such as Pakistan, India and Indonesia, the arrow of version 1.0.4 stays dark and the phone does not vibrate. Turn until the Kaaba symbol is at the top instead, or use our other app, Qibla Compass - Direction Find.
-- How exact is the direction? Version 1.0.4 measures from magnetic north and does not correct the difference to true north. That difference is about 1 degree in London, 6 in Istanbul and 12 in New York. The arrow is green up to 9 degrees to each side. Our other app, Qibla Compass - Direction Find, uses true north.
-- Why does the app ask for my location? The direction to the Kaaba is different in every place. The app needs to know where you stand to calculate it.
-- Is there an app with the qibla in degrees too? Yes, Qibla Compass - Direction Find. Its page also lists the qibla in degrees for about 100 cities.
 
 ### Quran: Read, Listen & Tafsir
 

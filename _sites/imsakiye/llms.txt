@@ -1,0 +1,75 @@
+# İmsakiye
+
+> Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account.
+
+## App
+
+- [Ramadan 2027: Prayer Times (English)](https://imsakiye.web.app/en/)
+- [İmsakiye 2027 Namaz Ezan Vakti (Türkçe)](https://imsakiye.web.app/)
+- [رمضان 2027: مواقيت الصلاة (العربية)](https://imsakiye.web.app/ar/)
+- [Gebetszeiten & Ramadan 2027 (Deutsch)](https://imsakiye.web.app/de/)
+- [Preghiera Islam: Orari, Corano (Italiano)](https://imsakiye.web.app/it/)
+- [Время намаза и азана, Коран (Русский)](https://imsakiye.web.app/ru/)
+- [Ramadan 2027: Jadwal Sholat (Bahasa Indonesia)](https://imsakiye.web.app/id/)
+- [Horarios Rezo: Oración y Corán (Español)](https://imsakiye.web.app/es/)
+- [Ramadan 2027: Horaires Prière (Français)](https://imsakiye.web.app/fr/)
+- [Horário Oração: Alcorão, Qibla (Português)](https://imsakiye.web.app/pt/)
+- [Ramadan 2027: Waktu Solat (Bahasa Melayu)](https://imsakiye.web.app/ms/)
+- App Store, Ramadan 2027: Prayer Times: https://apps.apple.com/app/id1508874827
+
+## Ramadan 2027 timetables (Fajr and iftar for every day, by city)
+
+- [إمساكية رمضان 2027 في مصر: القاهرة والإسكندرية ومدن أخرى](https://imsakiye.web.app/ramadan-2027/egypt/)
+- [إمساكية رمضان 2027 في الجزائر: العاصمة ووهران وقسنطينة](https://imsakiye.web.app/ramadan-2027/algeria/)
+- [إمساكية رمضان 1448 (2027) في السعودية: مكة والرياض وجدة](https://imsakiye.web.app/ramadan-2027/saudi-arabia/)
+- [إمساكية رمضان 2027 في العراق: بغداد والموصل والبصرة والنجف](https://imsakiye.web.app/ramadan-2027/iraq/)
+- [Jadual imsak dan berbuka puasa Ramadan 2027 Malaysia](https://imsakiye.web.app/ramadan-2027/malaysia/)
+- [Ramadan 2027 timetable for Nigeria: Lagos, Abuja, Kano](https://imsakiye.web.app/ramadan-2027/nigeria/)
+- [Ramadan 2027 timetable for Ghana: Accra, Kumasi, Tamale](https://imsakiye.web.app/ramadan-2027/ghana/)
+- [Ramadan 2027 timetable for Kenya: Nairobi, Mombasa, Garissa](https://imsakiye.web.app/ramadan-2027/kenya/)
+- [Ramadan 2027 sehri and iftar times: Karachi, Lahore, Islamabad](https://imsakiye.web.app/ramadan-2027/pakistan/)
+- [Ramadan 2027 sehri and iftar times: Delhi, Mumbai, Hyderabad](https://imsakiye.web.app/ramadan-2027/india/)
+- [Ramadan 2027 timetable USA: New York, Chicago, Houston](https://imsakiye.web.app/ramadan-2027/united-states/)
+- [Ramadan 2027 timetable Canada: Toronto, Montreal, Vancouver](https://imsakiye.web.app/ramadan-2027/canada/)
+- [2027 Ramazan imsakiyesi: il il imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/)
+- [İstanbul imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/istanbul/)
+- [Ankara imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/ankara/)
+- [İzmir imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/izmir/)
+- [Bursa imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/bursa/)
+- [Antalya imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/antalya/)
+- [Konya imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/konya/)
+- [Adana imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/adana/)
+- [Şanlıurfa imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/sanliurfa/)
+- [Gaziantep imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/gaziantep/)
+- [Kocaeli imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/kocaeli/)
+- [Mersin imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/mersin/)
+- [Diyarbakır imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/diyarbakir/)
+- [Hatay imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/hatay/)
+- [Manisa imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/manisa/)
+- [Kayseri imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/kayseri/)
+- [Samsun imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/samsun/)
+- [Balıkesir imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/balikesir/)
+- [Tekirdağ imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/tekirdag/)
+- [Aydın imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/aydin/)
+- [Van imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/van/)
+- [Kahramanmaraş imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/kahramanmaras/)
+- [Sakarya imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/sakarya/)
+- [Muğla imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/mugla/)
+- [Denizli imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/denizli/)
+- [Eskişehir imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/eskisehir/)
+- [Mardin imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/mardin/)
+- [Trabzon imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/trabzon/)
+- [Erzurum imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/erzurum/)
+- [Malatya imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/malatya/)
+- [Ordu imsakiye 2027: 29 günün imsak ve iftar saatleri](https://imsakiye.web.app/imsakiye-2027/ordu/)
+
+## Facts
+
+### Ramadan 2027: Prayer Times
+
+- When does Ramadan 2027 start? In the calendar of Türkiye's Presidency of Religious Affairs (Diyanet), the first fasting day is Monday, 8 February 2027. Countries that rely on moon sighting may start a day earlier or later.
+- When is Eid al-Fitr 2027? In the Diyanet calendar, the first day of Eid al-Fitr is Tuesday, 9 March 2027. It may differ by a day in other countries.
+- Which prayer time calculation methods are included? 23 methods, including ISNA, the Muslim World League and Umm al-Qura. You choose the method in the app.
+- Does it work without internet? Saved prayer times and the Arabic text of the Quran work offline. Missing days are calculated on the device. Nearby mosques and new downloads need internet.
+- Is the app free? Yes. It is free and shows ads, but no ads appear while you read or listen to the Quran. An optional one-time purchase removes ads for one month. No account is needed.
+

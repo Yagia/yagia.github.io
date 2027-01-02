@@ -1,0 +1,38 @@
+# Patmos Bible
+
+> Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans.
+
+## App
+
+- [Patmos: Holy Bible Audio & KJV (English)](https://patmos-bible.web.app/)
+- [Patmos: Библия аудио, стих дня (Русский)](https://patmos-bible.web.app/ru/)
+- [Patmos : Bible, verset du jour (Français)](https://patmos-bible.web.app/fr/)
+- [Patmos: Bibel Audio, Tagesvers (Deutsch)](https://patmos-bible.web.app/de/)
+- [Patmos: الإنجيل والكتاب المقدس (العربية)](https://patmos-bible.web.app/ar/)
+- [Patmos: Bibelen, dagens vers (Norsk)](https://patmos-bible.web.app/nb/)
+- [Patmos: Αγία Γραφή, Ευαγγέλιο (Ελληνικά)](https://patmos-bible.web.app/el/)
+- [Patmos: Kutsal Kitap ve İncil (Türkçe)](https://patmos-bible.web.app/tr/)
+- [Patmos: Bíblia Sagrada Áudio (Português)](https://patmos-bible.web.app/pt/)
+- [Patmos: Biblia, Pismo Święte (Polski)](https://patmos-bible.web.app/pl/)
+- [Patmos: Біблія аудіо, вірш дня (Українська)](https://patmos-bible.web.app/uk/)
+- [Patmos: Biblija, stih dana (Hrvatski)](https://patmos-bible.web.app/hr/)
+- [Patmos: Sacra Bibbia e Vangelo (Italiano)](https://patmos-bible.web.app/it/)
+- [Patmos: Santa Biblia en Audio (Español)](https://patmos-bible.web.app/es/)
+- [Patmos: Bijbel Statenvertaling (Nederlands)](https://patmos-bible.web.app/nl/)
+- [Patmos: Bibeln, dagens vers (Svenska)](https://patmos-bible.web.app/sv/)
+- App Store, Patmos: Holy Bible Audio & KJV: https://apps.apple.com/app/id6755334476
+
+## Questions
+
+- [How many chapters a day do you need to read the Bible in a year?](https://patmos-bible.web.app/read-the-bible-in-a-year/): Three to four. The Bible has 66 books and 1,189 chapters, and 1,189 divided by 365 is 3.3. For the New Testament alone, 260 chapters, one chapter on each weekday is enough for a year.
+
+## Facts
+
+### Patmos: Holy Bible Audio & KJV
+
+- Which Bible translations are in Patmos? The King James Version (KJV), the World English Bible, the Berean Standard Bible and more than 1,500 other translations in hundreds of languages.
+- Can I listen to the Bible offline? Yes. Download a book or the whole Bible, then read and listen without internet.
+- Does the app highlight the verse while it is read aloud? Yes. Each verse is highlighted as the audio Bible reads it.
+- Is there a Verse of the Day widget? Yes. There are Home Screen and Lock Screen widgets for the Verse of the Day, an hourly verse and your reading streak.
+- Is Patmos free? It is free to download and use, with ads. An optional one-time purchase removes ads for one month and unlocks all card templates. It is not a subscription.
+

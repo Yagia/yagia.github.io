@@ -1,0 +1,29 @@
+# Yagia IPTV Player
+
+> Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included.
+
+## App
+
+- [IPTV Player for M3U and Xtream Codes (English)](https://yagia-iptv.web.app/)
+- [M3U ve Xtream Codes için IPTV Player (Türkçe)](https://yagia-iptv.web.app/tr/)
+- [مشغل IPTV لقوائم M3U وXtream Codes (العربية)](https://yagia-iptv.web.app/ar/)
+- [Reproductor IPTV para listas M3U y Xtream Codes (Español)](https://yagia-iptv.web.app/es/)
+- [Player IPTV para listas M3U e Xtream Codes (Português)](https://yagia-iptv.web.app/pt/)
+- [M3UとXtream Codes対応のIPTVプレーヤー (日本語)](https://yagia-iptv.web.app/ja/)
+- App Store, IPTV Player: Smart M3U, Xtream: https://apps.apple.com/app/id6761670598
+
+## Questions
+
+- [Why is my IPTV playlist not loading?](https://yagia-iptv.web.app/iptv-playlist-not-loading/): Most often the link was copied with a space or a missing part, the subscription behind it has ended, or too many devices are using it at once. Paste the link into a browser first: if no file opens there, the problem is probably the link or the account.
+- [IPTV listesi neden açılmıyor?](https://yagia-iptv.web.app/tr/iptv-listesi-acilmiyor/): Çoğunlukla bağlantı boşlukla ya da eksik kopyalanmıştır, arkasındaki abonelik bitmiştir ya da aynı anda çok sayıda cihaz bağlıdır. Bağlantıyı önce tarayıcıya yapıştırın: orada dosya açılmıyorsa sorun büyük olasılıkla bağlantıda ya da hesaptadır.
+
+## Facts
+
+### IPTV Player: Smart M3U, Xtream
+
+- Does IPTV Player include TV channels? No. The app is only a player. It does not sell, host or supply channels, movies or playlists. Use a playlist from your own provider that you have permission to watch.
+- Which playlist formats work? M3U links, M3U8 links and Xtream Codes accounts (server address, user name and password).
+- How do I add a playlist? Copy the M3U link from your provider, open the app and paste it. For Xtream Codes, enter the server address, user name and password. The app checks the link for common mistakes such as extra spaces.
+- Does it work on Apple TV? Yes. There are versions for iPhone, iPad and Apple TV. iPhone and iPad need iOS 16 or later.
+- Is the app free? It is free to download. An optional Premium subscription is sold inside the app. The App Store shows the current price for your country.
+

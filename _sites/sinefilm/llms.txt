@@ -1,0 +1,38 @@
+# SineFilm
+
+> Where to watch any movie or series: streaming, rental and purchase options for more than 100 countries, plus a watchlist, a watched diary with ratings, trailers and critic scores. Free with ads, no account, in 12 languages.
+
+## App
+
+- [SineFilm: Movie & TV Tracker (English)](https://sinefilm.web.app/)
+- [SineFilm: Film ve Dizi Takip (Türkçe)](https://sinefilm.web.app/tr/)
+- [SineFilm: Filme & Serien (Deutsch)](https://sinefilm.web.app/de/)
+- [SineFilm: Películas y Series (Español)](https://sinefilm.web.app/es/)
+- [SineFilm: Filmes e Séries (Português)](https://sinefilm.web.app/pt/)
+- [SineFilm: Films et Séries TV (Français)](https://sinefilm.web.app/fr/)
+- [SineFilm: Film e Serie TV (Italiano)](https://sinefilm.web.app/it/)
+- [SineFilm: 映画・ドラマ記録 (日本語)](https://sinefilm.web.app/ja/)
+- [SineFilm: Фильмы и Сериалы (Русский)](https://sinefilm.web.app/ru/)
+- [SineFilm: أفلام ومسلسلات (العربية)](https://sinefilm.web.app/ar/)
+- [SineFilm: Filem & Rancangan TV (Bahasa Melayu)](https://sinefilm.web.app/ms/)
+- [SineFilm: Filmer og Serier (Norsk)](https://sinefilm.web.app/nb/)
+- [SineFilm: Filmer och Serier (Svenska)](https://sinefilm.web.app/sv/)
+- App Store, SineFilm: Movie & TV Tracker: https://apps.apple.com/app/id1332276607
+
+## Questions
+
+- [Why did a movie disappear from my streaming service?](https://sinefilm.web.app/movie-no-longer-on-streaming-service/): Usually because its licence ended. Streaming services rent most movies and series for a fixed time, often country by country. When the contract runs out, the title leaves, and another service in your country may have it next.
+- [Film platformdan neden kalktı?](https://sinefilm.web.app/tr/film-platformdan-neden-kalkti/): Çoğunlukla lisansı bittiği için. Platformlar film ve dizilerin çoğunu belli bir süre için ve ülke ülke kiralar. Sözleşme dolunca yapım kalkar; ülkenizde bir sonraki adresi başka bir platform olabilir.
+
+## Facts
+
+### SineFilm: Movie & TV Tracker
+
+- How do I find out where a movie or series is streaming? Search for the title in SineFilm and open its page. "Where to Watch" lists the services that stream, rent or sell it in your country. You can change the country in the settings; more than 100 are supported. The availability data comes from JustWatch.
+- How do I decide what to watch tonight? Browse what is trending, in cinemas now or top rated, or filter Discover by genre, year, rating, runtime and language. That is free. With SineFilm Pro, Smart Picker asks for your mood, your platforms and how much time you have, and suggests titles for tonight.
+- Can I keep track of the movies and series I have watched? Yes. Mark a title as watched, give it your own rating in half-star steps, and keep favorites and a watchlist. This is free and has no limit on the number of titles.
+- Can I watch or download movies in SineFilm? No. SineFilm is a guide and a tracker. It shows trailers and tells you which service has a title, and you watch it there.
+- Do I need an account, and where are my lists stored? You do not need an account. Your lists and ratings are stored on your device. They are not synced to other devices, and they are removed if you delete the app.
+- What does SineFilm cost? The app is free and shows ads. SineFilm Pro removes the ads and adds Smart Picker, platform alerts, viewing stats and the filter for your platforms. In the US it costs $3.99 a month or $34.99 a year (January 2027); the price differs by country. There is no free trial.
+- Which devices and languages does it support? iPhone and iPad with iOS 17 or later, in 12 languages: English, Turkish, German, Spanish, Portuguese, French, Italian, Japanese, Arabic, Malay, Norwegian and Swedish.
+

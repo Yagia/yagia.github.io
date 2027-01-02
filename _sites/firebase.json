@@ -1,0 +1,190 @@
+{
+ "hosting": [
+  {
+   "site": "imsakiye",
+   "public": "imsakiye",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/tr",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/tr/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "qiblacompass",
+   "public": "qiblacompass",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "yagia-radio",
+   "public": "yagia-radio",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "yagia-iptv",
+   "public": "yagia-iptv",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "patmos-bible",
+   "public": "patmos-bible",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "sinefilm",
+   "public": "sinefilm",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

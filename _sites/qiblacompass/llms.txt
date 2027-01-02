@@ -1,0 +1,46 @@
+# Qibla Compass
+
+> Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account.
+> Qibla finder with one arrow that turns green, with a vibration, when you face the Kaaba.
+
+## App
+
+- [Qibla Compass - Direction Find (English)](https://qiblacompass.web.app/)
+- [Kıble Pusulası Yön Bulucu (Türkçe)](https://qiblacompass.web.app/tr/)
+- [بوصلة القبلة (العربية)](https://qiblacompass.web.app/ar/)
+- [Boussole Qibla (Français)](https://qiblacompass.web.app/fr/)
+- [Brújula Qibla (Español)](https://qiblacompass.web.app/es/)
+- [Kompas Kiblat (Bahasa Melayu)](https://qiblacompass.web.app/ms/)
+- [Qibla Compass（キブラコンパス） (日本語)](https://qiblacompass.web.app/ja/)
+- [Qibla-kompas (Dansk)](https://qiblacompass.web.app/da/)
+- [Компас кібли (Українська)](https://qiblacompass.web.app/uk/)
+- [Kibla kompas (Bosanski)](https://qiblacompass.web.app/bs/)
+- [Qibla Compass: Mecca Finder (English)](https://qiblacompass.web.app/mecca-finder/)
+- [Kıble Pusulası: Mecca Finder (Türkçe)](https://qiblacompass.web.app/tr/mecca-finder/)
+- App Store, Qibla Compass - Direction Find: https://apps.apple.com/app/id6446994772
+- App Store, Qibla Compass: Mecca Finder: https://apps.apple.com/app/id6471604928
+
+## Questions
+
+- [Why does my qibla compass point the wrong way?](https://qiblacompass.web.app/qibla-compass-wrong-direction/): Usually because of a magnet near the phone, a compass that needs calibration, or an app that uses magnetic north instead of true north. Take the case off, move away from metal, and check that location access is on.
+- [Kıble pusulası neden yanlış gösteriyor?](https://qiblacompass.web.app/tr/kible-pusulasi-yanlis-gosteriyor/): Çoğunlukla üç nedenden: telefonun yakınında mıknatıs vardır, pusula kalibre değildir ya da uygulama gerçek kuzey yerine manyetik kuzeyi kullanır. Kılıfı çıkarın, metalden uzaklaşın ve konum iznini açın.
+
+## Facts
+
+### Qibla Compass - Direction Find
+
+- How do I find the qibla with my iPhone? Open Qibla Compass and allow access to your location. Hold the phone flat, parallel to the floor, and turn until the arrow points to the Kaaba. The top of the phone then points to the qibla.
+- What is the qibla direction from London and New York? From London the qibla is about 119° from true north, towards the east-southeast. From New York it is about 58°, towards the east-northeast, because the shortest way to Mecca follows a great circle.
+- Why do two qibla apps show slightly different directions? A phone compass measures magnetic north, which differs from true north by a few degrees in most places. Metal, magnets, magnetic cases and electrical devices add more error. Keep the phone away from them, move it in a figure 8 to calibrate it, and check the result against a mosque if you can.
+- Does Qibla Compass need internet? Yes. The app needs an internet connection and access to your location.
+- Is Qibla Compass free? Yes. It is free to download and shows ads.
+- Does the app show prayer times? No. For prayer times, use Ramadan 2027: Prayer Times by the same developer, which also has a qibla compass.
+
+### Qibla Compass: Mecca Finder
+
+- How do I find the qibla with this app? Allow location access, hold the phone flat and turn slowly. Stop when the arrow is green and the phone vibrates.
+- The arrow does not turn green. What can I do? Take off a magnetic case, move away from metal and tilt the phone in all directions for a few seconds to calibrate the compass. In countries east of Mecca, such as Pakistan, India and Indonesia, the arrow of version 1.0.4 stays dark and the phone does not vibrate. Turn until the Kaaba symbol is at the top instead, or use our other app, Qibla Compass - Direction Find.
+- How exact is the direction? Version 1.0.4 measures from magnetic north and does not correct the difference to true north. That difference is about 1 degree in London, 6 in Istanbul and 12 in New York. The arrow is green up to 9 degrees to each side. Our other app, Qibla Compass - Direction Find, uses true north.
+- Why does the app ask for my location? The direction to the Kaaba is different in every place. The app needs to know where you stand to calculate it.
+- Is there an app with the qibla in degrees too? Yes, Qibla Compass - Direction Find. Its page also lists the qibla in degrees for about 100 cities.
+
