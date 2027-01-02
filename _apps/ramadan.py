@@ -32,7 +32,21 @@ C = {
 'KE': ('kenya','en','Kenya','Ramadan 2027 timetable for Kenya: Nairobi, Mombasa, Garissa','Suhoor and iftar times for all 30 days of Ramadan 2027 (1448 AH) in Nairobi, Mombasa and Garissa. Full tables for each city.',
  'Times are calculated with the Muslim World League method: Fajr at 18 degrees and Isha at 17 degrees below the horizon. Your mosque may use another method, so its Fajr can differ by a few minutes.','The Chief Kadhi of Kenya announces the start of Ramadan after the moon is sighted.',
  ('Why does the fasting time hardly change during the month in Kenya?','Kenya lies on the equator. Day length stays close to 12 hours all year, so the tables move by only a few minutes.')),
+# Written for readers with a 12-hour clock. 'late': the country may begin a day after Saudi Arabia, so its table has 31 days and no day numbers.
+'PK': ('pakistan','en','Pakistan','Ramadan 2027 sehri and iftar times: Karachi, Lahore, Islamabad','Sehri and iftar times for every day of Ramadan 2027 (1448 AH) in Karachi, Lahore, Islamabad, Peshawar, Faisalabad, Multan and Quetta. One table per city.',
+ 'Fajr and Isha are calculated with the sun 18 degrees below the horizon and Asr by the Hanafi rule, as Jamia Uloom-ul-Islamia Banuri Town in Karachi does. Sehri ends when Fajr begins. Fajr is rounded down and iftar up to the full minute, so the app can show a minute more or less.','The Central Ruet-e-Hilal Committee announces the first day after the moon sighting on the evening of 7 February.',
+ ('Why is iftar in Lahore earlier than in Karachi?','Lahore lies further east, so the sun sets there about 40 minutes earlier in February. The whole country uses one clock, so use the table of your own city.')),
+'IN': ('india','en','India','Ramadan 2027 sehri and iftar times: Delhi, Mumbai, Hyderabad','Sehri and iftar times for every day of Ramadan 2027 (1448 AH) in Delhi, Mumbai, Hyderabad, Kolkata, Bengaluru and Lucknow. One table per city.',
+ 'Fajr and Isha are calculated with the sun 18 degrees below the horizon and Asr by the Hanafi rule. There is no single timetable for India: where mosques follow the Shafi\'i rule, Asr is earlier. Many districts of Kerala follow sheets of their own.','Local moon committees announce the first day after the moon sighting on the evening of 7 February.',
+ ('Why is iftar in Kolkata so much earlier than in Mumbai?','Kolkata lies about 1,650 km further east, so the sun sets there more than an hour earlier, although both cities use the same clock.')),
+'US': ('united-states','en','the United States','Ramadan 2027 timetable USA: New York, Chicago, Houston','Suhoor and iftar times for all 30 days of Ramadan 2027 (1448 AH) in New York, Chicago, Houston, Los Angeles, Dearborn, Dallas and Washington, D.C.',
+ 'Fajr and Isha are calculated with the sun 15 degrees below the horizon, a method widely used in North America. A mosque that uses 18 degrees has an earlier Fajr, by about 16 minutes in New York and 14 in Houston. If yours does, stop eating at its time. Iftar is the same in both. Fajr is rounded down and iftar up to the full minute, so the app can show a minute more or less.','Some mosques follow a calculated calendar, others wait for the moon sighting on the evening of 7 February, so ask yours.',
+ ('Does the clock change during Ramadan 2027 in the United States?','No. Daylight saving time begins on Sunday, 14 March 2027, after Ramadan has ended.')),
+'CA': ('canada','en','Canada','Ramadan 2027 timetable Canada: Toronto, Montreal, Vancouver','Suhoor and iftar times for all 30 days of Ramadan 2027 (1448 AH) in Toronto, Montreal, Ottawa, Calgary, Edmonton and Vancouver, with the new clocks in the west.',
+ 'Fajr and Isha are calculated with the sun 15 degrees below the horizon, a method widely used in North America. Some large mosques print tables of their own with an earlier Fajr: at 18 degrees it is about 17 minutes earlier in Toronto and 20 in Edmonton. If yours does, stop eating at its time. Iftar hardly differs. Fajr is rounded down and iftar up to the full minute, so the app can show a minute more or less.','Some mosques follow a calculated calendar, others wait for the moon sighting on the evening of 7 February, so ask yours.',
+ ('Why is iftar in Vancouver, Calgary and Edmonton an hour later than in older timetables?','British Columbia and Alberta stopped changing their clocks in 2026 and now stay on daylight time all year. Timetables made for the old winter clock show every prayer one hour too early. The tables on this page use the new clock.')),
 }
+LATE, AMPM = {'PK', 'IN'}, {'PK', 'IN', 'US', 'CA'}
 T = {
  'ar': dict(start='أول أيام الصيام المتوقع في {c} هو الاثنين 8 فبراير 2027 (1 رمضان 1448).', dur='في {city} يمتد صيام اليوم الأول {a}، من الفجر {f} إلى المغرب {m}. وفي اليوم الثلاثين يصل إلى {b}.', src='كيف حُسبت الأوقات', faq='أسئلة وأجوبة', eid=('متى عيد الفطر 2027؟','يكون العيد الثلاثاء 9 مارس 2027 إذا كان الشهر 29 يومًا، والأربعاء 10 مارس إذا كان 30 يومًا. الجدول يعرض 30 يومًا.'), when='متى يبدأ رمضان 2027 في {c}؟', app='هذه الأوقات من تطبيق «رمضان 2027: مواقيت الصلاة» لأجهزة iPhone. يعرض التطبيق العد التنازلي للإفطار والسحور ويرسل التنبيهات لمدينتك، وتبقى الأوقات المحفوظة متاحة بدون إنترنت.', more='دول أخرى', hm='{h} ساعة و{m} دقيقة', btn='التنزيل من App Store'),
  'ms': dict(start='Hari pertama puasa di {c} dijangka Isnin, 8 Februari 2027 (1 Ramadan 1448H).', dur='Di {city}, puasa hari pertama selama {a}, dari Subuh {f} hingga Maghrib {m}. Pada hari ke-30 tempohnya {b}.', src='Cara waktu dikira', faq='Soal jawab', eid=('Bila Hari Raya Aidilfitri 2027?','Selasa, 9 Mac 2027 jika Ramadan 29 hari, atau Rabu, 10 Mac jika 30 hari. Jadual ini memaparkan 30 hari.'), when='Bila puasa 2027 bermula di {c}?', app='Waktu ini datang daripada aplikasi iPhone "Ramadan 2027: Waktu Solat". Aplikasi memaparkan kiraan detik ke waktu berbuka dan menghantar peringatan untuk lokasi anda. Waktu yang disimpan boleh dilihat tanpa internet.', more='Negara lain', hm='{h} jam {m} minit', btn='Muat turun di App Store'),
@@ -40,32 +54,44 @@ T = {
 }
 mn = lambda s: int(s[:2]) * 60 + int(s[3:])
 clock = lambda n: f'{n // 60:02d}:{n % 60:02d}'
+half = lambda s: f'{(int(s[:2]) + 11) % 12 + 1}:{s[3:]} {"am" if int(s[:2]) < 12 else "pm"}'
+START_LATE = 'Fasting in {c} is expected to begin on Monday, 8 February or Tuesday, 9 February 2027 (1 Ramadan 1448), depending on the moon.'
+EID_LATE = ('When is Eid al-Fitr 2027 in {c}?', 'Most likely Wednesday, 10 March 2027. At sunset on 8 March the new moon is only a few hours old, too young to be seen. If fasting begins on 9 February and the moon is not seen on 9 March either, Eid is Thursday, 11 March.')
+DUR_LATE = 'In {city} the fast on 8 February lasts {a}, from Fajr at {f} to Maghrib at {m}. On 10 March it lasts {b}. Go by the date in the table, whichever day your mosque begins.'
 
 def country_pages(e):
-    """Yields (path, language, title, description, html body)."""
+    """Yields (path, language, title, description, html body, questions)."""
     for cc, (slug, l, name, title, desc, src, who, extra) in C.items():
         t = T[l]; places = [p for p in D if p['cc'] == cc]; city = lambda p: AR[p['city']] if l == 'ar' else p['city']
         span = lambda r: t['hm'].format(h=(mn(r[5]) - mn(r[1])) // 60, m=(mn(r[5]) - mn(r[1])) % 60)
         first, last = places[0]['rows'][0], places[0]['rows'][-1]
-        b = f'<h1>{e(title)}</h1>\n<p class="lead">{e(t["start"].format(c=name))} {e(who)}</p>\n<p>{e(t["dur"].format(city=city(places[0]), a=span(first), f=first[1], m=first[5], b=span(last)))}</p>\n'
+        late, show = cc in LATE, half if cc in AMPM else str
+        start = (START_LATE if late else t['start']).format(c=name) + ' ' + who
+        faq = [(t['when'].format(c=name), start), (EID_LATE[0].format(c=name), EID_LATE[1]) if late else t['eid'], extra]
+        b = f'<h1>{e(title)}</h1>\n<p class="lead">{e(start)}</p>\n<p>{e((DUR_LATE if late else t["dur"]).format(city=city(places[0]), a=span(first), f=show(first[1]), m=show(first[5]), b=span(last)))}</p>\n'
         for n, p in enumerate(places):
-            b += f'<details{" open" if n == 0 else ""}><summary><h2>{e(city(p))}</h2></summary>\n<div class="scroll"><table>\n<thead><tr>' + ''.join(f'<th scope="col">{e(c)}</th>' for c in COLS[l]) + '</tr></thead>\n<tbody>\n'
+            b += f'<details{" open" if n == 0 else ""}><summary><h2>{e(city(p))}</h2></summary>\n<div class="scroll"><table>\n<thead><tr>' + ''.join(f'<th scope="col">{e(c)}</th>' for c in COLS[l][late:]) + '</tr></thead>\n<tbody>\n'
             for i, r in enumerate(p['rows']):
                 d = datetime.datetime.strptime(r[0], '%d.%m.%Y'); cells = [r[1], r[5], r[2], r[3], r[4], r[6]]
                 if l == 'ms': cells = [clock(mn(r[1]) - 10)] + cells
-                b += f'<tr><td>{i + 1}</td><th scope="row">{DAYS[l][d.weekday()]} {d.day} {MONTHS[l][d.month]}</th>' + ''.join(f'<td>{c}</td>' for c in cells) + '</tr>\n'
+                b += '<tr>' + ('' if late else f'<td>{i + 1}</td>') + f'<th scope="row">{DAYS[l][d.weekday()]} {d.day} {MONTHS[l][d.month]}</th>' + ''.join(f'<td>{show(c)}</td>' for c in cells) + '</tr>\n'
             b += '</tbody></table></div></details>\n'
         b += f'<h2>{e(t["src"])}</h2>\n<p>{e(src)}</p>\n<h2>{e(t["faq"])}</h2>\n'
-        for q, a in [(t['when'].format(c=name), t['start'].format(c=name) + ' ' + who), t['eid'], extra]: b += f'<h3>{e(q)}</h3>\n<p>{e(a)}</p>\n'
+        for q, a in faq: b += f'<h3>{e(q)}</h3>\n<p>{e(a)}</p>\n'
         applang = '' if l == 'en' else l + '/'
         b += f'<section class="card"><img src="/apps/ramadan-prayer-times/icon.jpg" alt="" width="64" height="64"><div><p>{e(t["app"] + (" In the app, choose the Muslim World League method to see the same times." if cc in ("NG", "GH") else ""))}</p><p><a class="button" href="/apps/ramadan-prayer-times/{applang}">Ramadan 2027</a> <a class="button" href="https://apps.apple.com/app/id1508874827">{e(t["btn"])}</a></p></div></section>\n'
         b += f'<footer><p>{e(t["more"])}: ' + ' · '.join(f'<a href="/ramadan-2027/{v[0]}/" lang="{v[1]}">{e(v[2])}</a>' for k, v in C.items() if k != cc) + '</p></footer>\n'
-        yield f'/ramadan-2027/{slug}/', l, title, desc, b
+        yield f'/ramadan-2027/{slug}/', l, title, desc, b, faq
 
 def index(e):
-    b = '<h1>Ramadan 2027 timetables by country</h1>\n<p class="lead">Ramadan 1448 is expected to begin on Monday, 8 February 2027. Each page lists Fajr, iftar and the other prayer times for all 30 days, city by city.</p>\n<ul>\n'
-    en = {'EG':'Egypt','DZ':'Algeria','SA':'Saudi Arabia','IQ':'Iraq','MY':'Malaysia','NG':'Nigeria','GH':'Ghana','KE':'Kenya'}
-    for cc, v in C.items():
-        p = [x for x in D if x['cc'] == cc]; r = p[0]['rows'][0]
-        b += f'<li><a href="/ramadan-2027/{v[0]}/">{en[cc]}</a> (<span lang="{v[1]}">{e(v[2])}</span>): {p[0]["city"]}, day 1: Fajr {r[1]}, iftar {r[5]}</li>\n'
-    return '/ramadan-2027/', 'en', 'Ramadan 2027 timetables: suhoor and iftar times by country', 'Fajr and iftar times for all 30 days of Ramadan 2027 in Egypt, Algeria, Saudi Arabia, Iraq, Malaysia, Nigeria, Ghana and Kenya.', b + '</ul>\n<footer><p><a href="/apps/ramadan-prayer-times/">Ramadan 2027: Prayer Times for iPhone</a> · <a href="/apps/">All apps</a></p></footer>\n'
+    faq = [('When does Ramadan 2027 start?', 'Ramadan 1448 is expected to begin on Monday, 8 February 2027. In Pakistan and India it can be Tuesday, 9 February. The moon sighting on the evening of 7 February decides.'),
+           ('When is Eid al-Fitr 2027?', 'Expected on Tuesday, 9 March or Wednesday, 10 March 2027, depending on whether Ramadan has 29 or 30 days. In Pakistan and India, Wednesday, 10 March is most likely and Thursday, 11 March is possible.'),
+           ('Why do two timetables for the same city differ?', 'They use different angles for Fajr and Isha, between 15 and 19.5 degrees below the horizon, or round differently. In North America, Fajr at 18 degrees is 14 to 20 minutes earlier than at 15. Each page here names the method it uses. Iftar depends on the sunset and hardly differs.')]
+    b = '<h1>Ramadan 2027: suhoor and iftar times by country</h1>\n<p class="lead">' + e(faq[0][1]) + '</p>\n<p>Each page lists Fajr, iftar and the other prayer times for every day, city by city. The times come from the calculation of the iPhone app Ramadan 2027: Prayer Times.</p>\n'
+    b += '<div class="scroll"><table>\n<thead><tr><th scope="col">Country</th><th scope="col">City</th><th scope="col">Fajr, 8 Feb</th><th scope="col">Iftar, 8 Feb</th><th scope="col">Fast lasts</th></tr></thead>\n<tbody>\n'
+    en = {'EG':'Egypt','DZ':'Algeria','SA':'Saudi Arabia','IQ':'Iraq','MY':'Malaysia','NG':'Nigeria','GH':'Ghana','KE':'Kenya','PK':'Pakistan','IN':'India','US':'United States','CA':'Canada'}
+    for cc, v in sorted(C.items(), key=lambda x: en[x[0]]):
+        p = next(x for x in D if x['cc'] == cc); r = p['rows'][0]; n = mn(r[5]) - mn(r[1])
+        b += f'<tr><th scope="row"><a href="/ramadan-2027/{v[0]}/">{en[cc]}</a></th><td>{e(p["city"])}</td><td>{r[1]}</td><td>{r[5]}</td><td>{n // 60} h {n % 60} min</td></tr>\n'
+    b += '</tbody></table></div>\n<p>Türkiye: <a href="/imsakiye-2027/" lang="tr">2027 Ramazan imsakiyesi, 30 şehir</a></p>\n<h2>Questions and answers</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(a)}</p>\n' for q, a in faq)
+    return '/ramadan-2027/', 'en', 'Ramadan 2027: suhoor and iftar times by country and city', 'Fajr and iftar times for every day of Ramadan 2027 in 12 countries, from Pakistan, India and Egypt to the United States and Canada, with the expected start.', b + '<footer><p><a href="/apps/ramadan-prayer-times/">Ramadan 2027: Prayer Times for iPhone</a> · <a href="/apps/">All apps</a></p></footer>\n', faq

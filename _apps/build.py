@@ -3,6 +3,7 @@
 import datetime, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import content as C
+import content2 as C2
 import qibla
 import ramadan
 
@@ -51,11 +52,16 @@ APPS = [
  dict(slug='wallpapers-4k', id=1544306914, name='Art Wallpapers HD: Lock Screen', cat='UtilitiesApplication', ios='15.0', text=C.WALL4K, shots=0, privacy=TF+'65714e71-bf4f-4434-80a1-dcf48a19e47a', short='12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day.'),
  dict(slug='anime-wallpaper', id=6758163402, name='Japanese Wallpapers: Ukiyo-e', cat='EntertainmentApplication', ios='15.0', text=C.ANIME, shots=0, privacy=TF+'1924800a-1144-4bc8-b939-12044bd703a5', short='Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day.'),
  dict(slug='vibrator', id=1544076802, name='Vibrator: Vibrating Massager', cat='UtilitiesApplication', ios='16.0', text=C.VIBRATOR, shots=4, local_shots=True, privacy=BASE+'/vibrator/privacy.html', short='Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself.'),
+ dict(slug='mecca-finder', id=6471604928, name='Qibla Compass: Mecca Finder', cat='UtilitiesApplication', ios='14.0', text=C2.QIBLA2, shots=1, short='Qibla finder with one arrow that turns green, with a vibration, when you face the Kaaba.'),
+ dict(slug='quran-tafsir', id=6758482829, name='Quran: Read, Listen & Tafsir', cat='ReferenceApplication', ios='15.0', text=C2.QURANAPP, shots=4, privacy=TF+'83091cbb-d0b3-417d-bfc9-a58376c6c43e', short='The Quran by surah, juz, hizb or manzil, with translations in 48 languages, recitation and tafsir.'),
+ dict(slug='kuran-meali', root='tr', id=6472047686, name='Kur\'an-ı Kerim Türkçe Meali', cat='ReferenceApplication', ios='10.0', text=C2.MEAL, shots=3, short='The Turkish meaning of all 114 surahs, read aloud. In Turkish.'),
+ dict(slug='vibration-massager', id=6471592984, name='Strong Vibration Body Massager', cat='UtilitiesApplication', ios='15.0', text=C2.VIB2, shots=3, short='16 vibration patterns for the iPhone, a speed slider and your own recorded rhythm.'),
+ dict(slug='haberkopter', root='tr', id=1462407259, name='Haberkopter', cat='NewsApplication', ios='9.0', text=C2.HABER, shots=0, short='Turkish news by category: breaking news, sports, economy, culture and health. In Turkish.'),
 ]
 # Pages that already exist on the site and belong in the sitemap.
 EXISTING = ['/', '/klarbeleg/', '/klarbeleg/support/', '/molo/support/']
 
-def path(a, l): return f"/apps/{a['slug']}/" + ('' if l == 'en' else l + '/')
+def path(a, l): return f"/apps/{a['slug']}/" + ('' if l == a.get('root', 'en') else l + '/')
 def store(a): return f"https://apps.apple.com/app/id{a['id']}"
 def cut(s, n):
     s = ' '.join(s.split())
@@ -106,57 +112,141 @@ def head(title, desc, url, lang, alts, image, ld, app_id=None):
 <main>
 '''
 
+# A page keeps its date until its content changes: search engines stop trusting dates that always say today.
+OLD = dict(re.findall(r'<loc>' + re.escape(BASE) + r'([^<]*)</loc><lastmod>([^<]*)', open('sitemap.xml', encoding='utf-8').read())) if os.path.exists('sitemap.xml') else {}
+DATES = {}
+undated = lambda s: re.sub(r'"dateModified": "[^"]*"', '', s)
+
 def write(p, s):
     f = '.' + p + ('index.html' if p.endswith('/') else '')
+    if p.endswith('/'):
+        same = os.path.exists(f) and undated(open(f, encoding='utf-8').read()) == undated(s)
+        DATES[p] = OLD[p] if same and p in OLD else TODAY
+        s = s.replace(f'"dateModified": "{TODAY}"', f'"dateModified": "{DATES[p]}"')
     os.makedirs(os.path.dirname(f), exist_ok=True)
     open(f, 'w', encoding='utf-8').write(s)
 
 sitemap = [(p, []) for p in EXISTING]
-author = {'@type': 'Person', 'name': 'Yağız Akdeniz', 'url': BASE + '/'}
+author = {'@type': 'Person', '@id': BASE + '/#person', 'name': 'Yağız Akdeniz', 'url': BASE + '/'}
+def height(f, width):
+    """Height a JPEG gets at this width, read from its header, so that the page does not jump while pictures load."""
+    b = open('.' + f, 'rb').read(); i = 2
+    while b[i + 1] not in (0xC0, 0xC1, 0xC2): i += 2 + int.from_bytes(b[i + 2:i + 4], 'big')
+    return round(width * int.from_bytes(b[i + 5:i + 7], 'big') / int.from_bytes(b[i + 7:i + 9], 'big'))
+
+import guides
+GUIDES = {s: t for s, t in guides.GUIDES}
+GUIDE_UI = {'en': ('Questions and answers', 'All question pages', 'Apps', 'Guides'), 'tr': ('Sorular ve cevaplar', 'Bütün soru sayfaları', 'Uygulamalar', 'Soru sayfaları')}
+# Card text on a question page where the store text is cut off or speaks in another tone.
+CARD = {('patmos-bible', 'en'): 'Read and listen to the King James Version and 1,500+ other translations, offline too, and watch one-minute Bible stories.',
+        ('sinefilm', 'tr'): 'Aradığınız film ya da dizinin hangi platformda olduğunu görün. İzlediklerinizi işaretleyin, puanlayın, listenizi oluşturun.'}
+def block(b):
+    if isinstance(b, str): return f'<p>{e(b)}</p>\n'
+    if b[0] == 'h': return f'<h2>{e(b[1])}</h2>\n'
+    if b[0] in ('ol', 'ul'): return f'<{b[0]}>' + ''.join(f'<li>{e(x)}</li>' for x in b[1]) + f'</{b[0]}>\n'
+    return f'<div class="scroll{" text" if any(len(c) > 30 for r in b[2] for c in r) else ""}"><table>\n<thead><tr>' + ''.join(f'<th scope="col">{e(c)}</th>' if c else '<td></td>' for c in b[1]) + '</tr></thead>\n<tbody>\n' + ''.join('<tr>' + ''.join(f'<th scope="row">{e(c)}</th>' if i == 0 else f'<td>{e(c)}</td>' for i, c in enumerate(r)) + '</tr>\n' for r in b[2]) + '</tbody></table></div>\n'
+
 for a in APPS:
-    P = pages(a); order = ['en'] + sorted(l for l in P if l != 'en'); alts = [(l, path(a, l)) for l in order]
+    P = pages(a); root = a.get('root', 'en'); order = [root] + sorted(l for l in P if l != root); alts = [(l, path(a, l)) for l in order]
     icon = f"/apps/{a['slug']}/icon.jpg"
     for l in order:
         p = P[l]; u = path(a, l); btn, qa, priv, allapps = UI[l]
         app = {'@type': 'MobileApplication', '@id': f"{BASE}/apps/{a['slug']}/#app", 'name': a['name'], 'description': p['desc'], 'operatingSystem': f"iOS {a['ios']} or later", 'applicationCategory': a['cat'], 'url': BASE + u, 'inLanguage': l, 'image': BASE + icon, 'downloadUrl': store(a), 'installUrl': store(a), 'sameAs': store(a), 'author': author, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
-        shots = [(u if a.get('local_shots') else f"/apps/{a['slug']}/") + f'{n}.jpg' for n in range(1, a['shots'] + 1)] if l == 'en' or a.get('local_shots') else []
+        shots = [(u if a.get('local_shots') else f"/apps/{a['slug']}/") + f'{n}.jpg' for n in range(1, a['shots'] + 1)] if l == root or a.get('local_shots') else []
         button = f'<p><a class="button" href="{store(a)}">{e(btn)}</a></p>'
         if shots: app['screenshot'] = [BASE + s for s in shots]
         graph = [app, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Apps', 'item': BASE + '/apps/'}, {'@type': 'ListItem', 'position': 2, 'name': p['h1'], 'item': BASE + u}]}]
         if p['faq']: graph.append({'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': t}} for q, t in p['faq']]})
         s = head(p['title'], p['desc'], u, l, alts, icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'])
         s += f'<header class="hero"><img src="{icon}" alt="" width="96" height="96"><h1>{e(p["h1"])}</h1></header>\n{button}\n{p["body"]}\n'
-        if shots: s += '<div class="shots">' + ''.join(f'<img src="{x}" alt="{e(a["name"])}, screenshot {n + 1}" width="230" loading="lazy">' for n, x in enumerate(shots)) + '</div>\n'
+        if shots: s += '<div class="shots">' + ''.join(f'<img src="{x}" alt="{e(a["name"])}, screenshot {n + 1}" width="230" height="{height(x, 230)}" loading="lazy">' for n, x in enumerate(shots)) + '</div>\n'
         if p['faq']: s += f'<h2>{e(qa)}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(t)}</p>\n' for q, t in p['faq'])
         s += f'{button}\n<footer>\n'
         if a['slug'] == 'ramadan-prayer-times':
             own = {'ar': ['EG', 'DZ', 'SA', 'IQ'], 'ms': ['MY']}.get(l)
-            s += '<p>' + ' · '.join(f'<a href="/ramadan-2027/{ramadan.C[k][0]}/">{e(ramadan.C[k][3])}</a>' for k in own) + '</p>\n' if own else '<p><a href="/ramadan-2027/">Ramadan 2027 timetables by country</a></p>\n'
+            s += '<p>' + ' · '.join(f'<a href="/ramadan-2027/{ramadan.C[k][0]}/">{e(ramadan.C[k][3])}</a>' for k in own) + '</p>\n' if own else '<p><a href="/imsakiye-2027/">2027 Ramazan imsakiyesi: il il imsak ve iftar saatleri</a></p>\n' if l == 'tr' else '<p><a href="/ramadan-2027/">Ramadan 2027 timetables by country</a></p>\n'
+        if a['slug'] == 'mecca-finder': s += {'en': '<p><a href="/apps/qibla-compass/">Qibla Compass - Direction Find</a></p>\n', 'tr': '<p><a href="/apps/qibla-compass/tr/">Kıble Pusulası Yön Bulucu</a></p>\n'}[l]
+        g = GUIDES.get('qibla-compass' if a['slug'] == 'mecca-finder' else a['slug'], {}).get(l)
+        if g: s += f'<p><a href="{g[0]}">{e(g[3])}</a></p>\n'
         if len(order) > 1: s += '<p>' + ' · '.join(f'<a href="{path(a, x)}" hreflang="{x}" lang="{x}">{NAMES[x]}</a>' for x in order if x != l) + '</p>\n'
         s += '<p>' + (f'<a href="{a["privacy"]}">{e(priv)}</a> · ' if a.get('privacy') else '') + f'<a href="/apps/">{e(allapps)}</a></p>\n</footer>\n</main>\n</body>\n</html>\n'
         write(u, s); sitemap.append((u, alts))
 
-ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a['name'], 'url': BASE + path(a, 'en')} for n, a in enumerate(APPS)]}
-s = head('iPhone and iPad apps by Yağız Akdeniz', 'Car trouble, where to watch movies, prayer times, qibla compass, Bible, Quran audio, live radio, IPTV player and wallpaper apps for iPhone and iPad.', '/apps/', 'en', [], '/apps/ramadan-prayer-times/icon.jpg', ld)
-s += '<h1>iPhone and iPad apps</h1>\n' + ''.join(f'<section class="card"><img src="/apps/{a["slug"]}/icon.jpg" alt="" width="64" height="64"><div><h2><a href="{path(a, "en")}">{e(a["name"])}</a></h2><p>{e(a["short"])}</p></div></section>\n' for a in APPS) + '<footer><p><a href="/">Contact</a></p></footer>\n</main>\n</body>\n</html>\n'
+import home
+by = {a['slug']: a for a in APPS}
+assert sorted(x for _, xs in home.GROUPS for x in xs if isinstance(x, str)) == sorted(by), 'home.py must name every app once'
+def entry(x):
+    """(name, link, icon, one line, language) of an app in home.py."""
+    if isinstance(x, tuple): return x[0], x[1], f'/apps/icons/{x[2]}.jpg', x[3]
+    a = by[x]; return a['name'], path(a, a.get('root', 'en')), f"/apps/{a['slug']}/icon.jpg", a['short']
+full = lambda u: u if u.startswith('http') else BASE + u
+every = [entry(x) for _, xs in home.GROUPS for x in xs]
+itemlist = {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': x[0], 'url': full(x[1])} for n, x in enumerate(every)]}
+person = {**author, 'sameAs': ['https://apps.apple.com/us/developer/yagiz-akdeniz/id1448250649', 'https://github.com/Yagia']}
+
+s = head(f'All {len(every)} apps by Yağız Akdeniz, sorted by topic', 'Apps for iPhone, iPad and the web: study room, citizenship and driving tests, job applications, meal plans, prayer times, qibla, Bible, radio and darts.', '/apps/', 'en', [], '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', **itemlist})
+s += f'<h1>All {len(every)} apps, sorted by topic</h1>\n'
+for g, xs in home.GROUPS:
+    s += f'<h2>{e(g)}</h2>\n' + ''.join(f'<section class="card"><img src="{i}" alt="" width="64" height="64" loading="lazy"><div><h3><a href="{u}">{e(n)}</a></h3><p>{e(d)}</p></div></section>\n' for n, u, i, d in map(entry, xs))
+s += '<footer><p><a href="/guides/">Question pages</a> · <a href="/ramadan-2027/">Ramadan 2027 timetables</a> · <a href="/">Contact</a></p></footer>\n</main>\n</body>\n</html>\n'
 write('/apps/', s); sitemap.insert(1, ('/apps/', []))
 
-for u, l, title, desc, body in [ramadan.index(e), *ramadan.country_pages(e)]:
+s = head('Yağız Akdeniz: apps for iPhone, iPad and the web', f'{len(every)} apps by one independent developer: MOLO study room, Mappe, Chefonomy, prayer times, qibla, radio, IPTV, Bible, darts and citizenship tests.', '/', 'en', [], '/apps/icons/molo.jpg', {'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', '@id': BASE + '/#site', 'url': BASE + '/', 'name': 'Yağız Akdeniz – Apps', 'publisher': {'@id': BASE + '/#person'}}, person, itemlist]})
+s += f'<h1>Yağız Akdeniz – Apps</h1>\n<p class="lead">I am an independent developer. I make {len(every)} apps for iPhone, iPad and the web. Each one does one job, and most need no account.</p>\n'
+for g, xs in home.GROUPS:
+    s += f'<h2>{e(g)}</h2>\n<ul>' + ''.join(f'<li><a href="{u}">{e(n)}</a>: {e(d)}</li>' for n, u, i, d in map(entry, xs)) + '</ul>\n'
+s += '<h2>Answers and tables</h2>\n<ul><li><a href="/ramadan-2027/">Ramadan 2027: suhoor and iftar times by country</a></li><li lang="tr"><a href="/imsakiye-2027/">2027 Ramazan imsakiyesi: il il imsak ve iftar saatleri</a></li>' + ''.join(f'<li><a href="{t["en"][0]}">{e(t["en"][3])}</a></li>' for _, t in guides.GUIDES) + '</ul>\n'
+s += '<h2>Contact and privacy</h2>\n<p><a href="mailto:yagizakdeniz0@gmail.com">yagizakdeniz0@gmail.com</a></p>\n<p>İmsakiye · Prayer Times: <a href="/imsakiye/privacy/">Privacy policy</a> · <a href="/imsakiye/privacy/tr/" lang="tr">Gizlilik politikası</a></p>\n</main>\n</body>\n</html>\n'
+write('/', s)
+
+
+for slug, t in guides.GUIDES:
+    a = next(x for x in APPS if x['slug'] == slug); alts = [(l, x[0]) for l, x in t.items()] if len(t) > 1 else []
+    icon = f'/apps/{slug}/icon.jpg'
+    for l, (u, title, desc, h1, answer, blocks, faq) in t.items():
+        p = pages(a)[l]; btn, qa, priv, allapps = UI[l]; faq = [(h1, answer)] + faq
+        graph = [{'@type': 'Article', 'headline': h1, 'description': desc, 'url': BASE + u, 'mainEntityOfPage': BASE + u, 'inLanguage': l, 'image': BASE + icon, 'datePublished': '2027-01-02', 'dateModified': TODAY, 'author': author, 'publisher': author, 'about': {'@type': 'MobileApplication', '@id': f'{BASE}/apps/{slug}/#app', 'name': a['name']}},
+                 {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': GUIDE_UI[l][3], 'item': BASE + '/guides/'}, {'@type': 'ListItem', 'position': 2, 'name': h1, 'item': BASE + u}]},
+                 {'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}} for q, x in faq]}]
+        s = head(title, desc, u, l, alts, icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'])
+        s += f'<h1>{e(h1)}</h1>\n<p class="lead">{e(answer)}</p>\n' + ''.join(map(block, blocks)) + f'<h2>{e(qa)}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(x)}</p>\n' for q, x in faq[1:])
+        s += f'<section class="card"><img src="{icon}" alt="" width="64" height="64"><div><p>{e(CARD.get((a["slug"], l), p["desc"]))}</p><p><a class="button" href="{path(a, l)}">{e(p["h1"])}</a> <a class="button" href="{store(a)}">{e(btn)}</a></p></div></section>\n<footer>\n'
+        s += ''.join(f'<p><a href="{x[0]}" hreflang="{k}" lang="{k}">{e(x[3])}</a></p>\n' for k, x in t.items() if k != l)
+        s += f'<p><a href="/guides/">{e(GUIDE_UI[l][1])}</a> · <a href="/apps/">{e(allapps)}</a></p>\n</footer>\n</main>\n</body>\n</html>\n'
+        write(u, s); sitemap.append((u, alts))
+s = head('Questions about qibla, radio, IPTV, Bible and streaming', 'Short answers with tables: why a qibla compass is wrong, how much data radio uses, why an IPTV list fails, Bible reading plans and lost movies.', '/guides/', 'en', [], '/apps/qibla-compass/icon.jpg', {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Question pages', 'url': BASE + '/guides/', 'author': author})
+s += '<h1>Questions, answered first and explained after</h1>\n<p class="lead">Each page answers one question in its first lines and shows the numbers behind the answer.</p>\n'
+for l in ('en', 'tr'): s += f'<h2 lang="{l}">{NAMES[l]}</h2>\n<ul lang="{l}">' + ''.join(f'<li><a href="{t[l][0]}">{e(t[l][3])}</a></li>' for _, t in guides.GUIDES if l in t) + '</ul>\n'
+s += '<h2>Ramadan 2027</h2>\n<ul><li><a href="/ramadan-2027/">Suhoor and iftar times by country and city</a></li></ul>\n<footer><p><a href="/apps/">All apps</a></p></footer>\n</main>\n</body>\n</html>\n'
+write('/guides/', s); sitemap.append(('/guides/', []))
+
+for u, l, title, desc, body, faq in [ramadan.index(e), *ramadan.country_pages(e)]:
     graph = [{'@type': 'WebPage', 'name': title, 'description': desc, 'url': BASE + u, 'inLanguage': l, 'dateModified': TODAY, 'author': author, 'about': {'@type': 'MobileApplication', '@id': BASE + '/apps/ramadan-prayer-times/#app', 'name': 'Ramadan 2027: Prayer Times'}}, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Ramadan 2027', 'item': BASE + '/ramadan-2027/'}, {'@type': 'ListItem', 'position': 2, 'name': title, 'item': BASE + u}]}]
+    graph.append({'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': t}} for q, t in faq]})
     write(u, head(title, desc, u, l, [], '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', '@graph': graph}, 1508874827) + body + '</main>\n</body>\n</html>\n'); sitemap.append((u, []))
+
+import imsakiye
+for u, title, desc, body, faq, src in imsakiye.pages(e):
+    graph = [{'@type': 'WebPage', 'name': title, 'description': desc, 'url': BASE + u, 'inLanguage': 'tr', 'dateModified': TODAY, 'author': author, 'isBasedOn': src, 'about': {'@type': 'MobileApplication', '@id': BASE + '/apps/ramadan-prayer-times/#app', 'name': 'İmsakiye 2027 Namaz Ezan Vakti'}},
+             {'@type': 'FAQPage', 'inLanguage': 'tr', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}} for q, x in faq]}]
+    if u != '/imsakiye-2027/': graph.append({'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'İmsakiye 2027', 'item': BASE + '/imsakiye-2027/'}, {'@type': 'ListItem', 'position': 2, 'name': title, 'item': BASE + u}]})
+    write(u, head(title, desc, u, 'tr', [], '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', '@graph': graph}, 1508874827) + body + '</main>\n</body>\n</html>\n'); sitemap.append((u, []))
 
 x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
 for u, alts in sitemap:
-    x += f'<url><loc>{BASE}{u}</loc>' + (f'<lastmod>{TODAY}</lastmod>' if u.startswith(('/apps/', '/ramadan-2027/')) or u == '/' else '') + ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alts) + '</url>\n'
+    x += f'<url><loc>{BASE}{u}</loc>' + (f'<lastmod>{DATES.get(u) or OLD.get(u)}</lastmod>' if u in DATES or u in OLD else '') + ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{p}"/>' for l, p in alts) + '</url>\n'
 write('/sitemap.xml', x + '</urlset>\n')
 bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot']
 write('/robots.txt', 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + f'Allow: /\n\nSitemap: {BASE}/sitemap.xml\n')
-t = '# Apps by Yağız Akdeniz\n\n> iPhone and iPad apps: car trouble, where to watch movies and series, prayer times, qibla compass, Bible, Quran audio, live radio, an IPTV player and wallpapers. Each page below lists what the app does, what it costs and answers common questions.\n\n## Apps\n\n'
-t += ''.join(f'- [{a["name"]}]({BASE}{path(a, "en")}): {a["short"]} App Store: {store(a)}\n' for a in APPS)
+t = f'# Apps by Yağız Akdeniz\n\n> {len(every)} apps for iPhone, iPad and the web by one independent developer. Each page below says what the app does, what it does not do and what is free.\n\n- All apps: {BASE}/apps/\n- App Store: {person["sameAs"][0]}\n\n## Apps with a site of their own\n\n'
+t += ''.join(f'- [{x[0]}]({full(x[1])}): {x[3]}\n' for _, xs in home.GROUPS for x in xs if isinstance(x, tuple))
+t += '\n## Apps on this site\n\n'
+t += ''.join(f'- [{a["name"]}]({BASE}{path(a, a.get("root", "en"))}): {a["short"]} App Store: {store(a)}\n' for a in APPS)
+t += '\n## Question pages\n\n' + ''.join(f'- [{x[3]}]({BASE}{x[0]}): {x[4]}\n' for _, g in guides.GUIDES for x in g.values())
 t += '\n## Ramadan 2027 timetables (Fajr and iftar for 30 days, by city)\n\n' + ''.join(f'- [{v[3]}]({BASE}/ramadan-2027/{v[0]}/)\n' for v in ramadan.C.values())
-t += '\n## Facts\n\n'
+t += f'- [2027 Ramazan imsakiyesi, 30 cities in Türkiye, Diyanet times (Turkish)]({BASE}/imsakiye-2027/)\n\n## Facts\n\n'
 for a in APPS:
-    faq = (a['text'] if 'text' in a else {k: [v] for k, v in a['faq'].items()})['en'][-1]
+    faq = (a['text'] if 'text' in a else {k: [v] for k, v in a['faq'].items()})[a.get('root', 'en')][-1]
     t += f'### {a["name"]}\n\n' + ''.join(f'- {q} {r}\n' for q, r in faq) + '\n'
 write('/llms.txt', t)
 print(len(sitemap), 'pages')
