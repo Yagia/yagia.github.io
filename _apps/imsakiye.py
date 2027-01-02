@@ -26,7 +26,7 @@ def pages(e):
     src = 'Kaynak: Diyanet İşleri Başkanlığı, Namaz Vakitleri (2 Ocak 2027’de okundu). Saatler il merkezi içindir; ilçelerde birkaç dakika değişebilir.'
     b += f'</tbody></table></div>\n<p>{e(src)} <a href="https://namazvakitleri.diyanet.gov.tr/">namazvakitleri.diyanet.gov.tr</a></p>\n' + card(e)
     b += '<h2>Sorular ve cevaplar</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(a)}</p>\n' for q, a in faq)
-    b += '<footer><p><a href="/ramadan-2027/">Başka ülkeler (İngilizce)</a> · <a href="/apps/">Tüm uygulamalar</a></p></footer>\n'
+    b += '<footer><p><a href="/ramadan-2027/almanya/">Almanya 2027 Ramazan imsakiyesi</a> · <a href="/ramadan-2027/">Başka ülkeler (İngilizce)</a> · <a href="/apps/">Tüm uygulamalar</a></p></footer>\n'
     yield '/imsakiye-2027/', '2027 Ramazan imsakiyesi: il il imsak ve iftar saatleri', 'Ramazan 2027, 8 Şubat’ta başlar, 9 Mart bayramdır. 30 büyükşehrin Diyanet’e göre imsak ve iftar saatleri, her şehir için 29 günlük tam tabloyla.', b, faq, 'https://namazvakitleri.diyanet.gov.tr/'
     for c in D:
         ad, slug, ek = N[c['city']]; r = c['rows']; a, z = r[0], r[-1]
