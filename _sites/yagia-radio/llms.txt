@@ -10,12 +10,42 @@
 - [Yagia Radio: emisoras en vivo con buscador de canciones (Español)](https://yagia-radio.web.app/es/)
 - [Yagia Radio：曲名検索ができるライブラジオ (日本語)](https://yagia-radio.web.app/ja/)
 - [Yagia Radio：可识别歌曲的直播电台 (简体中文)](https://yagia-radio.web.app/zh-Hans/)
+- [Yagia Radio: Live-Radio mit Song-Erkennung (Deutsch)](https://yagia-radio.web.app/de/)
+- [Yagia Radio : la radio en direct qui reconnaît les chansons (Français)](https://yagia-radio.web.app/fr/)
+- [Yagia Radio: गाना पहचानने वाला लाइव रेडियो (हिन्दी)](https://yagia-radio.web.app/hi/)
+- [Yagia Radio: radio uživo koji prepoznaje pjesme (Hrvatski)](https://yagia-radio.web.app/hr/)
+- [Yagia Radio: radio langsung yang mengenali lagu (Bahasa Indonesia)](https://yagia-radio.web.app/id/)
+- [Yagia Radio: radio in diretta che riconosce le canzoni (Italiano)](https://yagia-radio.web.app/it/)
+- [Yagia Radio: radio langsung dengan pengecam lagu (Bahasa Melayu)](https://yagia-radio.web.app/ms/)
+- [Yagia Radio: live radio die liedjes herkent (Nederlands)](https://yagia-radio.web.app/nl/)
+- [Yagia Radio: direkte radio som kjenner igjen sanger (Norsk)](https://yagia-radio.web.app/nb/)
+- [Yagia Radio: radio na żywo, które rozpoznaje piosenki (Polski)](https://yagia-radio.web.app/pl/)
+- [Yagia Radio: rádio ao vivo que reconhece músicas (Português)](https://yagia-radio.web.app/pt/)
+- [Yagia Radio: радио онлайн с распознаванием песен (Русский)](https://yagia-radio.web.app/ru/)
+- [Yagia Radio: liveradio som känner igen låtar (Svenska)](https://yagia-radio.web.app/sv/)
 - App Store, Yagia Radio - FM & AM Stations: https://apps.apple.com/app/id1542085235
 
 ## Questions
 
 - [Can you listen to FM radio on an iPhone?](https://yagia-radio.web.app/fm-radio-on-iphone/): Yes, but over the internet. An iPhone has no FM tuner that apps can use, so a radio app plays the live internet stream of the station. Headphones are not needed as an antenna. At 128 kbit/s one hour uses about 58 MB.
 - [iPhone’da FM radyo dinlenir mi?](https://yagia-radio.web.app/tr/iphone-fm-radyo-dinleme/): Evet, ama internet üzerinden. iPhone’da uygulamaların kullanabileceği bir FM alıcısı yoktur; radyo uygulaması istasyonun canlı internet yayınını çalar. Anten olarak kulaklık gerekmez. 128 kbit/s yayın saatte yaklaşık 58 MB harcar.
+- [هل يمكن الاستماع إلى راديو FM على الآيفون؟](https://yagia-radio.web.app/ar/radio-fm-ala-aliphone/): نعم، لكن عبر الإنترنت. لا يوجد في الآيفون مستقبل FM تستطيع التطبيقات استخدامه، لذلك يشغّل تطبيق الراديو البث المباشر للمحطة من الإنترنت. ولا تحتاج إلى سماعات لتكون هوائيًا. عند 128 كيلوبت/ث تستهلك الساعة نحو 58 ميجابايت.
+- [Kann man mit dem iPhone UKW-Radio hören?](https://yagia-radio.web.app/de/iphone-ukw-radio-hoeren/): Ja, aber nur über das Internet. Das iPhone hat keinen UKW-Empfänger, den Apps nutzen können. Eine Radio-App spielt deshalb den Livestream des Senders ab. Kopfhörer als Antenne brauchst du nicht. Bei 128 kbit/s verbraucht eine Stunde rund 58 MB.
+- [¿Se puede escuchar la radio FM en un iPhone?](https://yagia-radio.web.app/es/radio-fm-en-iphone/): Sí, pero por internet. El iPhone no tiene un sintonizador FM que las apps puedan usar, así que una app de radio reproduce la emisión en línea de la emisora. No hacen falta auriculares como antena. A 128 kbps, una hora gasta unos 58 MB.
+- [Peut-on écouter la radio FM sur un iPhone ?](https://yagia-radio.web.app/fr/radio-fm-sur-iphone/): Oui, mais par internet. L’iPhone n’a pas de tuner FM utilisable par les applications : une application de radio diffuse donc le flux en direct de la station. Pas besoin d’écouteurs en guise d’antenne. À 128 kbit/s, une heure consomme environ 58 Mo.
+- [क्या iPhone में FM रेडियो चलता है?](https://yagia-radio.web.app/hi/iphone-me-fm-radio/): हाँ, लेकिन इंटरनेट से। iPhone में ऐसा FM ट्यूनर नहीं है जिसे ऐप इस्तेमाल कर सकें, इसलिए रेडियो ऐप स्टेशन का लाइव इंटरनेट प्रसारण चलाता है। एंटीना के लिए ईयरफ़ोन लगाने की ज़रूरत नहीं। 128 kbps पर एक घंटे में लगभग 58 MB डेटा लगता है।
+- [Može li se na iPhoneu slušati FM radio?](https://yagia-radio.web.app/hr/fm-radio-na-iphoneu/): Može, ali preko interneta. iPhone nema FM prijamnik koji bi aplikacije mogle koristiti, pa aplikacija za radio pušta internetski prijenos postaje uživo. Slušalice kao antena nisu potrebne. Pri 128 kbit/s sat slušanja troši oko 58 MB.
+- [Apakah iPhone bisa untuk mendengarkan radio FM?](https://yagia-radio.web.app/id/radio-fm-di-iphone/): Bisa, tetapi lewat internet. iPhone tidak punya penerima FM yang bisa dipakai aplikasi, jadi aplikasi radio memutar siaran langsung stasiun dari internet. Earphone sebagai antena tidak diperlukan. Pada 128 kbps, satu jam menghabiskan sekitar 58 MB.
+- [Si può ascoltare la radio FM su iPhone?](https://yagia-radio.web.app/it/radio-fm-su-iphone/): Sì, ma via internet. L’iPhone non ha un sintonizzatore FM che le app possano usare, quindi un’app per la radio riproduce lo streaming in diretta della stazione. Le cuffie non servono come antenna. A 128 kbps un’ora consuma circa 58 MB.
+- [iPhoneでFMラジオは聴けますか？](https://yagia-radio.web.app/ja/iphone-fm-radio-kikeru/): 聴けます。ただし、インターネット経由です。iPhoneにはアプリから使えるFMチューナーがないため、ラジオアプリは放送局のネット配信を再生します。アンテナ代わりのイヤホンは必要ありません。128 kbpsの配信なら、1時間の通信量は約58 MBです。
+- [Boleh dengar radio FM di iPhone?](https://yagia-radio.web.app/ms/dengar-radio-fm-di-iphone/): Boleh, tetapi melalui internet. iPhone tiada penerima FM yang boleh digunakan oleh aplikasi, jadi aplikasi radio memainkan siaran langsung stesen dari internet. Fon telinga sebagai antena tidak diperlukan. Pada 128 kbps, sejam menggunakan kira-kira 58 MB.
+- [Kan man høre FM- eller DAB-radio på iPhone?](https://yagia-radio.web.app/nb/radio-pa-iphone/): Ja, men over internett. En iPhone har ingen FM-mottaker som apper kan bruke, og heller ingen DAB-mottaker. En radioapp spiller derfor kanalens direktesending på nett. Du trenger ikke hodetelefoner som antenne. Med 128 kbit/s bruker en time omtrent 58 MB.
+- [Kun je FM-radio luisteren op een iPhone?](https://yagia-radio.web.app/nl/fm-radio-op-iphone/): Ja, maar via internet. Een iPhone heeft geen FM-tuner die apps kunnen gebruiken, dus een radio-app speelt de livestream van de zender af. Een koptelefoon als antenne is niet nodig. Bij 128 kbit/s verbruikt een uur ongeveer 58 MB.
+- [Czy w iPhonie jest radio FM?](https://yagia-radio.web.app/pl/radio-fm-w-iphonie/): Nie, ale radia posłuchasz przez internet. iPhone nie ma tunera FM, z którego mogłyby korzystać aplikacje, więc aplikacja radiowa odtwarza transmisję stacji na żywo z sieci. Słuchawki jako antena nie są potrzebne. Przy 128 kb/s godzina zużywa około 58 MB.
+- [Dá para ouvir rádio FM no iPhone?](https://yagia-radio.web.app/pt/radio-fm-no-iphone/): Dá, mas pela internet. O iPhone não tem um receptor FM que os apps possam usar. Por isso, um app de rádio toca a transmissão ao vivo da emissora pela internet. Não é preciso fone de ouvido como antena. A 128 kbps, uma hora gasta cerca de 58 MB.
+- [Можно ли слушать FM-радио на iPhone?](https://yagia-radio.web.app/ru/fm-radio-na-iphone/): Да, но через интернет. В iPhone нет FM-приёмника, доступного приложениям, поэтому радиоприложение включает прямой эфир станции из сети. Наушники вместо антенны не нужны. При 128 кбит/с за час уходит примерно 58 МБ.
+- [Kan man lyssna på FM-radio i en iPhone?](https://yagia-radio.web.app/sv/fm-radio-i-iphone/): Ja, men över internet. En iPhone har ingen FM-mottagare som appar kan använda, så en radioapp spelar kanalens direktsändning på nätet. Du behöver inga hörlurar som antenn. Vid 128 kbit/s drar en timme ungefär 58 MB.
+- [iPhone 能听 FM 收音机吗？](https://yagia-radio.web.app/zh-Hans/iphone-ting-fm-shouyinji/): 可以，但要通过互联网。iPhone 没有可供 App 使用的 FM 调谐器，所以电台 App 播放的是电台的网络直播。不需要插耳机当天线。按 128 kbps 计算，听一小时大约用 58 MB 流量。
 
 ## Facts
 

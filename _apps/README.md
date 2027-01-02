@@ -14,6 +14,8 @@ A page keeps its `lastmod` until its text changes. In the code every page keeps 
 - `content.py`: page texts and questions. Keep every statement true for the version that is live on the App Store. The Radio (1.1.4), Wallpapers 4K (1.0.6) and Anime (1.0.2) pages describe the versions sent to App Review on 2026-12-29.
 - `content2.py`: the same for Mecca Finder, Quran, Türkçe Meal, Strong Vibration and Haberkopter.
 - `home.py`: every app by topic, for the home page and `/apps/`. The build stops if an app is missing.
+- `content_i18n/<lang>.py`: the other languages of the app pages, one file per language, and `ui.py` with their button words. A language may appear only if the live app speaks it. Norwegian is `no` in these files and `nb` in every address.
+- `guides_i18n/<lang>.py`: the question pages in the other languages, one file per language; each language names its own cities in the qibla table. `ui.py` holds the button words and the line about the app.
 - `guides.py`: question pages. Tables are computed there; compass deviation comes from `store/declination2027.json` (World Magnetic Model 2025, geomag.bgs.ac.uk).
 - `store/*.json`: live App Store texts of Ramadan 2027 and Patmos.
 - AdMob reads `/app-ads.txt` from the same host, so do not move or delete that file.

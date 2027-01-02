@@ -15,8 +15,22 @@
 - [Qibla-kompas (Dansk)](https://qiblacompass.web.app/da/)
 - [Компас кібли (Українська)](https://qiblacompass.web.app/uk/)
 - [Kibla kompas (Bosanski)](https://qiblacompass.web.app/bs/)
+- [Qibla Kompass: Gebetsrichtung (Deutsch)](https://qiblacompass.web.app/de/)
+- [Qibla Compass: क़िबला दिशा (हिन्दी)](https://qiblacompass.web.app/hi/)
+- [Bussola Qibla: Direzione Mecca (Italiano)](https://qiblacompass.web.app/it/)
+- [Bússola Qibla: Direção Meca (Português)](https://qiblacompass.web.app/pt/)
+- [Кибла Компас: направление на Мекку (Русский)](https://qiblacompass.web.app/ru/)
 - [Qibla Compass: Mecca Finder (English)](https://qiblacompass.web.app/mecca-finder/)
 - [Kıble Pusulası: Mecca Finder (Türkçe)](https://qiblacompass.web.app/tr/mecca-finder/)
+- [اتجاه القبلة: بوصلة مكة (العربية)](https://qiblacompass.web.app/ar/mecca-finder/)
+- [Qibla Kompass: Mekka Richtung (Deutsch)](https://qiblacompass.web.app/de/mecca-finder/)
+- [Brújula Qibla: Buscar La Meca (Español)](https://qiblacompass.web.app/es/mecca-finder/)
+- [Boussole Qibla : La Mecque (Français)](https://qiblacompass.web.app/fr/mecca-finder/)
+- [Qibla Compass: Mecca Finder (हिन्दी)](https://qiblacompass.web.app/hi/mecca-finder/)
+- [Bussola Qibla: Trova Mecca (Italiano)](https://qiblacompass.web.app/it/mecca-finder/)
+- [Arah Kiblat: Kompas Cari Mekah (Bahasa Melayu)](https://qiblacompass.web.app/ms/mecca-finder/)
+- [Bússola Qibla: Meca Direção (Português)](https://qiblacompass.web.app/pt/mecca-finder/)
+- [Компас Киблы: Найти Мекку (Русский)](https://qiblacompass.web.app/ru/mecca-finder/)
 - App Store, Qibla Compass - Direction Find: https://apps.apple.com/app/id6446994772
 - App Store, Qibla Compass: Mecca Finder: https://apps.apple.com/app/id6471604928
 
@@ -24,6 +38,17 @@
 
 - [Why does my qibla compass point the wrong way?](https://qiblacompass.web.app/qibla-compass-wrong-direction/): Usually because of a magnet near the phone, a compass that needs calibration, or an app that uses magnetic north instead of true north. Take the case off, move away from metal, and check that location access is on.
 - [Kıble pusulası neden yanlış gösteriyor?](https://qiblacompass.web.app/tr/kible-pusulasi-yanlis-gosteriyor/): Çoğunlukla üç nedenden: telefonun yakınında mıknatıs vardır, pusula kalibre değildir ya da uygulama gerçek kuzey yerine manyetik kuzeyi kullanır. Kılıfı çıkarın, metalden uzaklaşın ve konum iznini açın.
+- [لماذا تشير بوصلة القبلة إلى اتجاه خاطئ؟](https://qiblacompass.web.app/ar/bawsalat-alqibla-ghayr-daqiqa/): السبب في الغالب مغناطيس قريب من الهاتف، أو بوصلة تحتاج إلى معايرة، أو تطبيق يعتمد الشمال المغناطيسي بدل الشمال الحقيقي. انزع الغطاء، وابتعد عن المعادن، وتأكد من السماح للتطبيق بالوصول إلى موقعك.
+- [Zašto kompas za kiblu pokazuje pogrešan smjer?](https://qiblacompass.web.app/bs/kompas-za-kiblu-pokazuje-pogresno/): Najčešće je magnet blizu telefona, kompas nije kalibriran ili aplikacija koristi magnetni umjesto geografskog sjevera. U Bosni i Hercegovini samo ta razlika iznosi oko 5 stepeni. Skini masku, odmakni se od metala i dozvoli pristup lokaciji.
+- [Warum zeigt mein Qibla-Kompass falsch an?](https://qiblacompass.web.app/de/qibla-kompass-zeigt-falsch/): Meist stört ein Magnet in der Nähe des iPhones, der Kompass ist nicht kalibriert oder die App rechnet mit dem magnetischen statt mit dem geografischen Norden. Nehmen Sie die Hülle ab, gehen Sie von Metall weg und erlauben Sie den Standortzugriff.
+- [¿Por qué mi brújula de la Qibla marca mal la dirección?](https://qiblacompass.web.app/es/brujula-qibla-marca-mal/): Casi siempre hay un imán cerca del teléfono, la brújula no está calibrada o la app usa el norte magnético en lugar del norte geográfico. Quita la funda, aléjate del metal y comprueba que la app tenga acceso a tu ubicación.
+- [Pourquoi ma boussole Qibla indique-t-elle une mauvaise direction ?](https://qiblacompass.web.app/fr/boussole-qibla-mauvaise-direction/): Le plus souvent, un aimant se trouve près du téléphone, la boussole n’est pas étalonnée ou l’application utilise le nord magnétique au lieu du nord géographique. Retirez la coque, éloignez-vous du métal et autorisez l’accès à votre position.
+- [किबला कंपास गलत दिशा क्यों दिखाता है?](https://qiblacompass.web.app/hi/qibla-compass-galat-disha/): आम तौर पर फ़ोन के पास कोई चुंबक होता है, कंपास कैलिब्रेट नहीं होता या ऐप को लोकेशन की अनुमति नहीं मिली होती। भारत के ज़्यादातर बड़े शहरों में चुंबकीय उत्तर और सच्चे उत्तर का फ़र्क़ सिर्फ़ 0 से 1 डिग्री है। कवर हटाएँ, धातु से दूर जाएँ और कंपास कैलिब्रेट करें।
+- [Kenapa kompas kiblat di HP tidak akurat?](https://qiblacompass.web.app/id/kompas-kiblat-tidak-akurat/): Biasanya ada magnet di dekat ponsel, kompas belum dikalibrasi, atau izin lokasi belum diberikan. Selisih utara magnetik dan utara sejati di Indonesia kecil, di Jakarta hanya sekitar 1 derajat. Lepaskan casing, jauhi logam, lalu kalibrasi kompas.
+- [Perché la bussola della Qibla indica la direzione sbagliata?](https://qiblacompass.web.app/it/bussola-qibla-direzione-sbagliata/): Di solito c’è un magnete vicino al telefono, la bussola non è calibrata oppure l’app usa il nord magnetico invece del nord geografico. Togli la custodia, allontanati dal metallo e controlla che l’app abbia accesso alla posizione.
+- [Kenapa kompas kiblat di telefon tidak tepat?](https://qiblacompass.web.app/ms/kompas-kiblat-tidak-tepat/): Biasanya ada magnet berhampiran telefon, kompas belum ditentukur atau akses lokasi belum dibenarkan. Beza utara magnet dengan utara benar di Malaysia sangat kecil, kurang daripada 1 darjah. Tanggalkan sarung telefon, jauhi logam dan tentukur semula kompas.
+- [Por que a bússola da Qibla aponta para o lado errado?](https://qiblacompass.web.app/pt/bussola-qibla-aponta-errado/): Em geral há um ímã perto do celular, a bússola não está calibrada ou o app usa o norte magnético em vez do norte verdadeiro. Em São Paulo, só esse último erro chega a 22 graus. Tire a capinha, afaste-se de metal e libere a localização.
+- [Почему компас киблы показывает неправильно?](https://qiblacompass.web.app/ru/kompas-kibly-pokazyvaet-nepravilno/): Чаще всего рядом с телефоном есть магнит, компас не откалиброван или приложение берёт магнитный север вместо истинного. В Москве одна эта ошибка составляет 12 градусов. Снимите чехол, отойдите от металла и разрешите доступ к геопозиции.
 
 ## Facts
 

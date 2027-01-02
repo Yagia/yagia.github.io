@@ -45,9 +45,11 @@ def move(page, site):
         return '"' + ('' if s == site and not m[1] else host(s)) + q
     return LINK.sub(one, page)
 
+LANGS = {x: set() for x in SITES}   # languages that have a home page, filled by build.py
 def head(site, title, desc, url, lang, alts, image, ld, app_id, names, home=False):
     links = ''.join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">\n' for l, p in alts)
     if alts: links += f'<link rel="alternate" hreflang="x-default" href="{BASE}{alts[0][1]}">\n'
+    start = pre(site, lang) if lang in LANGS[site] else '/'
     langs = ''.join(f'<li><a href="{p}" hreflang="{l}" lang="{l}">{names[l]}</a></li>' for l, p in alts if l != lang)
     return f'''<!doctype html>
 <html lang="{lang}"{' dir="rtl"' if lang in ('ar', 'fa', 'ur') else ''}>
@@ -72,7 +74,7 @@ def head(site, title, desc, url, lang, alts, image, ld, app_id, names, home=Fals
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>
 </head>
 <body>
-<header class="bar"><div><a class="brand" href="{pre(site, lang)}"><img src="/icon.png" alt="" width="36" height="36">{e(brand(site, lang))}</a>{f'<details class="langs"><summary>{names[lang]}</summary><ul>{langs}</ul></details>' if langs else ''}</div></header>
+<header class="bar"><div><a class="brand" href="{start}"><img src="/icon.png" alt="" width="36" height="36">{e(brand(site, lang))}</a>{f'<details class="langs"><summary>{names[lang]}</summary><ul>{langs}</ul></details>' if langs else ''}</div></header>
 <main{'' if home else ' class="article"'}>
 '''
 

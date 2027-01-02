@@ -10,12 +10,36 @@
 - [Reproductor IPTV para listas M3U y Xtream Codes (Español)](https://yagia-iptv.web.app/es/)
 - [Player IPTV para listas M3U e Xtream Codes (Português)](https://yagia-iptv.web.app/pt/)
 - [M3UとXtream Codes対応のIPTVプレーヤー (日本語)](https://yagia-iptv.web.app/ja/)
+- [IPTV Player für M3U und Xtream Codes (Deutsch)](https://yagia-iptv.web.app/de/)
+- [IPTV Player για M3U και Xtream Codes (Ελληνικά)](https://yagia-iptv.web.app/el/)
+- [Lecteur IPTV pour listes M3U et Xtream Codes (Français)](https://yagia-iptv.web.app/fr/)
+- [IPTV Player za M3U i Xtream Codes (Hrvatski)](https://yagia-iptv.web.app/hr/)
+- [Lettore IPTV per liste M3U e Xtream Codes (Italiano)](https://yagia-iptv.web.app/it/)
+- [M3U와 Xtream Codes를 위한 IPTV 플레이어 (한국어)](https://yagia-iptv.web.app/ko/)
+- [IPTV-speler voor M3U en Xtream Codes (Nederlands)](https://yagia-iptv.web.app/nl/)
+- [IPTV-spiller for M3U og Xtream Codes (Norsk)](https://yagia-iptv.web.app/nb/)
+- [Odtwarzacz IPTV do list M3U i Xtream Codes (Polski)](https://yagia-iptv.web.app/pl/)
+- [IPTV-spelare för M3U och Xtream Codes (Svenska)](https://yagia-iptv.web.app/sv/)
 - App Store, IPTV Player: Smart M3U, Xtream: https://apps.apple.com/app/id6761670598
 
 ## Questions
 
 - [Why is my IPTV playlist not loading?](https://yagia-iptv.web.app/iptv-playlist-not-loading/): Most often the link was copied with a space or a missing part, the subscription behind it has ended, or too many devices are using it at once. Paste the link into a browser first: if no file opens there, the problem is probably the link or the account.
 - [IPTV listesi neden açılmıyor?](https://yagia-iptv.web.app/tr/iptv-listesi-acilmiyor/): Çoğunlukla bağlantı boşlukla ya da eksik kopyalanmıştır, arkasındaki abonelik bitmiştir ya da aynı anda çok sayıda cihaz bağlıdır. Bağlantıyı önce tarayıcıya yapıştırın: orada dosya açılmıyorsa sorun büyük olasılıkla bağlantıda ya da hesaptadır.
+- [لماذا لا تعمل قائمة IPTV؟](https://yagia-iptv.web.app/ar/qaimat-iptv-la-tamal/): السبب في الغالب أن الرابط نُسخ مع مسافة أو ناقصًا، أو أن الاشتراك انتهى، أو أن أجهزة كثيرة تستخدمه في الوقت نفسه. ألصق الرابط أولًا في المتصفح: إذا لم يُفتح أي ملف هناك، فالمشكلة على الأرجح في الرابط أو الحساب.
+- [Warum lädt meine IPTV-Playlist nicht?](https://yagia-iptv.web.app/de/iptv-playlist-laedt-nicht/): Meist wurde der Link mit einem Leerzeichen oder unvollständig kopiert, das Abo dahinter ist abgelaufen oder zu viele Geräte nutzen es gleichzeitig. Füge den Link zuerst in einen Browser ein: Öffnet sich dort keine Datei, liegt es wahrscheinlich am Link oder am Zugang.
+- [Γιατί δεν φορτώνει η λίστα IPTV μου;](https://yagia-iptv.web.app/el/lista-iptv-den-fortonei/): Συνήθως ο σύνδεσμος αντιγράφηκε με κενό ή όχι ολόκληρος, η συνδρομή έληξε ή συνδέονται πολλές συσκευές ταυτόχρονα. Επικολλήστε πρώτα τον σύνδεσμο σε έναν browser: αν δεν ανοίξει εκεί κανένα αρχείο, το πρόβλημα είναι μάλλον στον σύνδεσμο ή στον λογαριασμό.
+- [¿Por qué no carga mi lista IPTV?](https://yagia-iptv.web.app/es/lista-iptv-no-carga/): Casi siempre el enlace se copió con un espacio o incompleto, la suscripción ha terminado o hay demasiados dispositivos conectados a la vez. Pega primero el enlace en un navegador: si allí no se abre ningún archivo, el problema está probablemente en el enlace o en la cuenta.
+- [Pourquoi ma playlist IPTV ne charge-t-elle pas ?](https://yagia-iptv.web.app/fr/playlist-iptv-ne-charge-pas/): Le plus souvent, le lien a été copié avec un espace ou une partie manquante, l’abonnement est terminé ou trop d’appareils l’utilisent en même temps. Collez d’abord le lien dans un navigateur : si aucun fichier ne s’ouvre, le problème vient sans doute du lien ou du compte.
+- [Zašto se moja IPTV lista ne učitava?](https://yagia-iptv.web.app/hr/iptv-lista-se-ne-ucitava/): Najčešće je poveznica kopirana s razmakom ili nepotpuna, pretplata iza nje istekla je ili je istodobno koristi previše uređaja. Poveznicu prvo zalijepite u preglednik: ako se ondje ne otvori nijedna datoteka, problem je vjerojatno u poveznici ili računu.
+- [Perché la mia lista IPTV non si carica?](https://yagia-iptv.web.app/it/lista-iptv-non-si-carica/): Di solito il link è stato copiato con uno spazio o incompleto, l’abbonamento è scaduto oppure troppi dispositivi lo usano insieme. Incolla prima il link in un browser: se lì non si apre nessun file, il problema è probabilmente nel link o nell’account.
+- [IPTVのプレイリストが読み込めないのはなぜ？](https://yagia-iptv.web.app/ja/iptv-playlist-yomikomenai/): 多いのは、URLに空白が入った、途中で切れた、契約が終了した、同時に使う端末が多すぎる、の4つです。まずURLをブラウザに貼り付けてください。そこでファイルが開かなければ、URLかアカウントに原因がある可能性が高いです。
+- [IPTV 재생목록이 안 열리는 이유는 무엇인가요?](https://yagia-iptv.web.app/ko/iptv-playlist-an-yeollim/): 대부분 링크에 공백이 들어갔거나 일부가 빠졌거나, 이용권이 끝났거나, 동시에 접속한 기기가 너무 많기 때문입니다. 먼저 링크를 브라우저에 붙여 넣어 보세요. 거기서 파일이 열리지 않으면 링크나 계정에 문제가 있을 가능성이 큽니다.
+- [Hvorfor laster ikke IPTV-spillelisten min?](https://yagia-iptv.web.app/nb/iptv-spilleliste-laster-ikke/): Som regel er lenken kopiert med et mellomrom eller mangler en del, abonnementet bak den er utløpt, eller for mange enheter bruker den samtidig. Lim først lenken inn i en nettleser: Åpnes det ingen fil der, ligger feilen trolig i lenken eller kontoen.
+- [Waarom laadt mijn IPTV-playlist niet?](https://yagia-iptv.web.app/nl/iptv-playlist-laadt-niet/): Meestal is de link met een spatie of onvolledig gekopieerd, is het abonnement erachter verlopen of gebruiken te veel apparaten het tegelijk. Plak de link eerst in een browser: opent daar geen bestand, dan ligt het waarschijnlijk aan de link of het account.
+- [Dlaczego lista IPTV się nie ładuje?](https://yagia-iptv.web.app/pl/lista-iptv-nie-laduje-sie/): Najczęściej link skopiowano ze spacją albo nie w całości, skończył się abonament lub z listy korzysta naraz zbyt wiele urządzeń. Najpierw wklej link do przeglądarki: jeśli nie otworzy się tam żaden plik, problem leży prawdopodobnie w linku albo w koncie.
+- [Por que a minha lista IPTV não carrega?](https://yagia-iptv.web.app/pt/lista-iptv-nao-carrega/): Em geral o link foi copiado com um espaço ou incompleto, a assinatura acabou ou há aparelhos demais conectados ao mesmo tempo. Cole primeiro o link em um navegador: se nenhum arquivo abrir ali, o problema provavelmente está no link ou na conta.
+- [Varför laddas inte min IPTV-spellista?](https://yagia-iptv.web.app/sv/iptv-spellista-laddas-inte/): Oftast har länken kopierats med ett mellanslag eller saknar en del, abonnemanget bakom den har gått ut eller så används den på för många enheter samtidigt. Klistra först in länken i en webbläsare: öppnas ingen fil där ligger felet troligen i länken eller kontot.
 
 ## Facts
 

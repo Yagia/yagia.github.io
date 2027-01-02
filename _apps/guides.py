@@ -1,5 +1,5 @@
 """Question pages: one question, one page, the answer first. Tables are our own arithmetic or name their source."""
-import json, os
+import glob, json, os, runpy
 from math import atan2, cos, degrees, radians, sin, asin, sqrt
 KAABA = (21.422524, 39.826182)
 DECL = json.load(open(os.path.join(os.path.dirname(__file__), 'store/declination2027.json'), encoding='utf-8'))  # city: ((lat, lon), declination), World Magnetic Model 2025 for 2 Jan 2027, read from geomag.bgs.ac.uk
@@ -13,27 +13,53 @@ def km(la, lo):
     return 2 * 6371 * asin(sqrt(h))
 def table(head, rows):
     return ('table', head, rows)
-def qibla(l):
+# Cities of the English and Turkish tables. The other languages name their own in guides_i18n/<language>.py.
+WORLD = ('Istanbul', 'Berlin', 'London', 'Paris', 'New York', 'Chicago', 'Houston', 'Los Angeles', 'Toronto', 'Karachi', 'Delhi', 'Dhaka', 'Jakarta', 'Kuala Lumpur', 'Cairo', 'Casablanca', 'Lagos', 'Cape Town', 'Sydney')
+# decimal mark, thousands separator
+NUM = {'en': ('.', ','), 'ar': ('.', ''), 'tr': (',', '.'), 'de': (',', '.'), 'nl': (',', '.'), 'it': (',', '.'), 'pt': (',', '.'), 'id': (',', '.'), 'el': (',', '.'), 'bs': (',', '.'), 'es': (',', ''), 'pl': (',', ''), 'hr': (',', ''), 'sr': (',', ''), 'fr': (',', '\u202f'), 'ru': (',', '\xa0'), 'uk': (',', '\xa0'), 'sv': (',', '\xa0'), 'nb': (',', '\xa0')}
+def num(l, s):
+    d, t = NUM.get(l, ('.', ',')); return s.replace(',', '#').replace('.', d).replace('#', t)
+# units where they are not km, kbit/s, MB, GB, Mbit/s
+UNIT = {'ru': ('км', 'кбит/с', 'МБ', 'ГБ', 'Мбит/с'), 'ar': ('كم', 'كيلوبت/ث', 'ميجابايت', 'جيجابايت', 'ميجابت/ث'), 'hi': ('किमी', 'kbps', 'MB', 'GB', 'Mbps'), 'fr': ('km', 'kbit/s', 'Mo', 'Go', 'Mbit/s'), 'pl': ('km', 'kb/s', 'MB', 'GB', 'Mb/s'), **{l: ('km', 'kbps', 'MB', 'GB', 'Mbps') for l in ('es', 'pt', 'it', 'id', 'ms', 'ja', 'ko', 'zh-Hans', 'el')}}
+unit = lambda l: UNIT.get(l, ('km', 'kbit/s', 'MB', 'GB', 'Mbit/s'))
+# Words of the computed tables in English and Turkish.
+WORDS = {
+ ('qibla', 'en'): (('City', 'Qibla from true north', 'Compass deviation', 'Qibla on an uncorrected compass', 'Miss at Mecca if uncorrected'), ('E', 'W'), {c: c for c in WORLD}),
+ ('qibla', 'tr'): (('Şehir', 'Gerçek kuzeye göre kıble', 'Pusula sapması', 'Düzeltilmemiş pusulada kıble', 'Düzeltilmezse Mekke’de kayma'), ('D', 'B'), {c: TR.get(c, c) for c in WORLD}),
+ ('radio', 'en'): (('Stream', 'One hour', 'One hour a day for 30 days', 'Hours per GB'),),
+ ('radio', 'tr'): (('Yayın', 'Bir saat', 'Günde bir saat, 30 gün', '1 GB kaç saat'),),
+ ('iptv', 'en'): (('Picture', 'Stream speed, rule of thumb', 'Data per hour'), ('SD channel', 'HD channel', 'Full HD channel', '4K channel')),
+ ('iptv', 'tr'): (('Görüntü', 'Yayın hızı, yaklaşık', 'Saatte veri'), ('SD kanal', 'HD kanal', 'Full HD kanal', '4K kanal')),
+ ('bible', 'en'): (('What you read', 'Chapters'), '{} days', ('Whole Bible', 'Old Testament', 'New Testament', 'Four Gospels', 'Psalms'), ('1 every {} days', '1 every {} days')),
+ ('books', 'en'): (('Part', 'Books', 'Chapters', 'Days at 3 to 4 chapters a day'), ('Law: Genesis to Deuteronomy', 'History: Joshua to Esther', 'Poetry: Job to Song of Solomon', 'Major prophets: Isaiah to Daniel', 'Minor prophets: Hosea to Malachi', 'Gospels: Matthew to John', 'Acts', 'Letters: Romans to Jude', 'Revelation')),
+}
+def qibla(l, head=None, side=None, cities=None):
+    """cities: {name in declination2027.json: name on the page}"""
+    if not head: head, side, cities = WORDS['qibla', l]
     rows = []
-    for c, ((la, lo), d) in DECL.items():
-        if c == 'Jeddah': continue
-        q = bearing(la, lo); side = ('E', 'W') if l == 'en' else ('D', 'B')
-        rows.append((TR.get(c, c) if l == 'tr' else c, f'{q:.0f}°', f'{abs(d):.0f}° {side[d < 0]}' if abs(d) >= .5 else '0°', f'{(round(q) - round(d)) % 360}°', f'{6371 * asin(sin(km(la, lo) / 6371) * sin(radians(abs(d)))):,.0f} km'.replace(',', '.' if l == 'tr' else ',')))
-    return table(('City', 'Qibla from true north', 'Compass deviation', 'Qibla on an uncorrected compass', 'Miss at Mecca if uncorrected') if l == 'en' else ('Şehir', 'Gerçek kuzeye göre kıble', 'Pusula sapması', 'Düzeltilmemiş pusulada kıble', 'Düzeltilmezse Mekke’de kayma'), rows)
-def radio(l):
-    rows = [(f'{k} kbit/s', f'{k * 3600 / 8 / 1000:.0f} MB', f'{k * 3600 / 8 / 1e6 * 30:.1f} GB'.replace('.', ',' if l == 'tr' else '.'), f'{1e6 * 8 / k / 3600:.0f}') for k in (48, 64, 96, 128, 192, 320)]
-    return table(('Stream', 'One hour', 'One hour a day for 30 days', 'Hours per GB') if l == 'en' else ('Yayın', 'Bir saat', 'Günde bir saat, 30 gün', '1 GB kaç saat'), rows)
-def iptv(l):
-    rows = [(n[l == 'tr'], f'{m} Mbit/s', f'{int(m * 3600 / 8 / 100 + .5) / 10:.1f} GB'.replace('.', ',' if l == 'tr' else '.')) for n, m in ((('SD channel', 'SD kanal'), 2), (('HD channel', 'HD kanal'), 5), (('Full HD channel', 'Full HD kanal'), 8), (('4K channel', '4K kanal'), 25))]
-    return table(('Picture', 'Stream speed, rule of thumb', 'Data per hour') if l == 'en' else ('Görüntü', 'Yayın hızı, yaklaşık', 'Saatte veri'), rows)
-def bible():
-    W = [('Whole Bible', 1189), ('Old Testament', 929), ('New Testament', 260), ('Four Gospels', 89), ('Psalms', 150)]; D = (30, 90, 180, 365)
-    f = lambda c, d: f'{c / d:.1f}' if c / d >= .95 else f'1 every {d / c:.1f} days'.replace('.0', '')
-    return table(('What you read', 'Chapters', *[f'{d} days' for d in D]), [(n, str(c), *[f(c, d) for d in D]) for n, c in W])
-def books():
-    B = [('Law: Genesis to Deuteronomy', 5, 187), ('History: Joshua to Esther', 12, 249), ('Poetry: Job to Song of Solomon', 5, 243), ('Major prophets: Isaiah to Daniel', 5, 183), ('Minor prophets: Hosea to Malachi', 12, 67), ('Gospels: Matthew to John', 4, 89), ('Acts', 1, 28), ('Letters: Romans to Jude', 21, 121), ('Revelation', 1, 22)]
-    assert sum(b[1] for b in B) == 66 and sum(b[2] for b in B) == 1189
-    return table(('Part', 'Books', 'Chapters', 'Days at 3 to 4 chapters a day'), [(n, str(k), str(c), str(round(c * 365 / 1189))) for n, k, c in B])
+    for c, name in cities.items():
+        (la, lo), d = DECL[c]; q = bearing(la, lo)
+        rows.append((name, f'{q:.0f}°', f'{abs(d):.0f}° {side[d < 0]}' if abs(d) >= .5 else '0°', f'{(round(q) - round(d)) % 360}°', num(l, f'{6371 * asin(sin(km(la, lo) / 6371) * sin(radians(abs(d)))):,.0f}') + ' ' + unit(l)[0]))
+    return table(head, rows)
+def radio(l, head=None):
+    _, kbit, mb, gb, _ = unit(l)
+    return table(head or WORDS['radio', l][0], [(f'{k} {kbit}', f'{k * 3600 / 8 / 1000:.0f} {mb}', num(l, f'{k * 3600 / 8 / 1e6 * 30:.1f}') + ' ' + gb, f'{1e6 * 8 / k / 3600:.0f}') for k in (48, 64, 96, 128, 192, 320)])
+def iptv(l, head=None, names=None):
+    if not head: head, names = WORDS['iptv', l]
+    return table(head, [(n, f'{m} {unit(l)[4]}', num(l, f'{int(m * 3600 / 8 / 100 + .5) / 10:.1f}') + ' ' + unit(l)[3]) for n, m in zip(names, (2, 5, 8, 25))])
+def bible(l='en', head=None, days=None, names=None, every=None):
+    """every: 'one chapter every {} days' for a whole number and for a fraction"""
+    if not head: head, days, names, every = WORDS['bible', l]
+    D = (30, 90, 180, 365)
+    def f(c, d):
+        if c / d >= .95: return num(l, f'{c / d:.1f}')
+        n = f'{d / c:.1f}'.replace('.0', ''); return every['.' in n].replace('{}', num(l, n))
+    return table((*head, *[days.replace('{}', str(d)) for d in D]), [(n, num(l, f'{c:,}') if l != 'en' else str(c), *[f(c, d) for d in D]) for n, c in zip(names, (1189, 929, 260, 89, 150))])
+def books(l='en', head=None, names=None):
+    if not head: head, names = WORDS['books', l]
+    B = [(5, 187), (12, 249), (5, 243), (5, 183), (12, 67), (4, 89), (1, 28), (21, 121), (1, 22)]
+    assert sum(b[0] for b in B) == 66 and sum(b[1] for b in B) == 1189 and len(names) == len(B)
+    return table(head, [(n, str(k), str(c), str(round(c * 365 / 1189))) for n, (k, c) in zip(names, B)])
 
 # slug of the app, then per language: (path, title, description, h1, answer, [blocks], faq). Blocks: str = paragraph, ('h', text), ('ol'|'ul', [..]), table(..)
 GUIDES = [
@@ -110,3 +136,15 @@ GUIDES = [
   ('h', 'Bir yapımın kaybolmasının üç nedeni'), table(('Neden', 'Gördüğünüz', 'Ne yapmalı'), [('Lisans bitti', 'Ülkenizde kimse göremez', 'Başka platform, kiralama ya da satın alma'), ('Yurt dışındasınız', 'Yolculukta yok, evde var', 'Platform izin veriyorsa çıkmadan indirin'), ('Yaş sınırı olan profil', 'Yalnız bir profilde yok', 'Yetişkin profiliyle bakın')])],
  [('Bir film neden bir ülkede var, öbüründe yok?', 'Haklar ülke ülke satılır. Aynı film Almanya’da bir platformda, Türkiye’de başka bir platformda olabilir.'), ('Film geri gelir mi?', 'Çoğu zaman evet. Sözleşmeler yenilendikçe yapımlar platformlar arasında dolaşır, ama tarihler çok önceden açıklanmaz.'), ('Satın aldığım film de kaybolur mu?', 'Satın alınan film genellikle kitaplığınızda kalır, ama bu, mağazanın koşullarına bağlıdır. İndirmeye izin varsa cihazınızda bir kopya tutun.')])}),
 ]
+
+# The other languages: guides_i18n/<language>.py holds G = {slug of the app: (path, title, description, h1, answer, [blocks], faq)}.
+# A block ('qibla' | 'radio' | 'iptv' | 'bible' | 'books', words...) becomes the computed table with the words of that language.
+CALC = {'qibla': qibla, 'radio': radio, 'iptv': iptv, 'bible': bible, 'books': books}
+for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'guides_i18n/*.py'))):
+    lang = os.path.basename(f)[:-3]
+    if lang == 'ui': continue
+    texts = runpy.run_path(f)['G']
+    for slug, t in GUIDES:
+        if slug in texts:
+            path, title, desc, h1, answer, blocks, faq = texts[slug]
+            t[lang] = (path, title, desc, h1, answer, [CALC[b[0]](lang, *b[1:]) if b[0] in CALC else b for b in blocks], faq)

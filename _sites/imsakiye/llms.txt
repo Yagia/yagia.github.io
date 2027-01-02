@@ -15,6 +15,10 @@
 - [Ramadan 2027: Horaires Prière (Français)](https://imsakiye.web.app/fr/)
 - [Horário Oração: Alcorão, Qibla (Português)](https://imsakiye.web.app/pt/)
 - [Ramadan 2027: Waktu Solat (Bahasa Melayu)](https://imsakiye.web.app/ms/)
+- [Namaz Vaxtı: Ramazan 2027 (Azərbaycanca)](https://imsakiye.web.app/az/)
+- [Vaktija: Ramazan 2027 (Bosanski)](https://imsakiye.web.app/bs/)
+- [Takvimi: Ramazani 2027 (Shqip)](https://imsakiye.web.app/sq/)
+- [Namoz Vaqti: Ramazon 2027 (Oʻzbekcha)](https://imsakiye.web.app/uz/)
 - App Store, Ramadan 2027: Prayer Times: https://apps.apple.com/app/id1508874827
 
 ## Ramadan 2027 timetables (Fajr and iftar for every day, by city)

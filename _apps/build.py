@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import content as C
 import content2 as C2
 import qibla
+import content_i18n
 import ramadan
 import sites as S
 
@@ -40,6 +41,8 @@ UI = {
  'da':('Hent i App Store','Spørgsmål og svar','Privatlivspolitik','Alle apps'),
  'bs':('Preuzmi u App Storeu','Pitanja i odgovori','Politika privatnosti','Sve aplikacije'),
 }
+from guides_i18n import ui
+NAMES = ui.NAMES | content_i18n.NAMES | NAMES; UI = ui.UI | content_i18n.UI | UI
 NAMES['nb'], UI['nb'] = NAMES['no'], UI['no']
 TF = 'https://www.termsfeed.com/live/'
 APPS = [
@@ -78,9 +81,9 @@ def calm(x, l):
 
 def pages(a):
     if 'text' in a:
-        return {l: dict(title=t[0], desc=t[1], h1=t[2], lead=t[3], body='<ul class="facts">\n' + ''.join(f'<li>{e(x)}</li>\n' for x in t[4]) + '</ul>' + (a['extra'](l, e) if 'extra' in a else ''), faq=t[5]) for l, t in a['text'].items()}
+        return {l: dict(title=t[0], desc=t[1], h1=t[2], lead=t[3], body='<ul class="facts">\n' + ''.join(f'<li>{e(x)}</li>\n' for x in t[4]) + '</ul>' + (a['extra'](l, e) if 'extra' in a else ''), faq=t[5]) for k, t in a['text'].items() for l in ['nb' if k == 'no' else k]}
     out = {}
-    for l, s in json.load(open(f"_apps/store/{a['store']}.json", encoding='utf-8')).items():
+    for l, s in {**json.load(open(f"_apps/store/{a['store']}.json", encoding='utf-8')), **content_i18n.STORE.get(a['store'], {})}.items():
         parts, lead = [], None
         for block in re.split(r'\n\s*\n', s['description'].strip()):
             lines = [x.strip() for x in block.split('\n') if x.strip() and not re.search(r'https?://', x)]
@@ -162,12 +165,12 @@ for slug, t in GUIDES.items():
     for l, x in t.items(): S.GUIDE[x[0]] = site, S.pre(site, l) + x[0].split('/')[2] + '/'
 # Card text on a question page where the store text is cut off or speaks in another tone.
 CARD = {('patmos-bible', 'en'): 'Read and listen to the King James Version and 1,500+ other translations, offline too, and watch one-minute Bible stories.',
-        ('sinefilm', 'tr'): 'Aradığınız film ya da dizinin hangi platformda olduğunu görün. İzlediklerinizi işaretleyin, puanlayın, listenizi oluşturun.'}
+        ('sinefilm', 'tr'): 'Aradığınız film ya da dizinin hangi platformda olduğunu görün. İzlediklerinizi işaretleyin, puanlayın, listenizi oluşturun.', **ui.CARD}
 def block(b):
     if isinstance(b, str): return f'<p>{e(b)}</p>\n'
     if b[0] == 'h': return f'<h2>{e(b[1])}</h2>\n'
     if b[0] in ('ol', 'ul'): return f'<{b[0]}>' + ''.join(f'<li>{e(x)}</li>' for x in b[1]) + f'</{b[0]}>\n'
-    return f'<div class="scroll{" text" if any(len(c) > 30 for r in b[2] for c in r) else ""}"><table>\n<thead><tr>' + ''.join(f'<th scope="col">{e(c)}</th>' if c else '<td></td>' for c in b[1]) + '</tr></thead>\n<tbody>\n' + ''.join('<tr>' + ''.join(f'<th scope="row">{e(c)}</th>' if i == 0 else f'<td>{e(c)}</td>' for i, c in enumerate(r)) + '</tr>\n' for r in b[2]) + '</tbody></table></div>\n'
+    return f'<div class="scroll{" text" if any(len(c) + sum(x > "⺀" for x in c) > 30 for r in b[2] for c in r) else ""}"><table>\n<thead><tr>' + ''.join(f'<th scope="col">{e(c)}</th>' if c else '<td></td>' for c in b[1]) + '</tr></thead>\n<tbody>\n' + ''.join('<tr>' + ''.join(f'<th scope="row">{e(c)}</th>' if i == 0 else f'<td>{e(c)}</td>' for i, c in enumerate(r)) + '</tr>\n' for r in b[2]) + '</tbody></table></div>\n'
 
 def pictures(a, l):
     """[(address, file)] of the store pictures for a page in language l."""
@@ -185,6 +188,8 @@ def ask(a, l):
     g = GUIDES.get('qibla-compass' if a['slug'] == 'mecca-finder' else a['slug'], {}).get(l)
     return [(g[0], g[3], g[2], l)] if g else []
 
+for a in APPS:
+    if a['slug'] in S.HOME and not S.HOME[a['slug']][1]: S.LANGS[S.HOME[a['slug']][0]] |= set(pages(a))
 import imsakiye
 SISTER = {'mecca-finder': 'qibla-compass', 'qibla-compass': 'mecca-finder'}
 for a in APPS:
@@ -252,14 +257,14 @@ for slug, t in guides.GUIDES:
     a = next(x for x in APPS if x['slug'] == slug); alts = [(l, x[0]) for l, x in t.items()] if len(t) > 1 else []
     icon = f'/apps/{slug}/icon.jpg'
     for l, (u, title, desc, h1, answer, blocks, faq) in t.items():
-        p = pages(a)[l]; btn, qa, priv, allapps = UI[l]; faq = [(h1, answer)] + faq
+        P = pages(a); al = l if l in P else a.get('root', 'en'); p = P[al]; btn, qa, priv, allapps = UI[l]; faq = [(h1, answer)] + faq   # al: the app page to link, in the root language if the app does not speak l
         graph = [{'@type': 'Article', 'headline': h1, 'description': desc, 'url': BASE + u, 'mainEntityOfPage': BASE + u, 'inLanguage': l, 'image': BASE + icon, 'datePublished': '2027-01-02', 'dateModified': TODAY, 'author': author, 'publisher': author, 'about': {'@type': 'MobileApplication', '@id': f'{BASE}/apps/{slug}/#app', 'name': a['name']}},
-                 {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': S.brand(S.HOME[slug][0], l), 'item': BASE + path(a, l)}, {'@type': 'ListItem', 'position': 2, 'name': h1, 'item': BASE + u}]},
+                 {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': S.brand(S.HOME[slug][0], al), 'item': BASE + path(a, al)}, {'@type': 'ListItem', 'position': 2, 'name': h1, 'item': BASE + u}]},
                  {'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': x}} for q, x in faq]}]
         s = head(title, desc, u, l, alts, icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'])
         s += f'<h1>{e(h1)}</h1>\n<p class="lead">{e(answer)}</p>\n' + ''.join(map(block, blocks)) + f'<h2>{e(qa)}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(x)}</p>\n' for q, x in faq[1:])
-        s += f'<section class="card"><img src="{icon}" alt="" width="64" height="64"><div><p>{e(CARD.get((a["slug"], l), p["desc"]))}</p><p><a class="button" href="{path(a, l)}">{e(p["h1"])}</a> <a class="button" href="{store(a)}">{e(btn)}</a></p></div></section>\n<footer>\n'
-        s += ''.join(f'<p><a href="{x[0]}" hreflang="{k}" lang="{k}">{e(x[3])}</a></p>\n' for k, x in t.items() if k != l)
+        s += f'<section class="card"><img src="{icon}" alt="" width="64" height="64"><div><p>{e(CARD.get((a["slug"], l), p["desc"]))}</p><p><a class="button" href="{path(a, al)}">{e(p["h1"])}</a> <a class="button" href="{store(a)}">{e(btn)}</a></p></div></section>\n<footer>\n'
+        if len(t) > 1: s += '<p>' + ' · '.join(f'<a href="{x[0]}" hreflang="{k}" lang="{k}">{NAMES[k]}</a>' for k, x in t.items() if k != l) + '</p>\n'
         s += f'<p>' + (f'<a href="{a["privacy"]}">{e(priv)}</a> · ' if a.get('privacy') else '') + f'<a href="/apps/">{e(allapps)}</a></p>\n</footer>\n</main>\n</body>\n</html>\n'
         write(u, s); sitemap.append((u, alts))
 
