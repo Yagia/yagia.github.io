@@ -15,4 +15,3 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://yagia.github.io/sitemap.xml
-Sitemap: https://yagia.github.io/supptempo/sitemap.xml

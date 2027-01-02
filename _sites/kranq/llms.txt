@@ -1,0 +1,32 @@
+# Kranq
+
+> Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages.
+
+## App
+
+- [Kranq: AI Car Mechanic & OBD2 (English)](https://kranq.web.app/)
+- [Kranq: AI Car Mechanic & OBD2 (English (UK))](https://kranq.web.app/en-GB/)
+- [Kranq: Araç Arıza Tespit, OBD2 (Türkçe)](https://kranq.web.app/tr/)
+- [Kranq: KI Auto-Diagnose & OBD2 (Deutsch)](https://kranq.web.app/de/)
+- [Kranq: Diagnostic Auto IA OBD2 (Français)](https://kranq.web.app/fr/)
+- [Kranq: Diagnosi Auto IA & OBD2 (Italiano)](https://kranq.web.app/it/)
+- [Kranq: Diagnosis Coche y OBD2 (Español)](https://kranq.web.app/es/)
+- [Kranq: Diagnóstico Auto y OBD2 (Español (México))](https://kranq.web.app/es-MX/)
+- [Kranq: Diagnóstico Automotivo (Português)](https://kranq.web.app/pt/)
+- [Kranq: كشف أعطال السيارات OBD2 (العربية)](https://kranq.web.app/ar/)
+- [Kranq: 車の故障診断AI・警告灯・異音・OBD2 (日本語)](https://kranq.web.app/ja/)
+- [Kranq: 자동차 고장 진단 AI·경고등·OBD2 (한국어)](https://kranq.web.app/ko/)
+- App Store, Kranq: AI Car Mechanic & OBD2: https://apps.apple.com/app/id6850888691
+
+## Facts
+
+### Kranq: AI Car Mechanic & OBD2
+
+- Can I drive with the check engine light on? If the light is steady and the car drives normally, you can usually drive carefully to a shop, but have it checked soon. If it flashes, slow down and stop as soon as it is safe: driving on can damage the engine and the catalytic converter. A red warning for oil pressure, engine temperature or brakes means stop now.
+- Do I need an OBD2 reader to use Kranq? No. You tap the symptoms, answer short questions and add photos or the sound of your engine. If you have a Bluetooth LE OBD2 reader, Kranq can also use the fault codes and live values from your car. Not every reader and not every car works.
+- Is Kranq free? It is free to download. The first result for your own car is free: which area, how urgent and a price range. The full report is a paid one-time analysis or part of the Pro subscription. The App Store shows the price for your country before you pay.
+- How reliable is the result? It is an estimate, not a final diagnosis. Each likely cause has a probability. When the signs do not point to one cause, Kranq says so and tells you what to check first. It does not replace a mechanic.
+- Can Kranq help me check a used car before I buy it? Yes. The Car Check-Up asks for up to 8 guided photos and 9 short answers, and shows for 10 places whether there is a problem, something to have looked at, or nothing seen. It is not an official inspection and never says that a car is safe.
+- Is my repair quote too high? Take a photo of the quote or the bill. Kranq compares each item with estimated repair prices for your country. This works in the 15 countries for which Kranq has its own prices, including the USA.
+- What happens to my photos and answers? Your car details, answers, photos and engine sound are sent to OpenAI for the analysis. Kranq does not ask for your name or e-mail. You can delete your account and its data in the app.
+

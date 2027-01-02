@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Builds yagia.github.io (this folder) and the sites of the six apps in _sites/. Run from the repository root: python3 _apps/build.py"""
+"""Builds yagia.github.io (this folder) and the sites of the apps in _sites/. Run from the repository root: python3 _apps/build.py"""
 import datetime, glob, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import content as C
 import content2 as C2
+import klarbeleg
 import qibla
 import content_i18n
 import ramadan
@@ -51,12 +52,13 @@ APPS = [
  dict(slug='ramadan-prayer-times', id=1508874827, name='Ramadan 2027: Prayer Times', cat='LifestyleApplication', ios='15.0', store='ramadan', faq=C.RAMADAN_FAQ, shots=4, privacy=TF+'c8dfd31a-1fef-4e77-864c-9db4821c043e', short='Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account.'),
  dict(slug='qibla-compass', id=6446994772, name='Qibla Compass - Direction Find', cat='UtilitiesApplication', ios='15.0', text=qibla.TEXT, extra=qibla.table, shots=4, privacy='https://www.freeprivacypolicy.com/live/e9fb92d9-4e9f-4954-a74b-34c695fc4db7', short='Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account.'),
  dict(slug='patmos-bible', id=6755334476, name='Patmos: Holy Bible Audio & KJV', cat='ReferenceApplication', ios='15.0', store='patmos', faq=C.PATMOS_FAQ, shots=4, privacy=BASE+'/holybible/privacy/', short='Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans.'),
- dict(slug='holy-quran-english', id=6472057204, name='The Holy Quran: Listen English', cat='ReferenceApplication', ios='10.0', text=C.QURAN, shots=0, short='Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad.'),
+ dict(slug='holy-quran-english', id=6472057204, name='The Holy Quran English Audio', cat='ReferenceApplication', ios='15.0', text=C.QURAN, shots=0, short='Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad.'),
  dict(slug='yagia-radio', id=1542085235, name='Yagia Radio - FM & AM Stations', cat='MusicApplication', ios='15.0', text=C.RADIO, shots=0, privacy=TF+'5e22900e-47ad-4c40-9f0c-069524457ef2', short='Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer.'),
  dict(slug='iptv-player', id=6761670598, name='IPTV Player: Smart M3U, Xtream', cat='MultimediaApplication', ios='16.0', text=C.IPTV, shots=0, short='Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included.'),
- dict(slug='wallpapers-4k', id=1544306914, name='Art Wallpapers HD: Lock Screen', cat='UtilitiesApplication', ios='15.0', text=C.WALL4K, shots=0, privacy=TF+'65714e71-bf4f-4434-80a1-dcf48a19e47a', short='12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day.'),
- dict(slug='anime-wallpaper', id=6758163402, name='Japanese Wallpapers: Ukiyo-e', cat='EntertainmentApplication', ios='15.0', text=C.ANIME, shots=0, privacy=TF+'1924800a-1144-4bc8-b939-12044bd703a5', short='Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day.'),
+ dict(slug='wallpapers-4k', id=1544306914, name='Art Wallpapers HD: Lock Screen', cat='UtilitiesApplication', ios='15.0', text=C.WALL4K, art=['The Artist’s Garden at Vétheuil, Claude Monet', 'Vase of Flowers, Odilon Redon', 'Orchid Blossoms, Martin Johnson Heade', 'Jerusalem Artichoke Flowers, Claude Monet', 'Poppies, Isles of Shoals, Childe Hassam'], privacy=TF+'65714e71-bf4f-4434-80a1-dcf48a19e47a', short='12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day.'),
+ dict(slug='anime-wallpaper', id=6758163402, name='Japanese Wallpapers: Ukiyo-e', cat='EntertainmentApplication', ios='15.0', text=C.ANIME, art=['Asakusa Kinryūzan Temple, Tsuchiya Kōitsu', 'Tokyo Views: Ducks, Tsuchiya Kōitsu', 'Eight Scenes of Cherry Blossom: Arashiyama, Yoshida Hiroshi', 'Dancing Fox, Ohara Koson', 'Sudden Shower over Shin-Ōhashi Bridge and Atake, Utagawa Hiroshige'], privacy=TF+'1924800a-1144-4bc8-b939-12044bd703a5', short='Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day.'),
  dict(slug='vibrator', id=1544076802, name='Vibrator: Vibrating Massager', cat='UtilitiesApplication', ios='16.0', text=C.VIBRATOR, shots=4, local_shots=True, privacy=BASE+'/vibrator/privacy.html', short='Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself.'),
+ dict(slug='klarbeleg', id=6849450722, shop='de/', name='Klarbeleg: E-Rechnung öffnen', cat='BusinessApplication', ios='17.0', text=klarbeleg.TEXT, support='https://klarbeleg.web.app/support/', privacy='https://klarbeleg.web.app/privacy/', short='Opens German e-invoices (XRechnung, ZUGFeRD) as readable invoices.'),
  dict(slug='mecca-finder', id=6471604928, name='Qibla Compass: Mecca Finder', cat='UtilitiesApplication', ios='14.0', text=C2.QIBLA2, shots=1, short='Qibla finder with one arrow that turns green, with a vibration, when you face the Kaaba.'),
  dict(slug='quran-tafsir', id=6758482829, name='Quran: Read, Listen & Tafsir', cat='ReferenceApplication', ios='15.0', text=C2.QURANAPP, shots=4, privacy=TF+'83091cbb-d0b3-417d-bfc9-a58376c6c43e', short='The Quran by surah, juz, hizb or manzil, with translations in 48 languages, recitation and tafsir.'),
  dict(slug='kuran-meali', root='tr', id=6472047686, name='Kur\'an-ı Kerim Türkçe Meali', cat='ReferenceApplication', ios='10.0', text=C2.MEAL, shots=3, short='The Turkish meaning of all 114 surahs, read aloud. In Turkish.'),
@@ -64,10 +66,10 @@ APPS = [
  dict(slug='haberkopter', root='tr', id=1462407259, name='Haberkopter', cat='NewsApplication', ios='9.0', text=C2.HABER, shots=0, short='Turkish news by category: breaking news, sports, economy, culture and health. In Turkish.'),
 ]
 # Pages that already exist on the site and belong in the sitemap.
-EXISTING = ['/', '/klarbeleg/', '/klarbeleg/support/', '/molo/support/', '/supptempo/']
+EXISTING = ['/', '/molo/support/']
 
 def path(a, l): return f"/apps/{a['slug']}/" + ('' if l == a.get('root', 'en') else l + '/')
-def store(a): return f"https://apps.apple.com/app/id{a['id']}"
+def store(a): return f"https://apps.apple.com/{a.get('shop', '')}app/id{a['id']}"
 def cut(s, n):
     s = ' '.join(s.split())
     return s if len(s) <= n else s[:n - 1].rsplit(' ', 1)[0].rstrip(',;:–-') + '…'
@@ -199,15 +201,15 @@ for a in APPS:
         p = P[l]; u = path(a, l); btn, qa, priv, allapps = UI[l]
         app = {'@type': 'MobileApplication', '@id': f"{BASE}/apps/{a['slug']}/#app", 'name': a['name'], 'description': p['desc'], 'operatingSystem': f"iOS {a['ios']} or later", 'applicationCategory': a['cat'], 'url': BASE + u, 'inLanguage': l, 'image': BASE + icon, 'downloadUrl': store(a), 'installUrl': store(a), 'sameAs': store(a), 'author': author, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}
         shots = pictures(a, l)
-        if shots: app['screenshot'] = [BASE + x for x, _ in shots]
-        img = lambda n, width, more='': f'<img src="{shots[n][0]}" alt="{e(a["name"])}, {n + 1}" width="{width}" height="{height(shots[n][1], width)}"{more}>'
-        strip = lambda first: '<div class="shots">' + ''.join(img(n, 230, ' loading="lazy"') for n in range(first, len(shots))) + '</div>\n' if len(shots) > first else ''
+        if shots and 'art' not in a: app['screenshot'] = [BASE + x for x, _ in shots]
+        img = lambda n, width, more='': f'<img src="{shots[n][0]}" alt="{e(a["art"][n] if "art" in a else a["name"] + f", {n + 1}")}" width="{width}" height="{height(shots[n][1], width)}"{more}>'
+        strip = lambda first: '<div class="shots">' + ''.join((f'<figure>{img(n, 230, " loading=" + chr(34) + "lazy" + chr(34))}<figcaption lang="en">{e(a["art"][n])}</figcaption></figure>' if 'art' in a else img(n, 230, ' loading="lazy"')) for n in range(first, len(shots))) + '</div>\n' if len(shots) > first else ''
         button = f'<p><a class="button" href="{store(a)}">{e(btn)}</a></p>'
         crumbs = [] if site and not S.HOME[a['slug']][1] else [{'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': S.brand(site, l) if site else 'Apps', 'item': S.host(site) + S.pre(site, l) if site else BASE + '/apps/'}, {'@type': 'ListItem', 'position': 2, 'name': p['h1'], 'item': BASE + u}]}]
         graph = [app, *crumbs]
         if site and S.where(u)[1] == '/': graph.append({'@type': 'WebSite', '@id': S.host(site) + '/#site', 'url': S.host(site) + '/', 'name': S.SITES[site]['name'], 'alternateName': S.SITES[site]['other'], 'inLanguage': l, 'publisher': author})
         if p['faq']: graph.append({'@type': 'FAQPage', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': t}} for q, t in p['faq']]})
-        s = head(p['title'], p['desc'], u, l, alts, icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'], True)
+        s = head(p['title'], p['desc'], u, l, alts, f"/apps/{a['slug']}/og.jpg" if os.path.exists(f"_apps/assets/{a['slug']}/og.jpg") else icon, {'@context': 'https://schema.org', '@graph': graph}, a['id'], True)
         faq = f'<h2>{e(qa)}</h2>\n' + ''.join(f'<h3>{e(q)}</h3>\n<p>{e(t)}</p>\n' for q, t in p['faq']) if p['faq'] else ''
         if site:
             s += f'<section class="hero"><div><div><h1>{e(p["h1"].replace(" - ", ": "))}</h1>\n<p class="lead">{e(p["lead"])}</p>\n{button}\n<small><bdi dir="ltr">iPhone · iOS {a["ios"].removesuffix(".0")}+</bdi></small></div>' + (f'<div class="peek">{img(0, 300)}</div>' if shots else '') + '</div></section>\n<div class="wrap">\n'
@@ -221,7 +223,7 @@ for a in APPS:
             other = next(x for x in APPS if x['slug'] == SISTER[a['slug']]); o = pages(other); k = l if l in o else 'en'
             s += f'<p><a href="{path(other, k)}" hreflang="{k}">{e(o[k]["h1"])}</a></p>\n'
         if len(order) > 1: s += '<p>' + ' · '.join(f'<a href="{path(a, x)}" hreflang="{x}" lang="{x}">{NAMES[x]}</a>' for x in order if x != l) + '</p>\n'
-        s += '<p>' + (f'<a href="{a["privacy"]}">{e(priv)}</a> · ' if a.get('privacy') else '') + f'<a href="/apps/">{e(allapps)}</a></p>\n</footer>\n' + ('</div>\n' if site else '') + '</main>\n</body>\n</html>\n'
+        s += '<p>' + (f'<a href="{a["support"]}">Support</a> · ' if a.get('support') else '') + (f'<a href="{a["privacy"]}">{e(priv)}</a> · ' if a.get('privacy') else '') + f'<a href="/apps/">{e(allapps)}</a></p>\n</footer>\n' + ('</div>\n' if site else '') + '</main>\n</body>\n</html>\n'
         write(u, s); sitemap.append((u, alts))
 
 import home
@@ -280,6 +282,11 @@ for u, title, desc, body, faq, src in imsakiye.pages(e):
     if u != '/imsakiye-2027/': graph.append({'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'İmsakiye 2027', 'item': BASE + '/imsakiye-2027/'}, {'@type': 'ListItem', 'position': 2, 'name': title, 'item': BASE + u}]})
     write(u, head(title, desc, u, 'tr', [], '/apps/ramadan-prayer-times/icon.jpg', {'@context': 'https://schema.org', '@graph': graph}, 1508874827) + body + '</main>\n</body>\n</html>\n'); sitemap.append((u, []))
 
+# Help and privacy policy of Klarbeleg: the app and the store link to them
+for x in ('support', 'privacy'): write(f'/klarbeleg/{x}/', open(f'_apps/klarbeleg/{x}.html', encoding='utf-8').read())
+put('_sites/klarbeleg/stil.css', open('_apps/klarbeleg/stil.css', encoding='utf-8').read())
+sitemap += [('/klarbeleg/support/', []), ('/klarbeleg/privacy/', [])]
+
 def sitemap_of(site):
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
     for p, alts in sitemap:
@@ -289,7 +296,7 @@ def sitemap_of(site):
 write('/sitemap.xml', sitemap_of(None))
 bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot']
 robots = 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\n' for b in bots) + 'Allow: /\n\n'
-write('/robots.txt', robots + f'Sitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/supptempo/sitemap.xml\n')
+write('/robots.txt', robots + f'Sitemap: {BASE}/sitemap.xml\n')
 at = lambda p: S.host(S.where(p)[0]) + S.where(p)[1]
 def facts(a):
     faq = (a['text'] if 'text' in a else {k: [v] for k, v in a['faq'].items()})[a.get('root', 'en')][-1]

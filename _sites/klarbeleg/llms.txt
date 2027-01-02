@@ -1,0 +1,22 @@
+# Klarbeleg
+
+> Opens German e-invoices (XRechnung, ZUGFeRD) as readable invoices.
+
+## App
+
+- [XML-Rechnung bekommen? So öffnen Sie sie auf dem iPhone (Deutsch)](https://klarbeleg.web.app/)
+- [Got a German XML invoice? Open it on your iPhone (English)](https://klarbeleg.web.app/en/)
+- App Store, Klarbeleg: E-Rechnung öffnen: https://apps.apple.com/de/app/id6849450722
+
+## Facts
+
+### Klarbeleg: E-Rechnung öffnen
+
+- How do I open an XRechnung? An XRechnung is an XML file without a visible invoice. You need a program that shows the data as an invoice. On iPhone and iPad, open the attachment with Klarbeleg through Share or Open in.
+- What is the difference between XRechnung and ZUGFeRD? An XRechnung consists of XML data only. ZUGFeRD is a PDF file that also contains the same data as XML. From the profile EN 16931 upwards, both count as e-invoices. A plain PDF is not an e-invoice.
+- Do small businesses in Germany have to accept e-invoices? Yes. Since 1 January 2025 all businesses based in Germany must be able to receive e-invoices, including small businesses (Kleinunternehmer). Small businesses under § 19 UStG do not have to issue them.
+- When do I have to send e-invoices in Germany? From 1 January 2027 between businesses in Germany if your turnover in the previous year was above 800,000 euros. From 1 January 2028 for everyone else. Exceptions include invoices up to 250 euros and small businesses (Kleinunternehmer).
+- What is free? Opening, reading and checking e-invoices is free without limit. Filing with a seal is free for 3 documents a month.
+- Are my invoices uploaded? No. Klarbeleg works on your device. Your invoices are not uploaded to our servers, and you do not need an account.
+- Does Klarbeleg replace a tax adviser? No. The check report is a plausibility check, not an official validation and not tax advice.
+

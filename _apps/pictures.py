@@ -3,6 +3,7 @@
     python3 _apps/pictures.py <app slug> [...]        (needs Pillow)
 
 Radio: the pictures with an album cover and song lyrics are left out. SineFilm's pictures come from the SineFilm repository (docs/aso/site.py).
+Art Wallpapers and Japanese Wallpapers show works from the app's own list (`#best` in art_catalog.txt), free to use: Cleveland Museum of Art (CC0), National Gallery of Art.
 """
 import concurrent.futures as f, io, json, os, re, sys, urllib.request
 from PIL import Image
@@ -14,13 +15,16 @@ APPS = {
     'qibla-compass': (6446994772, 'en tr ar de fr es it pt ru ms hi', lambda l: (1, 2, 3, 4)),
     'yagia-radio': (1542085235, 'en tr ar de es fr hi hr id it ja ms nb nl pl pt ru sv zh-Hans', lambda l: (1, 3, 4, 6) if l == 'tr' else (3, 5, 6)),
     'iptv-player': (6761670598, 'en tr ar de el es fr hr it ja ko nb nl pl pt sv', lambda l: (1, 2, 4, 5)),
+    'holy-quran-english': (6472057204, 'en', lambda l: (1, 2, 3, 4)),
+    'klarbeleg': (6849450722, 'de en', lambda l: (1, 2, 3, 4, 8)),
     'patmos-bible': (6755334476, 'en tr ar de el es fr hr it nb nl pl pt ru sv uk', lambda l: (3, 1, 2, 4)),
 }
 get = lambda u: urllib.request.urlopen(u, timeout=30).read()
 
 def one(job):
     slug, app, l, order = job
-    shop = SHOP[l]; r = json.loads(get(f'https://itunes.apple.com/lookup?id={app}&country={shop}&lang={LANG.get(l, f"{l}_{shop}")}'))['results'][0]['screenshotUrls']
+    shop = 'de' if slug == 'klarbeleg' else SHOP[l]   # Klarbeleg is only in the German store
+    r = json.loads(get(f'https://itunes.apple.com/lookup?id={app}&country={shop}&lang={"en_gb" if slug == "klarbeleg" and l == "en" else LANG.get(l, f"{l}_{shop}")}'))['results'][0]['screenshotUrls']
     os.makedirs(f'_apps/assets/{slug}/{l}', exist_ok=True)
     for n, i in enumerate(order, 1):
         im = Image.open(io.BytesIO(get(re.sub(r'/\d+x\d+bb\.(jpg|png)$', '/460x998bb.jpg', r[i - 1])))).convert('RGB')

@@ -20,6 +20,18 @@ SITES = {
                   band='#143a63', band2='#0d2746', text='#fff', button='#f2c14e', on='#14253c', accent='#1d5691', dark='#9cc6f5'),
  'sinefilm': dict(project='sinefilm-app', root='en', name='SineFilm', other=['SineFilm: Movie & TV Tracker'], brand={'en': 'SineFilm'}, apps={'sinefilm': ''},
                   band='#131018', band2='#0a080d', text='#fff', button='#e9ae2a', on='#17120a', accent='#875c00', dark='#f0b93a'),
+ 'kranq': dict(project='kranq-app', root='en', name='Kranq', other=['Kranq: AI Car Mechanic & OBD2'], brand={'en': 'Kranq'}, apps={'kranq': ''},
+                  band='#0a66d6', band2='#084fa8', text='#fff', button='#fff', on='#0a4da3', accent='#0a5fd0', dark='#7db8ff'),
+ 'holy-quran-english': dict(project='englishquran-2bd1e', root='en', name='The Holy Quran: English Audio', other=['The Holy Quran English Audio'], brand={'en': 'The Holy Quran'}, apps={'holy-quran-english': ''},
+                  band='#0a211b', band2='#071712', text='#fff', button='#e8c35a', on='#14210f', accent='#17614a', dark='#8fd3b6'),
+ 'art-wallpapers': dict(project='wallpaperextreme-be357', root='en', name='Art Wallpapers HD', other=['Art Wallpapers HD: Lock Screen'], brand={'en': 'Art Wallpapers HD'}, apps={'wallpapers-4k': ''},
+                  band='#313226', band2='#1e1f17', text='#fff', button='#e3c88c', on='#23200f', accent='#8a4a12', dark='#e6c388'),
+ 'ukiyoe-wallpapers': dict(project='wallpaperanime-7e9a9', root='en', name='Japanese Wallpapers', other=['Japanese Wallpapers: Ukiyo-e'], brand={'en': 'Japanese Wallpapers'}, apps={'anime-wallpaper': ''},
+                  band='#faecd2', band2='#f1debe', text='#2a1512', button='#b61e20', on='#fff', accent='#a81c1e', dark='#ff9d92'),
+ 'klarbeleg': dict(project='klarbeleg-app', root='de', name='Klarbeleg', other=['Klarbeleg: E-Rechnung öffnen'], brand={'en': 'Klarbeleg'}, apps={'klarbeleg': ''},
+                  band='#e7ebec', band2='#f6f8f9', text='#0b2530', button='#0e4a5c', on='#fff', accent='#0e4a5c', dark='#8cc7d8'),
+ 'vibrating-massager-app': dict(project='vibrator2', root='en', name='Vibrator', other=['Vibrator: Vibrating Massager'], brand={'en': 'Vibrator'}, apps={'vibrator': ''},
+                  band='#3d0f34', band2='#1c0a24', text='#fff', button='#ff5c7a', on='#2a0620', accent='#b0215f', dark='#ff9dbb'),
 }
 HOME = {a: (s, base) for s, v in SITES.items() for a, base in v['apps'].items()}
 GUIDE = {}   # old address of a question page → (site, address there); filled by build.py
@@ -31,6 +43,7 @@ def where(p):
     """Old address → (site or None, address on that site)."""
     if p in GUIDE: return GUIDE[p]
     if p.startswith(('/ramadan-2027/', '/imsakiye-2027/')): return 'imsakiye', p
+    if p.startswith('/klarbeleg/'): return 'klarbeleg', p[10:]
     m = re.match(r'/apps/([\w-]+)/(.*)$', p)
     if not m or m[1] not in HOME: return None, p
     s, base = HOME[m[1]]
@@ -65,7 +78,7 @@ def head(site, title, desc, url, lang, alts, image, ld, app_id, names, home=Fals
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{BASE}{url}">
 <meta property="og:image" content="{BASE}{image}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="{'summary_large_image' if image.endswith('/og.jpg') else 'summary'}">
 <meta name="theme-color" content="{SITES[site]['band']}">
 <meta name="apple-itunes-app" content="app-id={app_id}">
 <link rel="icon" href="/icon.png" type="image/png" sizes="192x192">

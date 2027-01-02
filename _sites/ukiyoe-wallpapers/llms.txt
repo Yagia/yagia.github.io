@@ -1,0 +1,38 @@
+# Japanese Wallpapers
+
+> Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day.
+
+## App
+
+- [Japanese art wallpapers for iPhone (English)](https://ukiyoe-wallpapers.web.app/)
+- [iPhone için Japon sanatı duvar kağıtları (Türkçe)](https://ukiyoe-wallpapers.web.app/tr/)
+- [Fondos de arte japonés para iPhone (Español)](https://ukiyoe-wallpapers.web.app/es/)
+- [Обои с японским искусством для iPhone (Русский)](https://ukiyoe-wallpapers.web.app/ru/)
+- [iPhoneのロック画面に、日本美術の壁紙 (日本語)](https://ukiyoe-wallpapers.web.app/ja/)
+- [为iPhone准备的日本艺术壁纸 (简体中文)](https://ukiyoe-wallpapers.web.app/zh-Hans/)
+- [خلفيات من الفن الياباني للآيفون (العربية)](https://ukiyoe-wallpapers.web.app/ar/)
+- [Japanische Kunst als iPhone-Hintergrundbild (Deutsch)](https://ukiyoe-wallpapers.web.app/de/)
+- [L’art japonais en fond d’écran iPhone (Français)](https://ukiyoe-wallpapers.web.app/fr/)
+- [iPhone के लिए जापानी कला के वॉलपेपर (हिन्दी)](https://ukiyoe-wallpapers.web.app/hi/)
+- [Japanska umjetnost kao pozadina za iPhone (Hrvatski)](https://ukiyoe-wallpapers.web.app/hr/)
+- [Wallpaper seni Jepang untuk iPhone (Bahasa Indonesia)](https://ukiyoe-wallpapers.web.app/id/)
+- [Sfondi di arte giapponese per iPhone (Italiano)](https://ukiyoe-wallpapers.web.app/it/)
+- [Kertas dinding seni Jepun untuk iPhone (Bahasa Melayu)](https://ukiyoe-wallpapers.web.app/ms/)
+- [Japanse kunst als iPhone-achtergrond (Nederlands)](https://ukiyoe-wallpapers.web.app/nl/)
+- [Japansk kunst som bakgrunn på iPhone (Norsk)](https://ukiyoe-wallpapers.web.app/nb/)
+- [Japońska sztuka jako tapeta na iPhone (Polski)](https://ukiyoe-wallpapers.web.app/pl/)
+- [Arte japonesa como papel de parede no iPhone (Português)](https://ukiyoe-wallpapers.web.app/pt/)
+- [Japansk konst som bakgrundsbild på iPhone (Svenska)](https://ukiyoe-wallpapers.web.app/sv/)
+- App Store, Japanese Wallpapers: Ukiyo-e: https://apps.apple.com/app/id6758163402
+
+## Facts
+
+### Japanese Wallpapers: Ukiyo-e
+
+- What is ukiyo-e? Ukiyo-e are Japanese woodblock prints and paintings from the 17th to the 19th century. They show actors, samurai, landscapes, birds and flowers. Hokusai and Hiroshige are the best known artists.
+- How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
+- Is the app free? Yes, in part. Browsing, searching and favorites are free, and 12 pictures a day can be opened, previewed and saved for free. All other pictures need the optional subscription. The App Store shows the current price for your country.
+- Do the pictures fit my iPhone? Yes. The app cuts each picture to the exact pixel size of your iPhone, around the main subject, so you do not need to zoom or move it.
+- Where do the pictures come from? From the open access collections of the Cleveland Museum of Art (works marked CC0) and the National Gallery of Art in Washington, which allow free use of these images. The museums are not partners of the app.
+- Which devices are supported? iPhone and iPad with iOS 15 or later.
+

@@ -1,0 +1,37 @@
+# Art Wallpapers HD
+
+> 12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day.
+
+## App
+
+- [Art wallpapers for your iPhone Lock Screen (English)](https://art-wallpapers.web.app/)
+- [iPhone kilit ekranı için sanat duvar kağıtları (Türkçe)](https://art-wallpapers.web.app/tr/)
+- [Fondos de arte para la pantalla de bloqueo del iPhone (Español)](https://art-wallpapers.web.app/es/)
+- [خلفيات فنية لشاشة قفل الآيفون (العربية)](https://art-wallpapers.web.app/ar/)
+- [iPhoneのロック画面に、名画と花の壁紙 (日本語)](https://art-wallpapers.web.app/ja/)
+- [为iPhone锁屏准备的艺术壁纸 (简体中文)](https://art-wallpapers.web.app/zh-Hans/)
+- [Kunst-Hintergrundbilder für den iPhone-Sperrbildschirm (Deutsch)](https://art-wallpapers.web.app/de/)
+- [Fonds d’écran d’art pour l’écran verrouillé de l’iPhone (Français)](https://art-wallpapers.web.app/fr/)
+- [iPhone की लॉक स्क्रीन के लिए आर्ट वॉलपेपर (हिन्दी)](https://art-wallpapers.web.app/hi/)
+- [Umjetničke pozadine za zaključani zaslon iPhonea (Hrvatski)](https://art-wallpapers.web.app/hr/)
+- [Wallpaper seni untuk Layar Terkunci iPhone (Bahasa Indonesia)](https://art-wallpapers.web.app/id/)
+- [Sfondi d’arte per la schermata di blocco dell’iPhone (Italiano)](https://art-wallpapers.web.app/it/)
+- [Kertas dinding seni untuk skrin kunci iPhone (Bahasa Melayu)](https://art-wallpapers.web.app/ms/)
+- [Kunstachtergronden voor het toegangsscherm van je iPhone (Nederlands)](https://art-wallpapers.web.app/nl/)
+- [Kunstbakgrunner for låst skjerm på iPhone (Norsk)](https://art-wallpapers.web.app/nb/)
+- [Tapety ze sztuką na ekran blokady iPhone’a (Polski)](https://art-wallpapers.web.app/pl/)
+- [Papéis de parede de arte para a Tela Bloqueada do iPhone (Português)](https://art-wallpapers.web.app/pt/)
+- [Картины на экран блокировки iPhone (Русский)](https://art-wallpapers.web.app/ru/)
+- [Konstbakgrunder för låsskärmen på iPhone (Svenska)](https://art-wallpapers.web.app/sv/)
+- App Store, Art Wallpapers HD: Lock Screen: https://apps.apple.com/app/id1544306914
+
+## Facts
+
+### Art Wallpapers HD: Lock Screen
+
+- How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
+- Is the app free? Yes, in part. Browsing, searching and favorites are free, and 12 pictures a day can be opened, previewed and saved for free. All other pictures need the optional subscription. The App Store shows the current price for your country.
+- Do the pictures fit my iPhone? Yes. The app cuts each picture to the exact pixel size of your iPhone, around the main subject, so you do not need to zoom or move it.
+- Where do the pictures come from? From the open access collections of the Cleveland Museum of Art (works marked CC0) and the National Gallery of Art in Washington, which allow free use of these images. The museums are not partners of the app.
+- Which devices are supported? iPhone and iPad with iOS 15 or later.
+

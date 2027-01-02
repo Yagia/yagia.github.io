@@ -3,13 +3,13 @@
 `python3 _apps/build.py` (from the repository root) writes two things:
 
 1. This site: the home page, `apps/`, `sitemap.xml`, `robots.txt`, `llms.txt`.
-2. The sites of six apps in `_sites/`, each on Firebase Hosting in the app's own project: imsakiye, qiblacompass (both qibla apps), yagia-radio, yagia-iptv, patmos-bible, sinefilm (`.web.app`). GitHub Pages does not serve folders that begin with `_`.
+2. The sites of twelve apps in `_sites/`, each on Firebase Hosting in the app's own project: imsakiye, qiblacompass (both qibla apps), yagia-radio, yagia-iptv, patmos-bible, sinefilm, kranq, holy-quran-english, art-wallpapers (`wallpapers-4k`), ukiyoe-wallpapers (`anime-wallpaper`), vibrating-massager-app (`vibrator`), klarbeleg (`.web.app`). GitHub Pages does not serve folders that begin with `_`.
 
 Publish them with `sh _apps/deploy.sh` (all) or `sh _apps/deploy.sh imsakiye` (one), then push this repository.
 
 A page keeps its `lastmod` until its text changes. In the code every page keeps its old address (`/apps/…`, `/guides/…`, `/ramadan-2027/…`); `sites.py` maps it to the site it lives on and rewrites all links. Addresses that were once live here are listed in `moved.json` and forward to the new ones: never delete them.
 
-- `sites.py`, `site.css`: addresses, colours and page frame of the six sites.
+- `sites.py`, `site.css`: addresses, colours and page frame of the sites.
 - `assets/`: icons and store pictures per language; `pictures.py` fetches them again from the App Store.
 - `content.py`: page texts and questions. Keep every statement true for the version that is live on the App Store. The Radio (1.1.4), Wallpapers 4K (1.0.6) and Anime (1.0.2) pages describe the versions sent to App Review on 2026-12-29.
 - `content2.py`: the same for Mecca Finder, Quran, Türkçe Meal, Strong Vibration and Haberkopter.
@@ -49,3 +49,9 @@ The texts of 23 more pages are in `ramadan_world.py` and their rows in `store/ra
 ## SineFilm
 
 The texts, questions and pictures come from the SineFilm repository: run `python3 docs/aso/site.py <this folder>` there, then `python3 _apps/build.py` here. Edit them there, not in `store/sinefilm*.json`.
+
+## Klarbeleg and SuppTempo
+
+`klarbeleg.web.app`: the home page (German, English) comes from `klarbeleg.py`, the help page and the privacy policy are written by hand in `_apps/klarbeleg/`. Klarbeleg and its store entry link to `/klarbeleg/privacy/` and `/klarbeleg/support/` on yagia.github.io, so those addresses must keep forwarding.
+
+`supptempo.web.app` is built and published from the SuppTempo repository (`site/build.py`, `site/firebase.json`). `supptempo/` here holds only pages that forward to it. Do not copy the site here again.

@@ -14,76 +14,32 @@
 - [Dashline](https://dashline.web.app/): The written driver’s permit test for ten U.S. states and Ontario’s G1, in English and Spanish.
 - [Mappe](https://mappe-bewerbung.web.app/): German job applications: cover page, letter, CV and attachments in one PDF.
 - [Chefonomy](https://chefonomy.web.app/): An AI meal planner that plans the week around your grocery budget.
-- [Klarbeleg](https://yagia.github.io/klarbeleg/): Opens German e-invoices (XRechnung, ZUGFeRD) as readable invoices.
 - [Zählgut](https://zaehlwerk-app.web.app/): Meter readings by camera, with an early warning before a back payment. In German.
 - [Good Arrows](https://goodarrows.web.app/): A darts scorer without ads that shows the checkout for every score.
 - [Volleo](https://volleo.web.app/): Keeps the score of padel, pickleball and tennis from the Apple Watch.
-- [SuppTempo](https://yagia.github.io/supptempo/): Shows when to take each supplement and what to keep hours apart, with the source of every rule. Coming soon to the App Store.
+- [SuppTempo](https://supptempo.web.app/): Shows when to take each supplement and what to keep hours apart, with the source of every rule. Coming soon to the App Store.
+- [Kranq: AI Car Mechanic & OBD2](https://kranq.web.app/): Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages.
 - [SineFilm: Movie & TV Tracker](https://sinefilm.web.app/): Where to watch any movie or series: streaming, rental and purchase options for more than 100 countries, plus a watchlist, a watched diary with ratings, trailers and critic scores. Free with ads, no account, in 12 languages.
 - [Ramadan 2027: Prayer Times](https://imsakiye.web.app/en/): Prayer times with a countdown to Iftar and Imsak, qibla compass, adhan notifications and the Quran with translation and tafsir. Free, no account.
 - [Qibla Compass - Direction Find](https://qiblacompass.web.app/): Qibla compass based on your location, a daily dua from the Quran and a digital tasbih. The page lists the qibla in degrees for about 100 cities. Free, with ads, no account.
 - [Patmos: Holy Bible Audio & KJV](https://patmos-bible.web.app/): Read and listen to the KJV and 1,500+ Bible translations, offline too, with Verse of the Day widgets, one-minute Bible stories and study plans.
+- [The Holy Quran English Audio](https://holy-quran-english.web.app/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad.
 - [Yagia Radio - FM & AM Stations](https://yagia-radio.web.app/): Live FM and AM radio stations by country and genre, song identification on air, CarPlay and a sleep timer.
 - [IPTV Player: Smart M3U, Xtream](https://yagia-iptv.web.app/): Player for your own M3U, M3U8 or Xtream Codes playlist on iPhone, iPad and Apple TV. No channels are included.
+- [Art Wallpapers HD: Lock Screen](https://art-wallpapers.web.app/): 12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day.
+- [Japanese Wallpapers: Ukiyo-e](https://ukiyoe-wallpapers.web.app/): Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day.
+- [Vibrator: Vibrating Massager](https://vibrating-massager-app.web.app/): Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself.
+- [Klarbeleg: E-Rechnung öffnen](https://klarbeleg.web.app/en/): Opens German e-invoices (XRechnung, ZUGFeRD) as readable invoices.
 - [Qibla Compass: Mecca Finder](https://qiblacompass.web.app/mecca-finder/): Qibla finder with one arrow that turns green, with a vibration, when you face the Kaaba.
 
 ## Apps on this site
 
-- [Kranq: AI Car Mechanic & OBD2](https://yagia.github.io/apps/kranq/): Check engine light or a strange noise? Kranq shows likely causes, how urgent it is and an estimated repair cost from symptoms, photos, engine sound and an optional Bluetooth LE OBD2 reader. First result free, in 12 languages. App Store: https://apps.apple.com/app/id6850888691
-- [The Holy Quran: Listen English](https://yagia.github.io/apps/holy-quran-english/): Arabic Quran recitation followed by the English translation read aloud. Audio app for iPhone and iPad. App Store: https://apps.apple.com/app/id6472057204
-- [Art Wallpapers HD: Lock Screen](https://yagia.github.io/apps/wallpapers-4k/): 12,800+ museum paintings, flowers and landscapes as iPhone wallpapers. 12 free pictures every day. App Store: https://apps.apple.com/app/id1544306914
-- [Japanese Wallpapers: Ukiyo-e](https://yagia.github.io/apps/anime-wallpaper/): Japanese art (ukiyo-e, samurai, sakura) as iPhone wallpapers. 12 free pictures every day. App Store: https://apps.apple.com/app/id6758163402
-- [Vibrator: Vibrating Massager](https://yagia.github.io/apps/vibrator/): Vibrating massager for the iPhone: 50+ vibration patterns, rain and thunder you can feel, and rhythms you record yourself. App Store: https://apps.apple.com/app/id1544076802
 - [Quran: Read, Listen & Tafsir](https://yagia.github.io/apps/quran-tafsir/): The Quran by surah, juz, hizb or manzil, with translations in 48 languages, recitation and tafsir. App Store: https://apps.apple.com/app/id6758482829
 - [Kur'an-ı Kerim Türkçe Meali](https://yagia.github.io/apps/kuran-meali/): The Turkish meaning of all 114 surahs, read aloud. In Turkish. App Store: https://apps.apple.com/app/id6472047686
 - [Strong Vibration Body Massager](https://yagia.github.io/apps/vibration-massager/): 16 vibration patterns for the iPhone, a speed slider and your own recorded rhythm. App Store: https://apps.apple.com/app/id6471592984
 - [Haberkopter](https://yagia.github.io/apps/haberkopter/): Turkish news by category: breaking news, sports, economy, culture and health. In Turkish. App Store: https://apps.apple.com/app/id1462407259
 
 ## Facts
-
-### Kranq: AI Car Mechanic & OBD2
-
-- Can I drive with the check engine light on? If the light is steady and the car drives normally, you can usually drive carefully to a shop, but have it checked soon. If it flashes, slow down and stop as soon as it is safe: driving on can damage the engine and the catalytic converter. A red warning for oil pressure, engine temperature or brakes means stop now.
-- Do I need an OBD2 reader to use Kranq? No. You tap the symptoms, answer short questions and add photos or the sound of your engine. If you have a Bluetooth LE OBD2 reader, Kranq can also use the fault codes and live values from your car. Not every reader and not every car works.
-- Is Kranq free? It is free to download. The first result for your own car is free: which area, how urgent and a price range. The full report is a paid one-time analysis or part of the Pro subscription. The App Store shows the price for your country before you pay.
-- How reliable is the result? It is an estimate, not a final diagnosis. Each likely cause has a probability. When the signs do not point to one cause, Kranq says so and tells you what to check first. It does not replace a mechanic.
-- Can Kranq help me check a used car before I buy it? Yes. The Car Check-Up asks for up to 8 guided photos and 9 short answers, and shows for 10 places whether there is a problem, something to have looked at, or nothing seen. It is not an official inspection and never says that a car is safe.
-- Is my repair quote too high? Take a photo of the quote or the bill. Kranq compares each item with estimated repair prices for your country. This works in the 15 countries for which Kranq has its own prices, including the USA.
-- What happens to my photos and answers? Your car details, answers, photos and engine sound are sent to OpenAI for the analysis. Kranq does not ask for your name or e-mail. You can delete your account and its data in the app.
-
-### The Holy Quran: Listen English
-
-- Can I listen to the Quran with English translation? Yes. The app plays the Arabic recitation and then the English translation.
-- Is The Holy Quran app free? Yes. The app is free to download.
-- Does the app work on older iPhones? Yes. It supports iOS 10 and later, so it also runs on older iPhone and iPad models.
-- Do you have an app with prayer times and more Quran translations? Yes. Ramadan 2027: Prayer Times by the same developer has prayer times, the qibla direction and 67 Quran translations in 43 languages.
-
-### Art Wallpapers HD: Lock Screen
-
-- How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
-- Is the app free? Yes, in part. Browsing, searching and favorites are free, and 12 pictures a day can be opened, previewed and saved for free. All other pictures need the optional subscription. The App Store shows the current price for your country.
-- Do the pictures fit my iPhone? Yes. The app cuts each picture to the exact pixel size of your iPhone, around the main subject, so you do not need to zoom or move it.
-- Where do the pictures come from? From the open access collections of the Cleveland Museum of Art (works marked CC0) and the National Gallery of Art in Washington, which allow free use of these images. The museums are not partners of the app.
-- Which devices are supported? iPhone and iPad with iOS 15 or later.
-
-### Japanese Wallpapers: Ukiyo-e
-
-- What is ukiyo-e? Ukiyo-e are Japanese woodblock prints and paintings from the 17th to the 19th century. They show actors, samurai, landscapes, birds and flowers. Hokusai and Hiroshige are the best known artists.
-- How do I set a wallpaper on iPhone? Save the image to Photos. Then open Settings, tap Wallpaper, tap Add New Wallpaper, choose Photos and pick the image. iOS does not let any app change the wallpaper by itself.
-- Is the app free? Yes, in part. Browsing, searching and favorites are free, and 12 pictures a day can be opened, previewed and saved for free. All other pictures need the optional subscription. The App Store shows the current price for your country.
-- Do the pictures fit my iPhone? Yes. The app cuts each picture to the exact pixel size of your iPhone, around the main subject, so you do not need to zoom or move it.
-- Where do the pictures come from? From the open access collections of the Cleveland Museum of Art (works marked CC0) and the National Gallery of Art in Washington, which allow free use of these images. The museums are not partners of the app.
-- Which devices are supported? iPhone and iPad with iOS 15 or later.
-
-### Vibrator: Vibrating Massager
-
-- Can I use my iPhone as a massager? Yes, for a light massage. Hold the iPhone against your neck, back, shoulder or foot while Vibrator plays a pattern. The strength depends on your iPhone model, and it is weaker than a dedicated massage device. The app is for relaxation and is not a medical device.
-- How do I make my iPhone vibrate continuously? Open Vibrator, choose the Steady style and tap the large circle. A free preview lasts up to 15 seconds. With Premium the vibration goes on until you stop it or the auto-stop timer ends.
-- Is Vibrator free? It is free to download. Without paying, you get up to 15 seconds per start and up to 90 seconds a day in total. Premium removes this limit. It is a weekly or monthly subscription, or a one-time Lifetime purchase. The App Store shows the current price for your country.
-- Which iPhones does it work on? iPhone 8 or later with iOS 16 or later. An iPad has no vibration motor, so it cannot vibrate.
-- Can I feel rain or thunder as vibration? Yes. Rain, ocean waves, a thunderstorm, a waterfall, a crackling fire, wind, a cat purr and a heartbeat are among the sounds that become vibration. You can turn the sound off and feel only the vibration.
-- Can I make my own vibration pattern? Yes. Touch the pad and move your finger: the higher you go, the stronger the vibration. You can also import an audio file. Playing your pattern as a preview is free, and saving it needs Premium.
-- Does it vibrate when the app is closed? No. The vibration plays while the app is open. The screen lock inside the app keeps a hand or a pocket from stopping it.
 
 ### Quran: Read, Listen & Tafsir
 

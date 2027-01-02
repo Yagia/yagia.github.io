@@ -130,12 +130,15 @@ WALL4K = {
 }
 
 QURAN = {
-'en': ('The Holy Quran: Arabic recitation with English audio','Listen to the Quran in Arabic with the English translation read aloud after it. A simple audio app for iPhone and iPad, free to download.',
- 'Listen to the Quran in Arabic and English','The Holy Quran plays the Arabic recitation followed by the English translation, so you can follow the meaning by listening. It suits people who drive, walk or prefer listening to reading.',
- ['Arabic recitation followed by the spoken English translation','Move between surahs with one tap','Continuous listening','Works on iPhone and iPad with iOS 10 or later'],
+'en': ('The Holy Quran: Arabic recitation with English audio','Listen to the Quran in Arabic with the English translation read aloud after it. All 114 surahs for iPhone and iPad, free to download.',
+ 'Listen to the Quran in Arabic and English','The Holy Quran plays the Arabic recitation and then the English translation, so you can follow the meaning by listening. It suits people who drive, walk or prefer listening to reading, and people who are new to the Quran.',
+ ['Arabic recitation followed by the spoken English translation','All 114 surahs, each with its English name','Tap a surah and it starts','Keeps playing in the background, on the way or before sleep','For iPhone and iPad with iOS 15 or later'],
  [('Can I listen to the Quran with English translation?','Yes. The app plays the Arabic recitation and then the English translation.'),
-  ('Is The Holy Quran app free?','Yes. The app is free to download.'),
-  ('Does the app work on older iPhones?','Yes. It supports iOS 10 and later, so it also runs on older iPhone and iPad models.'),
+  ('Does it have the whole Quran?','Yes. All 114 surahs are in the list, each with its English name, from Al-Fatiha (The Opening) to An-Nas (The Men).'),
+  ('Does it keep playing when I use another app?','Yes. The recitation continues in the background.'),
+  ('Where should a beginner start?','Many people start with Al-Fatiha and the short surahs at the end of the list, such as Al-Ikhlas, Al-Falaq and An-Nas.'),
+  ('Is The Holy Quran app free?','Yes. The app is free to download and shows ads.'),
+  ('Which iPhones does it work on?','On every iPhone and iPad with iOS 15 or later.'),
   ('Do you have an app with prayer times and more Quran translations?','Yes. Ramadan 2027: Prayer Times by the same developer has prayer times, the qibla direction and 67 Quran translations in 43 languages.')]),
 }
 

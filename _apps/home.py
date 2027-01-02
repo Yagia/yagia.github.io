@@ -9,12 +9,12 @@ GROUPS = [
 ('Work and home', [
  ('Mappe', 'https://mappe-bewerbung.web.app/', 'mappe', 'German job applications: cover page, letter, CV and attachments in one PDF.'),
  ('Chefonomy', 'https://chefonomy.web.app/', 'chefonomy', 'An AI meal planner that plans the week around your grocery budget.'),
- ('Klarbeleg', '/klarbeleg/', 'klarbeleg', 'Opens German e-invoices (XRechnung, ZUGFeRD) as readable invoices.'),
+ 'klarbeleg',
  ('Zählgut', 'https://zaehlwerk-app.web.app/', 'zaehlgut', 'Meter readings by camera, with an early warning before a back payment. In German.'), 'kranq']),
 ('Prayer, Quran and Bible', ['ramadan-prayer-times', 'qibla-compass', 'mecca-finder', 'quran-tafsir', 'holy-quran-english', 'kuran-meali', 'patmos-bible']),
 ('Radio, TV and film', ['yagia-radio', 'iptv-player', 'sinefilm', 'haberkopter']),
 ('Sport', [
  ('Good Arrows', 'https://goodarrows.web.app/', 'good-arrows', 'A darts scorer without ads that shows the checkout for every score.'),
  ('Volleo', 'https://volleo.web.app/', 'volleo', 'Keeps the score of padel, pickleball and tennis from the Apple Watch.')]),
-('Health', [('SuppTempo', '/supptempo/', 'supptempo', 'Shows when to take each supplement and what to keep hours apart, with the source of every rule. Coming soon to the App Store.')]),
+('Health', [('SuppTempo', 'https://supptempo.web.app/', 'supptempo', 'Shows when to take each supplement and what to keep hours apart, with the source of every rule. Coming soon to the App Store.')]),
 ('For your phone', ['wallpapers-4k', 'anime-wallpaper', 'vibrator', 'vibration-massager'])]

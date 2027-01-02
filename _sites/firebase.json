@@ -185,6 +185,192 @@
      ]
     }
    ]
+  },
+  {
+   "site": "kranq",
+   "public": "kranq",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "holy-quran-english",
+   "public": "holy-quran-english",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "art-wallpapers",
+   "public": "art-wallpapers",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "ukiyoe-wallpapers",
+   "public": "ukiyoe-wallpapers",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "klarbeleg",
+   "public": "klarbeleg",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/de",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/de/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "site": "vibrating-massager-app",
+   "public": "vibrating-massager-app",
+   "trailingSlash": true,
+   "redirects": [
+    {
+     "source": "/en",
+     "destination": "/",
+     "type": 301
+    },
+    {
+     "source": "/en/",
+     "destination": "/",
+     "type": 301
+    }
+   ],
+   "ignore": [
+    "**/.*"
+   ],
+   "headers": [
+    {
+     "source": "**/*.@(webp|jpg|png|css)",
+     "headers": [
+      {
+       "key": "Cache-Control",
+       "value": "public, max-age=86400"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
